@@ -42,7 +42,7 @@ On the Flashcards page, the green **Latest** stripe at the top of the page lists
 
 ## Your progress is saved
 
-When you're signed in, your reviews save automatically in the background. Close the tab any time and pick up exactly where you left off. Leave a session halfway and you'll be offered a **Resume** when you come back.
+When you're signed in, your reviews save automatically in the background. Every grade is also kept **on your device** until it's safely saved, so closing the tab, reloading, or losing your connection mid-session **never loses a card**: anything not yet saved is sent the next time you open CheatGrid on that device, signed in to the same account. Leave a session halfway and you'll be offered a **Resume** when you come back.
 
 Studying earns **[XP](xp-and-levels.md)** and keeps your **[streak](streaks.md)** alive, and you can see every deck's progress on your **[Stats](stats.md)** page.
 

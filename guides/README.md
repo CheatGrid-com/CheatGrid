@@ -11,7 +11,7 @@ Short, friendly guides to each part of the platform: what it does, the idea behi
 - ✅ **[Checklists](checklists.md):** checklists for the work that actually happens, in the order you meet it, with Must checks first and stop signs
 - 💡 **[Life Skills](life-skills.md):** cheat sheets for everyday life, each with a to-do list of what to do
 - 📋 **[Cheat Sheets](cheat-sheets.md):** structured tables, the mind map, the quick index, and how topics link together
-- 🕸️ **[Concept Maps](concept-maps.md):** every concept linked to the tools that use it, as lists and interactive networks you can drag, zoom and share
+- 🕸️ **[Concept Maps](concept-maps.md):** related pieces connected: every concept sheet linked to the tool sheets that use it, and related checklists to each other, as lists and interactive networks you can drag, zoom and share
 - ✨ **[AI Explanations](ai-explanations.md):** tap Explain on any table or row for a beginner-friendly walkthrough with real examples
 - ⇄ **[Compare two concepts](compare-concepts.md):** pick any two concepts, even from different sheets, and get a structured explanation of what separates them
 - 🎴 **[Intelligent Flashcards](intelligent-flashcards.md):** spaced repetition, the three study modes, and QA Flashcards

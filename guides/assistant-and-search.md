@@ -6,6 +6,8 @@ Two fast ways to find exactly what you need across the whole library.
 
 The search box at the top searches **every cheat sheet instantly** as you type. It's fuzzy, so you don't have to spell things perfectly or know the exact title. Results show which topics match, and small badges tell you when a topic also has a **practice test** or a **flashcard deck**, so you can jump straight to whichever you want. Open search from anywhere with **Ctrl / ⌘ + K**, and use the arrow keys and Enter to move through results without leaving the keyboard.
 
+Looking for a part of the site rather than a topic? Type its name, like **flashcards**, **pricing** or **my vault**, and that page comes up first, marked **PAGE**.
+
 If something's behind a subscription, you'll still see a short preview of where your search term shows up, a peek at what's inside before you unlock it.
 
 Already on a cheat sheet? The search box right above its first table filters that sheet instead: rows without your words, in any column, disappear, and your words are highlighted in the rows that stay (more in the **[Cheat Sheets guide](cheat-sheets.md)**).
@@ -16,6 +18,8 @@ Already on a cheat sheet? The search box right above its first table filters tha
 - **Category** and **subcategory:** search only Data and Databases, say, or just Databases inside it. Life Skills has its own life areas here.
 
 Both the topic list and the content matches follow what you pick. **Clear** puts it back to everything.
+
+**Your last search waits for you.** Open a result, then open search again: your words and the boxes you picked are still there, already selected, so you can tweak them or just start typing something new. It lasts while that browser tab stays open. **Clear** beside the search field empties it in one tap.
 
 ## The Assistant
 
@@ -34,10 +38,10 @@ A few things worth knowing:
 | Plan | Assistant messages |
 | --- | --- |
 | Free account | 40 a month |
-| Pro | 400 a month, up to 60 in a day |
-| Pro+ | 800 a month, up to 100 in a day |
+| Pro | 300 a month, up to 60 in a day, shared with AI explanations |
+| Pro+ | 500 a month, up to 100 in a day, shared with AI explanations |
 
-Every plan **refills on the 1st of the month**, whether you pay monthly or yearly. The daily number is a loose ceiling most people will never meet, and if you do reach it, the rest of your month is still waiting the next day. A message only counts once the answer starts coming back, so a turn that fails costs you nothing.
+On Pro and Pro+, messages and [AI explanations](ai-explanations.md) draw on **one allowance**, so spend it however suits you. Every plan **refills on the 1st of the month**, whether you pay monthly or yearly. The daily number is a loose ceiling most people will never meet, and if you do reach it, the rest of your month is still waiting the next day. A message only counts once the answer starts coming back, so a turn that fails costs you nothing.
 
 ## If an answer is wrong
 

@@ -12,7 +12,7 @@ The top tells you when you'd open it and how often people in that role meet it, 
 - Every check has a line under it saying why it matters, and **How to verify** says what to look at to know it's really done.
 - Where an official or expert page states a check, a **small number in a circle** after its title opens that page. It's the same number as in **Sources** at the end. Checks without a circle are plain know-how.
 - At the end: what this checklist doesn't cover, related checklists, the cheat sheets behind it, a **map of similar checklists**, and the sources.
-- The **similar checklists map** puts this checklist in the middle and the checklists closest to it in what they cover around it, from any roadmap. **Closer and bigger means more alike**, each roadmap has its own colour, and every dot opens its checklist. On a phone it's a list.
+- The **similar checklists map** puts this checklist in the middle and the checklists closest to it in what they cover around it, from any roadmap. **Closer and bigger means more alike**, each roadmap has its own colour, and every dot opens its checklist. On a phone it's drawn top to bottom: this checklist on top, the closest ones down both sides.
 
 ## Your case
 

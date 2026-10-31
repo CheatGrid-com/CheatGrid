@@ -51,7 +51,7 @@ It names the roadmap, not you. The page says "someone finished the Agile & Scrum
 
 ## Keeping your memory up: Review Run and Core Sprint
 
-When cards are due, a **Review Run** panel drops you into a real study session in one click, no deck picker, no setup. Finish it and you're back on the roadmap watching your memory bar move. Lower on the page, a **Core Sprint** walks you through just the foundational cards across every step, one at a time, the fast way to get a real feel for the whole roadmap.
+When cards are due, a **Review Run** panel drops you into a real study session in one click, no deck picker, no setup (with nothing due, it just says so). Finish it and you're back on the roadmap watching your memory bar move. Lower on the page, a **Core Sprint** walks you through just the foundational cards across every step, one at a time, the fast way to get a real feel for the whole roadmap.
 
 ## Following along while you read
 

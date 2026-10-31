@@ -2,9 +2,9 @@
 
 # CheatGrid
 
-### Discover, learn, and remember.
+### Dense, clear knowledge for work and life.
 
-**A learning platform for technical, professional and everyday skills, built on deeply researched, structured cheat sheets, then extended with spaced-repetition flashcards, practice tests, full certification prep, short, sourced Life Skills pages and practical checklists for real work, ordered into guided roadmaps and backed by AI explanations wherever you get stuck.**
+**Cheat sheets, checklists, tech cookbooks, Life Skills pages and more, each deeply researched, checked and laid out in a clear structure. Spaced-repetition flashcards, practice tests and full certification prep help it stick, guided roadmaps put it in order, and an AI explanation is one click away whenever a line doesn't click.**
 
 **→ [www.cheatgrid.com](https://www.cheatgrid.com)**
 
@@ -16,7 +16,7 @@
 
 Most references give you a wall of prose, or stop at the obvious basics. CheatGrid is structured differently.
 
-Every topic starts as a **cheat sheet**: built from authoritative sources and broken into clean `concept → example → description` tables, sorted from most-used to most-advanced, with an **interactive mind map**, a **quick index** and a **filter bar** so you can see the whole landscape, scan to any concept in seconds, or narrow every table to just the rows you need. Each sheet aims to go beyond the basics (common techniques, advanced patterns, and the related concepts you didn't know to look for), so it works as much for **discovering** a subject as for looking things up in it.
+Every topic starts as a **cheat sheet**: built from authoritative sources and broken into clean `concept → example → description` tables, sorted from most-used to most-advanced, with an **interactive mind map**, a **quick index** and a **filter bar** so you can see the whole landscape, scan to any concept in seconds, or narrow every table to just the rows you need. Each sheet aims to go beyond the basics (common techniques, advanced patterns, and the related concepts you didn't know to look for), so it works as much for **learning** a subject properly as for looking things up in it.
 
 Many topics go further, to help you **keep** what you learn:
 
@@ -31,7 +31,7 @@ Away from the technical, 💡 **[Life Skills](guides/life-skills.md)** are cheat
 
 Stuck on something? **[AI Explanations](guides/ai-explanations.md)** unpack it in plain language with concrete examples, wherever you are: a cheat-sheet row, a flashcard mid-session, a practice question you got wrong, or a whole roadmap. So our content can teach you something new instead of only reminding you.
 
-The sheets themselves are linked too: 🕸️ **[Concept Maps](guides/concept-maps.md)** join every concept to the tools that put it to work and every tool to the ideas underneath, as networks you can explore.
+The library is linked too: 🕸️ **[Concept Maps](guides/concept-maps.md)** connect related pieces. Each concept sheet links to the tool sheets that put it to work, each tool sheet to the concept sheets underneath, and related checklists link together, as networks you can explore.
 
 The pieces are **linked**, so you can move from exploring to studying to testing, and watch your progress add up as you go. Not sure where to start, or want a whole subject laid out for you? **[Roadmaps](guides/roadmaps.md)** put our cheat sheets and their flashcards in order for a career, a skill, or a life goal, so the "what do I read next" question is already answered.
 
@@ -44,7 +44,7 @@ The pieces are **linked**, so you can move from exploring to studying to testing
 | 🗺️ | **[Roadmaps](guides/roadmaps.md)** | Ordered learning paths built from our cheat sheets and their flashcards, for a career, a single skill, or a life goal. Tracks your progress and how much you actually remember as you go. |
 | 📕 | **[Cookbooks](guides/cookbooks.md)** | Short, ordered recipes for real problems, from a growing set of topics, each step with a worked example so you're never guessing what "do this" means. |
 | 📋 | **[Cheat Sheets](guides/cheat-sheets.md)** | 1,300+ topics as scannable 3-column tables, each with an interactive mind map, a quick index, a filter bar that narrows every table to the rows with your words, a PDF you can print or keep offline, and a link to every concept's source. Split into concepts and tools. |
-| 🕸️ | **[Concept Maps](guides/concept-maps.md)** | Every concept linked to the tools that put it to work, and every tool to the ideas underneath, as lists or interactive networks you can drag, zoom, filter and share. A network for each category, one for how whole categories connect, and one for each roadmap. |
+| 🕸️ | **[Concept Maps](guides/concept-maps.md)** | Related pieces of the library connected: every concept sheet linked to the tool sheets that put it to work, every tool sheet to the concept sheets underneath, and related checklists to each other, as lists or interactive networks you can drag, zoom, filter and share. A network for each category, one for how whole categories connect, and one for each roadmap. |
 | ✨ | **[AI Explanations](guides/ai-explanations.md)** | Stuck on anything? Tap ✨ and get it in plain language, written for someone seeing the subject for the first time, with real examples instead of abstract ones. It's on cheat-sheet rows and tables, flashcards, practice questions, certifications, roadmaps and My Vault. |
 | ⇄ | **[Compare two concepts](guides/compare-concepts.md)** | Pick any two concepts, from one sheet or two, and get what separates them in the same structure every time: the difference in a sentence, a side-by-side table, one real case run through both, when to reach for which, and the classic mix-up. |
 | 🎴 | **[Intelligent Flashcards](guides/intelligent-flashcards.md)** | Spaced-repetition decks written for *learning*: beginner-friendly explanations paired with concrete, real-world examples (a specific case rather than an abstract one). The schedule shows each card right before you'd forget it. |
@@ -73,7 +73,7 @@ Wherever a topic has more than one of these, you'll see quick links between them
 
 **[Roadmaps](guides/roadmaps.md)** sit one level above all of it: instead of picking topics one at a time, a roadmap sequences a whole set of them (and their flashcards) toward a goal, and tracks how much of what you've studied you'd still remember if quizzed right now.
 
-**[Concept Maps](guides/concept-maps.md)** connect the sheets themselves: each concept to the tools that use it, each tool to the ideas behind it, so after one sheet you always know which to read next. Every cheat sheet shows its own small network right under its title, and every roadmap step can open one in place.
+**[Concept Maps](guides/concept-maps.md)** connect related pieces of the library: each concept sheet to the tool sheets that use it, each tool sheet to the concept sheets behind it, and related checklists to each other, so after one sheet you always know which to read next. Every cheat sheet shows its own small network right under its title, and every roadmap step can open one in place.
 
 **[Checklists](guides/checklists.md)** turn a role's real tasks into something you can tick off. Each checklist has one home roadmap and is also listed under every other roadmap whose role meets the same task, and it links to the cheat sheets behind its checks and, through them, their recipes.
 
@@ -135,8 +135,6 @@ A lot is free to try (free cheat sheets, plus previews of flashcards and practic
 
 **Nine whole checklists are free** for everyone, one in each of our most popular roadmaps and one in every field none of those covers; every other checklist needs **Pro**, and a locked one still shows the first check of each moment. Any checklist you can open also downloads as a clean PDF.
 
-**New accounts start with a short free trial of Pro+**, no card needed: pick any topics from the whole library, up to a set number, with some full PDFs and AI answers included (the pricing page lists them while your trial runs). A small badge at the top shows how long is left, and when it ends your account simply goes back to Free with nothing you saved lost.
-
 **Prices fit where you live.** In many countries the pricing page shows plans in your own currency, tax included, at a price set for what things cost there, so a plan costs less where incomes are lower. Everywhere else, checkout shows the US price converted to your currency.
 
 See current plans at **[cheatgrid.com/subscription](https://www.cheatgrid.com/subscription)**.
@@ -157,7 +155,6 @@ Newest first:
 - 🎉 Share cards: an image and a link for a test score, a finished roadmap or deck, or your streak, never with your name on it
 - 🔔 Evening streak reminder: one notification, only on days you haven't studied yet
 - 🔍 Search filters: narrow any search by type (sheets, flashcards, tests, roadmaps, cookbooks, Life Skills), category and subcategory
-- ✦ A free Pro+ trial for every new account: try any cheat sheet, deck or practice test, no card needed
 - 🖨️ Exam-week pack: one PDF with your weakest domains' tables, the cards you keep forgetting and the questions you missed, for the last days before a certification exam
 - ⇄ [Compare two concepts](guides/compare-concepts.md): pick any two concepts, even from different cheat sheets, and get a structured explanation of what separates them
 - 🔗 Share a custom table: send a link to a table you built in My Vault, and anyone can read it or copy it into their own vault

@@ -5,7 +5,7 @@ Every cheat sheet on CheatGrid is one of two kinds:
 - **💡 Concepts** explain how something works, whatever you build it with: RAG, OAuth, Scrum, observability.
 - **🛠️ Tools** cover one language, library or product: Python, Docker, LangChain, Jira.
 
-The **Concept Maps** join the two. Each concept is linked to the tools that put it to work, and each tool to the ideas underneath it. Learned RAG? The tools that do it are one click away. Picking up Kubernetes? So are the ideas it's built on. The maps grow on their own: when a new cheat sheet arrives, it shows up on the maps with its links.
+The **Concept Maps** join the two. Each concept is linked to the tools that put it to work, and each tool to the ideas underneath it. Learned RAG? The tools that do it are one click away. Picking up Kubernetes? So are the ideas it's built on. Checklists are connected too: the [Checklists tab](#the-checklists-tab) links related work across roles. The maps grow on their own: when a new cheat sheet arrives, it shows up on the maps with its links.
 
 Open **Concept Maps** from the top menu, right after Cheat Sheets.
 

@@ -55,6 +55,7 @@ Every explanation is written to the same rules:
 - **Real examples, not placeholders.** Actual numbers, actual filenames, actual values, with the result shown. `17 // 5 -> 3` teaches something; `x // y` doesn't.
 - **Short and structured.** Bullets and short sections, never a wall of text. Long enough to actually land, short enough to read.
 - **Easy to skim.** Each section has its own small heading, and inside it the one or two words that carry the point are in bold. Read just the bold and you still get the gist.
+- **Maths that looks like maths.** Formulas are typeset the way a textbook writes them, with real square roots, powers and fractions, never raw symbols. The AI chat does the same.
 - **The general rule at the end.** A concrete example on its own doesn't transfer to the next problem, so each explanation steps back to the principle it demonstrates.
 - **No filler.** It starts with the answer and stops when it's finished. No "great question", no summary of what it just said.
 
@@ -83,11 +84,10 @@ You can also drag any edge or corner of the panel to resize it. The size you pic
 | Plan | AI explanations |
 | --- | --- |
 | Free account | 15 in total |
-| Free Pro+ trial | 15 for the whole trial |
-| Pro | 300 a month, up to 60 in a day |
-| Pro+ | 500 a month, up to 100 in a day |
+| Pro | 300 a month, up to 60 in a day, shared with the assistant |
+| Pro+ | 500 a month, up to 100 in a day, shared with the assistant |
 
-On Pro and Pro+ the monthly number **refills on the 1st of every month**, whether you pay monthly or yearly. The panel tells you the date, so you never have to guess.
+On Pro and Pro+, explanations and [assistant](assistant-and-search.md) messages draw on **one allowance**, so spend it however suits you. The monthly number **refills on the 1st of every month**, whether you pay monthly or yearly. The panel tells you the date, so you never have to guess.
 
 The daily number is a much looser ceiling that most people will never meet: 300 a month is ten a day if you spread it out evenly, so 60 leaves plenty of room for a heavy study session. If you do hit it, the rest of your month is still there and the daily allowance comes back the next day.
 

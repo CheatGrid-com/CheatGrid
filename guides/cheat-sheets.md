@@ -62,11 +62,11 @@ Every cheat sheet has a **PDF** button in the top bar. Press it and you get the 
 - **Certifications and Soft Skills** export in full on **Pro+**, the same tiers that unlock them to read.
 - **[Checklists](checklists.md)** have the same PDF button and draw on the same daily allowance; the free checklists export in full for anyone signed in.
 
-There's a daily limit on downloads so the service stays fast for everyone: a handful a day on a free account, plenty on Pro and Pro+. The free Pro+ trial includes a few full PDFs; after those, a download during the trial is the preview file.
+There's a daily limit on downloads so the service stays fast for everyone: a handful a day on a free account, plenty on Pro and Pro+.
 
 ## Opening new topics
 
-Every topic you can read opens in full, and anything you've opened stays open: come back to it as often as you like, it never counts again. What is limited is how many **new** topics one account opens in a day and in a month. A topic counts once for its cheat sheet, flashcard deck, practice tests and cookbook together. The limit sits far above how anyone studies; it is there to stop the library being copied wholesale. If you ever reach it, the page tells you, everything you've already opened keeps working, and new topics open again the next day (or on the 1st, for the monthly one). The free trial includes a set number of topics, listed on the [pricing page](https://www.cheatgrid.com/subscription) while your trial runs.
+Every topic you can read opens in full, and anything you've opened stays open: come back to it as often as you like, it never counts again. What is limited is how many **new** topics one account opens in a day and in a month. A topic counts once for its cheat sheet, flashcard deck, practice tests and cookbook together. The limit sits far above how anyone studies; it is there to stop the library being copied wholesale. If you ever reach it, the page tells you, everything you've already opened keeps working, and new topics open again the next day (or on the 1st, for the monthly one).
 
 ## Flashcards right on the row
 
