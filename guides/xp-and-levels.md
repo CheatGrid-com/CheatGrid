@@ -23,7 +23,7 @@ As your XP grows, your **level** climbs, shown in the **XP bar in the top naviga
 
 ## Where to see it
 
-Your level and progress live in the top bar everywhere you go. For the full breakdown (how much XP came from cheat sheets vs. flashcards vs. practice tests), head to your **[Stats](stats.md)** page.
+Your level and progress live in the top bar everywhere you go. Your **[Stats](stats.md)** page shows the XP from each kind of study on its own tab, and your **[Dashboard](dashboard.md)** puts it side by side: its **Level progress** panel has one bar per source, biggest first.
 
 ## Tip
 

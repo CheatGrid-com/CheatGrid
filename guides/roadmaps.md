@@ -1,10 +1,14 @@
 # Roadmaps
 
-A roadmap is a learning path built from **cheat sheets and their flashcard decks**, ordered into a real sequence for a goal instead of a pile of topics you have to figure out yourself. Pick one for a career, a single skill, or a life goal, and we lay out the steps: read the cheat sheet, review the deck, move on.
+A roadmap is a learning path put together from authoritative sources on how a role or skill is learned, with **a cheat sheet and a flashcard deck** for every step, ordered into a real sequence for a goal instead of a pile of topics you have to figure out yourself. Pick one for a career, a single skill, or a life goal, and we lay out the steps: read the cheat sheet, review the deck, move on.
 
 ## Picking one
 
-Open **Roadmaps** from the top of the site. The page starts by asking what you're here for: **Careers**, **Skills**, or **Life**, with a row of popular ones underneath and then the full list, every roadmap grouped by topic area, so you can browse instead of choosing if you'd rather. Picking a group narrows the page to it. Each card shows the step count, roughly how many hours it takes, and the level, so you know what you're signing up for before you start. Already started something? A **Continue** button near the top jumps you straight back in.
+Open **Roadmaps** from the top of the site. The page asks what you're here for: **Careers**, **Skills**, or **Life**, with a row of good first picks underneath and then the full list, every roadmap grouped by topic area, so you can browse instead of choosing if you'd rather. Picking a group narrows the page to it. Each card shows the step count, roughly how many hours it takes, and the level, so you know what you're signing up for before you start, and its **sparkle** explains what that roadmap teaches before you open it: what the field is about and why the steps come in that order.
+
+The search box takes a role or a subject, like Data Engineer, and also looks **inside every roadmap**, at its steps.
+
+Already started something? One click near the top takes you back to the last roadmap you opened, and your roadmaps in progress sit in a strip with how far along you are, how much you still remember and how many cards are **due**. Its button opens your next step.
 
 ## Seeing the whole path at once
 
@@ -16,13 +20,19 @@ Each step also says what kind of sheet it is: a **💡 Concept** (how something 
 
 Right under the roadmap's intro sits its diagram: every step on one screen, grouped into its sections, with each section's milestone between them and the badge at the end. The arrows show which steps build on which. They come from the roadmap itself: when a step's note says it uses something from step 4, the diagram draws an arrow from step 4 to it. Steps that build on each other in a row sit side by side, so a quick look tells you where the path is one straight line and where you can take things in any order.
 
-Hover a step (or tap it on a phone) and it lights up what it needs first in blue and what it opens up in purple, while everything else fades back. Tapping a step also opens a small card under the diagram with its note, the steps it **builds on** and the ones it **opens up** (tap any of them to jump there), plus buttons for its cheat sheet, its flashcards, and **Show it in the list**. When that card is below the bottom of your screen, a small pill naming the step sits at the bottom edge; tap **Details below** to scroll straight to it. **Longest chain** highlights the longest run of steps where each one leans on the one before it, which is the part of the path you can't shortcut.
+Hover a step (or tap it on a phone) and it lights up what it needs first in blue and what it opens up in purple, while everything else fades back. Know the basics already? Hover the step you want: if you know everything in blue, **start there**. Clicking (or tapping) a step also opens a small card under the diagram with its note, the steps it **builds on** and the ones it **opens up** (tap any of them to jump there), plus buttons for its cheat sheet, its flashcards, and **Show it in the list**. When that card is below the bottom of your screen, a small pill naming the step sits at the bottom edge; tap **Details below** to scroll straight to it.
 
-Signed in, the diagram also shows your progress: finished steps turn green, the step to do now glows with an **Up next** tag, each section shows how many of its steps you've done, and a step whose every prerequisite you've finished gets a **Ready** tag, so you can see when it's safe to skip ahead. Signed out, step 1 is marked **Start here**.
+Signed in, the diagram also shows your progress: finished steps turn green, the step to do now glows with an **Up next** tag, and each section shows how many of its steps you've done. Signed out, step 1 is marked **Start here**.
+
+A dashed box is an optional step, a solid one is required. The short key above the diagram sums all of this up.
+
+## Explain with AI
+
+The **sparkle** at the top of a roadmap explains the whole field: what it's really about and what the work involves. Each section has its own sparkle too, for what that part of the field is about and why its steps come in that order. Both use your usual **[Explain](ai-explanations.md)** allowance.
 
 ## The roadmap as a network
 
-A little further down, **This roadmap as a network** opens the whole roadmap as one interactive network from the **[Concept Maps](concept-maps.md)**: its steps coloured by section, the concept-tool links between them, and the outside sheets that tie several steps together. Click a step's node and **Go to step** takes you straight to it. Each step card also has a **Map** button that draws just that step's links, right on the card. Both stay closed until you open them, so the page stays a simple list.
+A little further down, **This roadmap as a network** opens the whole roadmap as one interactive network from the **[Concept Maps](concept-maps.md)**: its steps coloured by section, the concept-tool links between them, and the outside sheets that tie several steps together. Click a step's node and **Go to step** takes you straight to it. **On the Concept Maps**, beside it, opens the roadmap's own map there, with a card for every sheet. Each step card also has a **Map** button that draws just that step's links, right on the card. Both stay closed until you open them, so the page stays a simple list.
 
 Steps with a **[cookbook](cookbooks.md)** show a **10 recipes** button. Point at it (or tab to it) to see every recipe for that step and jump straight into one; click it to open the whole cookbook.
 

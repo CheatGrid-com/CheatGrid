@@ -1,6 +1,6 @@
 # AI Explanations
 
-Our content is written to be scanned and drilled. That's the job: a cheat-sheet row gives you a concept in one line, a flashcard gives you the shortest thing you can recall, a practice question gives you four options. All of it assumes you already understand.
+Our content is written to be scanned and drilled. That's the job: a cheat-sheet row gives you a concept in one line, a flashcard gives you the shortest thing you can recall, a practice question gives you three options. All of it assumes you already understand.
 
 Sometimes you don't, and then you're stuck. That's what **Explain** is for. Tap it and you get a plain-language walkthrough written for someone meeting the subject for the first time, with a real example instead of an abstract one.
 
@@ -11,15 +11,15 @@ It's on cheat sheets, flashcards, practice tests, certifications, roadmaps, cook
 Look for the small ✨ button. It's icon only, so it stays out of the way, and it sits next to whatever it explains. Two carry their name because they answer one specific question: **Summarize** at the top of a cheat sheet, and **Why was my answer wrong?** after a wrong answer in a practice test:
 
 **On cheat sheets**
-- **Summarize, at the top:** the one labelled button, in the Quick Index bar. It reads the whole topic, every table and every concept, and gives you the shape of the subject: what it is, the few ideas everything else rests on, how the areas fit together, one real worked scenario, and what usually trips people up. It's the fastest way to decide whether a topic is what you need, and a good way to come back to one you half remember. It's a bit longer than the others, because it's covering a whole subject.
+- **Summarize, at the top:** the labelled button in the Quick Index bar. It reads the whole topic, every table and every concept, and gives you the shape of the subject: what it is, the few ideas everything else rests on, how the areas fit together, one real worked scenario, and what usually trips people up. It's the fastest way to decide whether a topic is what you need, and a good way to come back to one you half remember. It's a bit longer than the others, because it's covering a whole subject.
 - **Beside a table heading:** the map of that whole area. What it's for, how the entries group together, how to choose between them, and one worked scenario. Use it when you open a section and don't know what you're looking at.
 - **On every row, two buttons:** the ✨ one goes deep on that concept (what it is in a line, how it works, a real example with real values, when you'd use it, and any trap). The 🌐 one answers a completely different question: **where is this actually used?** Real settings, one scenario told start to finish with real numbers, what breaks when you get it wrong, and the place it turns up that you'd never guess. That last part is usually the bit people remember.
-- **Compare two concepts with AI:** pick any two concepts, from this sheet or any other, and get the difference explained in the same structure every time: the difference in a sentence, a side-by-side table, one real case run through both, when to reach for which, and the classic mix-up. Start from the bar above the Quick Index. All the details are in **[Compare two concepts](compare-concepts.md)**.
+- **Compare two concepts with AI:** pick any two concepts, from this sheet or any other, and get the difference explained in the same structure every time: the difference in a sentence, a side-by-side table, one real case run through both, when to reach for which, and the classic mix-up. Start from the bar above the Quick Index, from **Compare rows** beside Summarize, or from ⇄ beside any table heading, then pick two rows from any table. All the details are in **[Compare two concepts](compare-concepts.md)**.
 - **On the free preview of a locked topic:** the rows you can see there get the buttons too. You don't need the subscription to have the preview explained to you, it just uses your own allowance like anywhere else.
 
 **On flashcards**
 - **While studying:** next to **End**. Stuck on the card in front of you? It unpacks what the back actually means and why it's true, without leaving your session.
-- **In Browse:** on every card, and beside every section heading (the section one tells you what that group is about and which cards to understand first).
+- **In Browse:** on every card, and beside every section heading (the section one tells you what that group is about and its most important concepts).
 - **Choosing tables in Practice:** beside each table, so you can see what a group covers before you drill it.
 
 **On practice tests**
@@ -43,7 +43,7 @@ Look for the small ✨ button. It's icon only, so it stays out of the way, and i
 
 **On the Concept Maps:** **Explain this link**, when you open the link between two sheets (press **↔** next to a partner). It tells you how the two fit together: which part of the idea each piece of the tool handles, one real case walked through step by step, what the tool still leaves up to you, and which rows in each sheet to read next. It only uses the rows you can see. Inside that window every matched pair of rows has its own **Explain this pair** too: is it really the same thing, the idea on its own, then how the tool does it, with a small example you can try and how to check it worked (say, **Broadcast Join** in Big Data beside **Broadcast joins** in Databricks).
 
-**In My Vault:** on every saved row and on each saved topic's table.
+**In My Vault:** on every saved row and on each saved topic's table, and the same on your own **custom tables**, where they explain what you wrote.
 
 Every one of them opens the same panel, and you can keep the page visible behind it.
 

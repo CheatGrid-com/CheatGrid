@@ -1155,6 +1155,11 @@
 
 ### Networking
 
+- [CoreDNS](https://www.cheatgrid.com/flashcards/networking/1902-coredns-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/networking/1902-coredns-cheat-sheet)
+- [BIND 9 DNS Server](https://www.cheatgrid.com/flashcards/networking/1901-bind-9-dns-server-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/networking/1901-bind-9-dns-server-cheat-sheet)
+- [NetBird](https://www.cheatgrid.com/flashcards/networking/1900-netbird-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/networking/1900-netbird-cheat-sheet)
+- [Arista EOS](https://www.cheatgrid.com/flashcards/networking/1898-arista-eos-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/networking/1898-arista-eos-cheat-sheet)
+- [OpenWrt Router Firmware](https://www.cheatgrid.com/flashcards/networking/1897-openwrt-router-firmware-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/networking/1897-openwrt-router-firmware-cheat-sheet)
 - [Wireshark](https://www.cheatgrid.com/flashcards/networking/1724-wireshark-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/networking/1724-wireshark-cheat-sheet)
 - [Network Ports and Common Services](https://www.cheatgrid.com/flashcards/networking/0753-network-ports-and-common-services-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/networking/0753-network-ports-and-common-services-cheat-sheet)
 - [Proxy Servers](https://www.cheatgrid.com/flashcards/networking/0752-proxy-servers-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/networking/0752-proxy-servers-cheat-sheet)

@@ -1,26 +1,57 @@
 # My Vault
 
-My Vault is your personal corner of CheatGrid: the place to keep the rows you care about and build your own cheat sheets out of them.
+My Vault is your personal corner of CheatGrid: the place to keep the rows you care about and build **your own cheat sheet** out of them, row by row.
 
-## Save the rows you reach for
+## Two halves: Favourites and Custom
 
-Reading a cheat sheet and want to keep a row? Hit the **star** and it's saved to your Vault. Your saved rows are grouped by their source topic, and you can **search, filter, and reorder** them (both the rows within a topic and the topics themselves), so your Vault stays organized the way *you* think. You can even give it a **color theme** of your own.
+- **Favourites:** the rows you star on any cheat sheet, grouped by the sheet they came from.
+- **Custom:** tables you write yourself. Press **Add Table**, then click any cell to type in it. They use the same concept / example / description format as our sheets.
 
-Each saved row is a snapshot, so it stays put even if the original sheet changes later. And when a source *does* change, **"Check for updates"** tells you and lets you pull the new version in if you want it.
+Reading a cheat sheet and want to keep a row? Hit the **star** and it's saved to your Vault. The filter box at the top narrows your saved rows (or your custom table rows) to the ones with your words, and you can **reorder** your saved rows within a sheet and the sheets themselves, so your Vault stays organized the way *you* think. You can even give it a **color theme** of your own.
 
-## Build your own cheat sheets
+## Keep saved rows current
 
-Beyond saving rows, you can create **custom tables**, your own from-scratch reference sheets, with the same concept / example / description format. They even come with their own **auto-generated mind map**, just like the built-in sheets. Organize everything into named **subpages** to keep different projects or subjects apart, and **move any saved row** into another subpage or table whenever you want to rearrange things.
+Each saved row is a snapshot, so it stays put even if the original sheet changes later. When a sheet *does* change, **Check for Updates** compares every saved row with its cheat sheet:
+
+- Rows that changed are **staged**, not saved yet. Press **Save** to keep the new versions, or discard them.
+- Each saved row and each sheet group also has **its own update button**, to check just that row or that sheet.
+- A row **you edited yourself** is never updated, and a row its sheet no longer has keeps your saved copy.
+
+## Edit Mode, on Pro+
+
+**Edit Mode** lets you rewrite your saved rows in your own words, handy for adding your own notes or simplifying something for future-you. Press **Edit Mode**, click any cell of a saved row and rewrite it; **Save Edits** keeps your changes and **Cancel** drops them. An edited row is **kept as you wrote it**: updates skip it, and Check for Updates marks it light red instead. On other plans the button is greyed out, with an **Upgrade** link under it.
 
 ## Find your way around
 
-On a computer, the panel down the left side is a map of your Vault: **Favourites** (your starred rows, grouped by sheet) and **Custom tables**, each with its subpages and how many sheets or tables are on each one. Click any of them to open it.
+On a computer, two panels frame the page.
 
-- **+ New subpage** adds one right there.
-- Hover a subpage for the **pencil** (rename) and the **bin** (delete). Deleting a subpage moves whatever was on it back to your main one, so nothing is lost.
-- **Drag** a sheet or table from **On this page** on the right onto a subpage on the left to move it there. On a phone, the folder button beside a sheet's title does the same.
+**The left panel is your whole Vault:** Favourites and Custom, each split into subpages, with a number beside each subpage for how much it holds. Click a subpage to open it.
 
-A new row you star joins its sheet wherever you filed it, and a sheet you save for the first time starts on your main subpage.
+- New rows land on **Main**. **New subpage** adds one right there.
+- Point at a subpage for the **pencil** (rename) and the **bin** (delete). Deleting a subpage moves whatever was on it back to Main, so nothing is lost.
+
+**The right panel, On this page,** lists every sheet or table on the subpage you're on, with how many rows you saved from each.
+
+- Click a name to **jump** to it.
+- Drag a name **up or down** to change the order of the page.
+- Drag a name **onto a subpage** in the left panel to move it there, with all its rows.
+
+On a phone, the **arrow button** beside a sheet's title moves it to another subpage. A new row you star joins its sheet wherever you filed it, and in your Custom tables, a row can move to another of your tables with its own move button.
+
+## Quick Index and Mind Map, built for you
+
+Just like on our cheat sheets, every subpage gets a **Quick Index** and a **Mind Map** that build themselves as you save:
+
+- The **Quick Index** lists every row on the subpage, grouped by sheet. Click a row to jump to it, or type in its search box to narrow it, and the Mind Map follows.
+- The **Mind Map** draws the same rows: My Vault in the middle, each sheet around it, its rows on the branches. Hover a row for a preview and click it to jump there (on a phone, tap it).
+
+## Explain with AI
+
+The same **[AI buttons](ai-explanations.md)** as on a cheat sheet work here too:
+
+- The sparkle on a table explains **the whole table**: what it covers and how its rows group.
+- Each row has **its own pair**: one explains the row, the other shows where it is used in real work.
+- Your **Custom** tables have the same buttons, and they explain what you wrote.
 
 ## Share a custom table
 
@@ -33,7 +64,9 @@ Made a table worth passing on? Press the **share** button on it and **Create lin
 
 A copy follows the copier's own plan, so on a smaller plan they may get the first rows only.
 
-**Edit Mode** lets you rewrite the cells of a saved row in your own words, handy for adding your own notes or simplifying something for future-you.
+## Empty so far?
+
+If you haven't starred anything yet, the page's tutorial shows **a sample sheet** while it walks you through the panels, the Quick Index and the Mind Map. It is only an example, and it goes away when the tutorial ends.
 
 ## What's included with each plan
 

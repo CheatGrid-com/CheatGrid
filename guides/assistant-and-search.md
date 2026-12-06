@@ -4,11 +4,15 @@ Two fast ways to find exactly what you need across the whole library.
 
 ## Search
 
-The search box at the top searches **every cheat sheet instantly** as you type. It's fuzzy, so you don't have to spell things perfectly or know the exact title. Results show which topics match, and small badges tell you when a topic also has a **practice test** or a **flashcard deck**, so you can jump straight to whichever you want. Open search from anywhere with **Ctrl / ⌘ + K**, and use the arrow keys and Enter to move through results without leaving the keyboard.
+The search box at the top searches **every cheat sheet instantly** as you type, by title on the left and inside the sheets on the right. Type the words you remember in any order: a word you're still typing, a word with a typo or two, or a name written with dots and underscores (`kubectl rollout undo`, `aws_instance`, `node.js` or `nodejs`) all land. When a word matches nothing, search fixes it and tells you, **Showing results for** the word it used. Results show which topics match, and small badges tell you when a topic also has a **practice test** or a **flashcard deck**, so you can jump straight to whichever you want. Open search from anywhere with **Ctrl / ⌘ + K**, and use the arrow keys and Enter to move through results without leaving the keyboard.
+
+Inside the sheets, a result needs **every word you typed**. The ones that hold them together, in one row or one table, come first, then the ones that mention them most often. Want an exact phrase? Put it in quotes, like `"interactive rebase"`. Every filter box on the site, on index pages, Stats, My Vault and inside a sheet, follows the same rules, so it finds what this search would.
 
 Looking for a part of the site rather than a topic? Type its name, like **flashcards**, **pricing** or **my vault**, and that page comes up first, marked **PAGE**.
 
 If something's behind a subscription, you'll still see a short preview of where your search term shows up, a peek at what's inside before you unlock it.
+
+The main pages (Cheat Sheets, Flashcards, Practice Tests, Certifications, Roadmaps, Cookbooks) each have a search box of their own that looks **inside every category**, down to what's in it (each sheet, deck, test, certification, roadmap step or recipe), so you can type a topic without knowing where it lives.
 
 Already on a cheat sheet? The search box right above its first table filters that sheet instead: rows without your words, in any column, disappear, and your words are highlighted in the rows that stay (more in the **[Cheat Sheets guide](cheat-sheets.md)**).
 

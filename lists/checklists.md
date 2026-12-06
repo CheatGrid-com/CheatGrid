@@ -2,7 +2,7 @@
 
 > Checklists for the work that actually happens: a real task in the order you meet it, Must checks first, with stop signs and "How to verify" under every check. Browse them all at **[cheatgrid.com/checklists](https://www.cheatgrid.com/checklists)**.
 
-**536 checklists** with **21,658 checks**, across **65 roadmaps** (399 more listings shared between roadmaps).
+**1,561 checklists** with **63,258 checks**, across **65 roadmaps** (1,054 more listings shared between roadmaps).
 
 <!-- AUTO-GENERATED: do not edit by hand. Regenerate with the scripts in Scripts/For_CheatGrid_Public/. -->
 
@@ -24,6 +24,47 @@
 - [Building a tool server for agents](https://www.cheatgrid.com/checklists/ai-agents-builder/building-a-tool-server-for-agents) (from Building AI Agents)
 - [Building a fine-tuning dataset](https://www.cheatgrid.com/checklists/generative-ai-for-developers/building-a-fine-tuning-dataset) (from Generative AI & LLM Engineering)
 - [Tracing and monitoring agents in production](https://www.cheatgrid.com/checklists/ai-agents-builder/tracing-and-monitoring-agents-in-production) (from Building AI Agents)
+- [Changing the model behind an agent](https://www.cheatgrid.com/checklists/ai-agents-builder/changing-the-model-behind-an-agent) (from Building AI Agents)
+- [Changing an agent's system prompt](https://www.cheatgrid.com/checklists/ai-agents-builder/changing-an-agents-system-prompt) (from Building AI Agents)
+- [Designing tools an agent can call](https://www.cheatgrid.com/checklists/ai-agents-builder/designing-tools-an-agent-can-call) (from Building AI Agents)
+- [Managing an agent's memory and context](https://www.cheatgrid.com/checklists/ai-agents-builder/managing-an-agents-memory-and-context) (from Building AI Agents)
+- [Putting guardrails on an agent's actions](https://www.cheatgrid.com/checklists/ai-agents-builder/putting-guardrails-on-an-agents-actions) (from Building AI Agents)
+- [Building an eval suite for an agent](https://www.cheatgrid.com/checklists/ai-agents-builder/building-an-eval-suite-for-an-agent) (from Building AI Agents)
+- [Agent did the wrong thing](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-did-the-wrong-thing) (from Building AI Agents)
+- [Agent stuck looping or never finishing](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-stuck-looping-or-never-finishing) (from Building AI Agents)
+- [Agent too slow to respond](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-too-slow-to-respond) (from Building AI Agents)
+- [Fine-tuning a model with LoRA](https://www.cheatgrid.com/checklists/generative-ai-for-developers/fine-tuning-a-model-with-lora) (from Generative AI & LLM Engineering)
+- [Handling app secrets and API keys](https://www.cheatgrid.com/checklists/web-security-essentials/handling-app-secrets-and-api-keys) (from Web & Application Security)
+- [Choosing a model for an LLM feature](https://www.cheatgrid.com/checklists/ai-engineer/choosing-a-model-for-an-llm-feature): Starting a feature and picking which hosted or open model will answer, before the prompt gets tuned to one model's quirks. *43 checks, 9 Must*
+- [Assembling context for each LLM call](https://www.cheatgrid.com/checklists/ai-engineer/assembling-context-for-each-llm-call): Instructions, user data, retrieved text and history all compete for the prompt, and you decide what goes in, in what order. *42 checks, 9 Must*
+- [Choosing and changing an embedding model](https://www.cheatgrid.com/checklists/ai-engineer/choosing-and-changing-an-embedding-model): Setting up semantic search or RAG and deciding which embedding model will turn your documents and queries into vectors. *41 checks, 9 Must*
+- [Keeping a RAG index up to date](https://www.cheatgrid.com/checklists/ai-engineer/keeping-a-rag-index-up-to-date): Source documents keep changing after the RAG feature launched, and answers must follow edits, new files and deletions. *28 checks, 9 Must*
+- [Streaming LLM responses to the user](https://www.cheatgrid.com/checklists/ai-engineer/streaming-llm-responses-to-the-user): Users wait too long for a full reply, so you show the answer as it is generated in a web or mobile UI. *44 checks, 8 Must*
+- [Sending images and documents to a model](https://www.cheatgrid.com/checklists/ai-engineer/sending-images-and-documents-to-a-model): A feature must read screenshots, photos, scans or PDFs that users upload, not only typed text. *44 checks, 8 Must*
+- [Grading outputs with an LLM judge](https://www.cheatgrid.com/checklists/ai-engineer/grading-outputs-with-an-llm-judge): There are too many outputs to read by hand, so you want a model to score answers in evals or on live traffic. *43 checks, 8 Must*
+- [Reviewing LLM traces for failure patterns](https://www.cheatgrid.com/checklists/ai-engineer/reviewing-llm-traces-for-failure-patterns): The feature is live, traces are piling up, and you sit down to find out how it really fails. *41 checks, 9 Must*
+- [Adding content moderation to an LLM feature](https://www.cheatgrid.com/checklists/ai-engineer/adding-content-moderation-to-an-llm-feature): Before users can type anything into a feature, deciding what it must refuse to read and write. *43 checks, 9 Must*
+- [Routing LLM calls through a gateway](https://www.cheatgrid.com/checklists/ai-engineer/routing-llm-calls-through-a-gateway): Several features, teams or providers now call models, and you want one place for keys, routing, limits and logs. *45 checks, 9 Must*
+- [LLM calls failing or timing out](https://www.cheatgrid.com/checklists/ai-engineer/llm-calls-failing-or-timing-out): Requests to the model start returning rate limit errors, server errors or hanging, and users see failures. *43 checks, 7 Must*
+- [LLM feature quality suddenly dropped](https://www.cheatgrid.com/checklists/ai-engineer/llm-feature-quality-suddenly-dropped): Users or evals say answers got worse this week, and nobody remembers changing the feature. *43 checks, 9 Must*
+- [Plugging existing tool servers into an agent](https://www.cheatgrid.com/checklists/ai-agents-builder/plugging-existing-tool-servers-into-an-agent) (from Building AI Agents)
+- [Choosing an agent framework](https://www.cheatgrid.com/checklists/ai-agents-builder/choosing-an-agent-framework) (from Building AI Agents)
+- [Handling personal data in an agent](https://www.cheatgrid.com/checklists/ai-agents-builder/handling-personal-data-in-an-agent) (from Building AI Agents)
+- [Agent giving different results each run](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-giving-different-results-each-run) (from Building AI Agents)
+- [Adding vector search to a database](https://www.cheatgrid.com/checklists/sql-and-databases/adding-vector-search-to-a-database) (from SQL & Relational Databases)
+- [Serving an open-weight model in production](https://www.cheatgrid.com/checklists/generative-ai-for-developers/serving-an-open-weight-model-in-production) (from Generative AI & LLM Engineering)
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [Running LLM evals on every change](https://www.cheatgrid.com/checklists/ai-engineer/running-llm-evals-on-every-change): You want prompt, model or retrieval changes checked automatically before merge, instead of someone eyeballing a few outputs. *42 checks, 9 Must*
+- [Adding caching to LLM calls](https://www.cheatgrid.com/checklists/ai-engineer/adding-caching-to-llm-calls): You see the same prompts, documents or questions sent to a model again and again and want to cut cost and wait time. *43 checks, 9 Must*
+- [Respecting document permissions in RAG](https://www.cheatgrid.com/checklists/ai-engineer/respecting-document-permissions-in-rag): Your assistant answers from company documents that not everyone may see, and every answer must use only what the asking user can open. *44 checks, 9 Must*
+- [Choosing prompting, RAG or fine-tuning](https://www.cheatgrid.com/checklists/ai-engineer/choosing-prompting-rag-or-fine-tuning): A feature is not good enough with a plain prompt and the team debates adding retrieval or training a model. *34 checks, 9 Must*
+- [LLM feature responding too slowly](https://www.cheatgrid.com/checklists/ai-engineer/llm-feature-responding-too-slowly): Users or a latency dashboard say an LLM-backed feature takes too long, and you need to find where the seconds go. *39 checks, 9 Must*
+- [Collecting user feedback on LLM answers](https://www.cheatgrid.com/checklists/ai-engineer/collecting-user-feedback-on-llm-answers): An LLM feature is live and you want ratings, corrections and complaints to tell you what is failing and feed your evals. *44 checks, 9 Must*
+- [Rate limiting a public endpoint](https://www.cheatgrid.com/checklists/web-security-essentials/rate-limiting-a-public-endpoint) (from Web & Application Security)
+- [Releasing a feature behind a flag](https://www.cheatgrid.com/checklists/full-stack-developer/releasing-a-feature-behind-a-flag) (from Full Stack Developer)
+- [Model inference too slow or costly](https://www.cheatgrid.com/checklists/generative-ai-for-developers/model-inference-too-slow-or-costly) (from Generative AI & LLM Engineering)
+- [Deploying an agent as a service](https://www.cheatgrid.com/checklists/ai-agents-builder/deploying-an-agent-as-a-service) (from Building AI Agents)
+- [Letting an agent run code it writes](https://www.cheatgrid.com/checklists/ai-agents-builder/letting-an-agent-run-code-it-writes) (from Building AI Agents)
 
 ### Android Developer
 
@@ -39,6 +80,25 @@
 - [App crashing or freezing in production](https://www.cheatgrid.com/checklists/android-developer/app-crashing-or-freezing-in-production): Crash or freeze rates climb in store vitals or crash reports after a release, or users report the app hanging. *45 checks, 9 Must*
 - [Estimating work as a team](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/estimating-work-as-a-team) (from Agile & Scrum in Practice)
 - [Reviewing an AI-written pull request](https://www.cheatgrid.com/checklists/ai-assisted-coding/reviewing-an-ai-written-pull-request) (from AI-Assisted Coding)
+- [Running work while the app is closed](https://www.cheatgrid.com/checklists/android-developer/running-work-while-the-app-is-closed): When a feature has to sync, upload, refresh or remind the user while the app is in the background or fully closed. *45 checks, 9 Must*
+- [Keeping app data available offline](https://www.cheatgrid.com/checklists/android-developer/keeping-app-data-available-offline): When a screen must show data with no network, or changes the user makes offline must reach the server later. *42 checks, 9 Must*
+- [Screen state lost after rotation or backgrounding](https://www.cheatgrid.com/checklists/android-developer/screen-state-lost-after-rotation-or-backgrounding): When a form clears, a scroll position jumps or a screen resets after the user rotates, resizes, or comes back to the app later. *39 checks, 9 Must*
+- [Sharing app logic with an iOS app](https://www.cheatgrid.com/checklists/android-developer/sharing-app-logic-with-an-ios-app): When the team decides the Android and iOS apps should share networking, data or business rules instead of writing them twice. *42 checks, 9 Must*
+- [Upgrading the build tools and libraries](https://www.cheatgrid.com/checklists/android-developer/upgrading-the-build-tools-and-libraries): When a library needs a newer build plugin or language version, a security fix lands, or the build has drifted months behind. *34 checks, 9 Must*
+- [Raising the app's target SDK level](https://www.cheatgrid.com/checklists/android-developer/raising-the-apps-target-sdk-level): When Google Play's yearly deadline to target a recent Android version approaches, or the Play Console warns that updates will be blocked. *36 checks, 9 Must*
+- [App feels janky or slow to start](https://www.cheatgrid.com/checklists/android-developer/app-feels-janky-or-slow-to-start): When scrolling stutters, animations drop frames, or users and Play vitals say the app takes too long to open. *35 checks, 8 Must*
+- [Bug only on some devices or versions](https://www.cheatgrid.com/checklists/android-developer/bug-only-on-some-devices-or-versions): When a bug report or crash cluster comes from certain phone brands, Android versions or screen types and you cannot reproduce it yourself. *42 checks, 8 Must*
+- [Automating tests for a mobile app](https://www.cheatgrid.com/checklists/qa-automation-engineer/automating-tests-for-a-mobile-app) (from QA Automation Engineer)
+- [Building UI before the API is ready](https://www.cheatgrid.com/checklists/frontend-developer/building-ui-before-the-api-is-ready) (from Frontend Developer)
+- [Asking users for app permissions](https://www.cheatgrid.com/checklists/android-developer/asking-users-for-app-permissions): Adding a feature that needs the camera, location, contacts, notifications or other protected data, before writing the request code. *41 checks, 9 Must*
+- [Making app screens accessible](https://www.cheatgrid.com/checklists/android-developer/making-app-screens-accessible): Building or reviewing a screen and wanting it usable with a screen reader, larger text, switch access or a keyboard. *42 checks, 9 Must*
+- [Changing an on-device database already shipped](https://www.cheatgrid.com/checklists/android-developer/changing-an-on-device-database-already-shipped): About to add, rename or drop a column or table in a local database that real users already have on their phones. *35 checks, 9 Must*
+- [Adding account sign-in to the app](https://www.cheatgrid.com/checklists/android-developer/adding-account-sign-in-to-the-app): Starting the login, sign-up or account screens of an app that talks to your own backend or an identity provider. *45 checks, 9 Must*
+- [Automating release builds and store uploads](https://www.cheatgrid.com/checklists/android-developer/automating-release-builds-and-store-uploads): Moving from building releases on one laptop to a pipeline that builds, tests, signs and uploads every release. *44 checks, 9 Must*
+- [Release build broken but debug build works](https://www.cheatgrid.com/checklists/android-developer/release-build-broken-but-debug-works): The app runs fine from the IDE but crashes, misbehaves or fails to build once it is shrunk and signed for release. *38 checks, 9 Must*
+- [Builds taking too long on every change](https://www.cheatgrid.com/checklists/android-developer/builds-taking-too-long-on-every-change): Waiting minutes for a build after a small change, on your machine or in CI. *44 checks, 8 Must*
+- [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git) (from Full Stack Developer)
+- [Fixing a flaky automated test](https://www.cheatgrid.com/checklists/qa-automation-engineer/fixing-a-flaky-automated-test) (from QA Automation Engineer)
 
 ### Backend Developer
 
@@ -51,27 +111,74 @@
 - [Getting a new service production ready](https://www.cheatgrid.com/checklists/backend-developer/getting-a-new-service-production-ready): A new API or service is about to take real traffic for the first time and you want a last review before launch. *45 checks, 9 Must*
 - [API endpoint suddenly slow](https://www.cheatgrid.com/checklists/backend-developer/api-endpoint-suddenly-slow): An endpoint that used to be fast now takes seconds, users complain, or the latency graph has climbed. *45 checks, 8 Must*
 - [Error rate spiking in production](https://www.cheatgrid.com/checklists/backend-developer/error-rate-spiking-in-production): Alerts fire or users report failures, and the share of failing requests has jumped well above its normal level. *38 checks, 7 Must*
+- [Upgrading a framework or runtime](https://www.cheatgrid.com/checklists/backend-developer/upgrading-a-framework-or-runtime): You are about to bump a framework, library or the language runtime your service runs on to a new major version. *44 checks, 8 Must*
 - [Handling untrusted input in backend code](https://www.cheatgrid.com/checklists/web-security-essentials/handling-untrusted-input-in-backend-code) (from Web & Application Security)
+- [Adding authorization checks to API endpoints](https://www.cheatgrid.com/checklists/web-security-essentials/adding-authorization-checks-to-api-endpoints) (from Web & Application Security)
 - [Issuing and validating JWTs](https://www.cheatgrid.com/checklists/web-security-essentials/issuing-and-validating-jwts) (from Web & Application Security)
 - [Setting up login sessions and cookies](https://www.cheatgrid.com/checklists/web-security-essentials/setting-up-login-sessions-and-cookies) (from Web & Application Security)
 - [Storing and checking user passwords](https://www.cheatgrid.com/checklists/web-security-essentials/storing-and-checking-user-passwords) (from Web & Application Security)
 - [Adding sign-in with an OAuth provider](https://www.cheatgrid.com/checklists/web-security-essentials/adding-sign-in-with-an-oauth-provider) (from Web & Application Security)
 - [Handling app secrets and API keys](https://www.cheatgrid.com/checklists/web-security-essentials/handling-app-secrets-and-api-keys) (from Web & Application Security)
+- [Rate limiting a public endpoint](https://www.cheatgrid.com/checklists/web-security-essentials/rate-limiting-a-public-endpoint) (from Web & Application Security)
+- [Fixing a reported security vulnerability](https://www.cheatgrid.com/checklists/web-security-essentials/fixing-a-reported-security-vulnerability) (from Web & Application Security)
 - [Designing a new REST API](https://www.cheatgrid.com/checklists/api-design/designing-a-new-rest-api) (from API Design)
 - [Changing a live API without breaking clients](https://www.cheatgrid.com/checklists/api-design/changing-a-live-api-without-breaking-clients) (from API Design)
+- [Making write endpoints safe to retry](https://www.cheatgrid.com/checklists/api-design/making-write-endpoints-safe-to-retry) (from API Design)
 - [Building a test suite for an API](https://www.cheatgrid.com/checklists/api-design/building-a-test-suite-for-an-api) (from API Design)
+- [Requests failing with 401 or 403](https://www.cheatgrid.com/checklists/api-design/requests-failing-with-401-or-403) (from API Design)
 - [Security review before an API goes live](https://www.cheatgrid.com/checklists/api-design/security-review-before-an-api-goes-live) (from API Design)
 - [Sending webhooks from your API](https://www.cheatgrid.com/checklists/api-design/sending-webhooks-from-your-api) (from API Design)
+- [Long-running operations behind an API](https://www.cheatgrid.com/checklists/api-design/long-running-operations-behind-an-api) (from API Design)
 - [Choosing indexes for a table](https://www.cheatgrid.com/checklists/sql-and-databases/choosing-indexes-for-a-table) (from SQL & Relational Databases)
 - [Slow query in production](https://www.cheatgrid.com/checklists/sql-and-databases/slow-query-in-production) (from SQL & Relational Databases)
 - [Handling concurrent updates to the same data](https://www.cheatgrid.com/checklists/sql-and-databases/handling-concurrent-updates-to-the-same-data) (from SQL & Relational Databases)
 - [Queries stuck waiting on locks](https://www.cheatgrid.com/checklists/sql-and-databases/queries-stuck-waiting-on-locks) (from SQL & Relational Databases)
+- [Running out of database connections](https://www.cheatgrid.com/checklists/sql-and-databases/running-out-of-database-connections) (from SQL & Relational Databases)
 - [Running a one-off data fix in production](https://www.cheatgrid.com/checklists/sql-and-databases/running-a-one-off-data-fix-in-production) (from SQL & Relational Databases)
 - [Caching database reads](https://www.cheatgrid.com/checklists/system-design/caching-database-reads) (from System Design)
+- [Cache serving stale or wrong data](https://www.cheatgrid.com/checklists/system-design/cache-serving-stale-or-wrong-data) (from System Design)
 - [Adding a message queue between services](https://www.cheatgrid.com/checklists/system-design/adding-a-message-queue-between-services) (from System Design)
+- [Queue backlog keeps growing](https://www.cheatgrid.com/checklists/system-design/queue-backlog-keeps-growing) (from System Design)
 - [Rolling back a bad release](https://www.cheatgrid.com/checklists/devops-engineer/rolling-back-a-bad-release) (from DevOps Engineer)
 - [Containerizing an application](https://www.cheatgrid.com/checklists/devops-engineer/containerizing-an-application) (from DevOps Engineer)
 - [Program memory keeps growing](https://www.cheatgrid.com/checklists/computer-science-fundamentals/program-memory-keeps-growing) (from Computer Science Fundamentals)
+- [Wrapping work in a database transaction](https://www.cheatgrid.com/checklists/backend-developer/wrapping-work-in-a-database-transaction): When one request or job writes to several rows or tables that must all succeed or all fail together. *30 checks, 9 Must*
+- [Background jobs running twice or going missing](https://www.cheatgrid.com/checklists/backend-developer/background-jobs-running-twice-or-going-missing): When users get duplicate emails or charges, or results a job should have produced never show up. *45 checks, 8 Must*
+- [Running scheduled jobs in a service](https://www.cheatgrid.com/checklists/backend-developer/running-scheduled-jobs-in-a-service): When a service needs work done on a timer: nightly cleanups, hourly syncs, reminder sends, report builds. *40 checks, 8 Must*
+- [Accepting file uploads in an API](https://www.cheatgrid.com/checklists/backend-developer/accepting-file-uploads-in-an-api): When users need to send images, documents or data imports to your service through an endpoint. *43 checks, 9 Must*
+- [Requests failing with 502 or 504](https://www.cheatgrid.com/checklists/backend-developer/requests-failing-with-502-or-504): When clients get bad gateway or gateway timeout errors from the proxy or load balancer in front of your service. *45 checks, 7 Must*
+- [Server bug that only happens in production](https://www.cheatgrid.com/checklists/backend-developer/server-bug-only-happening-in-production): When a user reports wrong results or a failure from the API that you cannot make happen on your machine or in tests. *43 checks, 9 Must*
+- [Sending emails from your service](https://www.cheatgrid.com/checklists/backend-developer/sending-emails-from-your-service): When a feature needs to send sign-up confirmations, password resets, receipts or alerts by email. *44 checks, 8 Must*
+- [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
+- [Connection refused or timing out](https://www.cheatgrid.com/checklists/computer-science-fundamentals/connection-refused-or-timing-out) (from Computer Science Fundamentals)
+- [Query returning wrong or duplicate rows](https://www.cheatgrid.com/checklists/sql-and-databases/query-returning-wrong-or-duplicate-rows) (from SQL & Relational Databases)
+- [Keeping data consistent across services](https://www.cheatgrid.com/checklists/system-design/keeping-data-consistent-across-services) (from System Design)
+- [Latency climbing as traffic grows](https://www.cheatgrid.com/checklists/system-design/latency-climbing-as-traffic-grows) (from System Design)
+- [Setting up CI/CD for a service](https://www.cheatgrid.com/checklists/devops-engineer/building-a-ci-cd-pipeline-for-a-service) (from DevOps Engineer)
+- [Container keeps crashing or restarting](https://www.cheatgrid.com/checklists/devops-engineer/container-keeps-crashing-or-restarting) (from DevOps Engineer)
+- [Digging through logs for an answer](https://www.cheatgrid.com/checklists/linux-command-line/digging-through-logs-for-an-answer) (from Linux & the Command Line)
+- [Adding an endpoint to an existing API](https://www.cheatgrid.com/checklists/backend-developer/adding-an-endpoint-to-an-existing-api): You are adding a new route to a service that already serves real users, and want it right before review. *42 checks, 9 Must*
+- [Testing code that talks to a database](https://www.cheatgrid.com/checklists/backend-developer/testing-code-that-talks-to-a-database): You are writing tests for a query, repository or endpoint that reads and writes real tables, and want them to catch real bugs. *40 checks, 9 Must*
+- [Endpoint running too many database queries](https://www.cheatgrid.com/checklists/backend-developer/endpoint-running-too-many-database-queries): Logs or a trace show one request firing dozens or hundreds of nearly identical queries, and response time grows with the data. *39 checks, 9 Must*
+- [Reviewing a backend code change](https://www.cheatgrid.com/checklists/backend-developer/reviewing-a-backend-code-change): A teammate's pull request touching server code, the database or background jobs is waiting for your review. *40 checks, 9 Must*
+- [Logs useless when debugging an issue](https://www.cheatgrid.com/checklists/backend-developer/logs-useless-when-debugging-an-issue): Something broke in production and the logs exist, but you cannot tell which request, user or job a line belongs to. *40 checks, 8 Must*
+- [Paginating and filtering a list endpoint](https://www.cheatgrid.com/checklists/api-design/paginating-and-filtering-a-list-endpoint) (from API Design)
+- [Designing error responses for an API](https://www.cheatgrid.com/checklists/api-design/designing-error-responses-for-an-api) (from API Design)
+- [Receiving webhooks from another service](https://www.cheatgrid.com/checklists/api-design/receiving-webhooks-from-another-service) (from API Design)
+- [Caching API responses over HTTP](https://www.cheatgrid.com/checklists/api-design/caching-api-responses-over-http) (from API Design)
+- [Making service calls fail safely](https://www.cheatgrid.com/checklists/system-design/making-service-calls-fail-safely) (from System Design)
+- [Protecting a service from overload](https://www.cheatgrid.com/checklists/system-design/protecting-a-service-from-overload) (from System Design)
+- [API responses leaking sensitive fields](https://www.cheatgrid.com/checklists/web-security-essentials/api-responses-leaking-sensitive-fields) (from Web & Application Security)
+- [Keeping tenant data apart](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tenant-data-apart) (from Web & Application Security)
+- [Authenticating calls between your services](https://www.cheatgrid.com/checklists/web-security-essentials/authenticating-calls-between-your-services) (from Web & Application Security)
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [Database migrations failing or out of sync](https://www.cheatgrid.com/checklists/full-stack-developer/database-migrations-failing-or-out-of-sync) (from Full Stack Developer)
+- [Releasing a feature behind a flag](https://www.cheatgrid.com/checklists/full-stack-developer/releasing-a-feature-behind-a-flag) (from Full Stack Developer)
+- [Data deleted or overwritten by mistake](https://www.cheatgrid.com/checklists/sql-and-databases/data-deleted-or-overwritten-by-mistake) (from SQL & Relational Databases)
+- [Times and dates coming out wrong](https://www.cheatgrid.com/checklists/computer-science-fundamentals/times-and-dates-coming-out-wrong) (from Computer Science Fundamentals)
+- [Tests pass locally but fail in CI](https://www.cheatgrid.com/checklists/qa-automation-engineer/tests-passing-locally-failing-in-ci) (from QA Automation Engineer)
+- [Managing app config across environments](https://www.cheatgrid.com/checklists/devops-engineer/managing-app-config-across-environments) (from DevOps Engineer)
+- [Running a load test before release](https://www.cheatgrid.com/checklists/qa-automation-engineer/running-a-load-test-before-release) (from QA Automation Engineer)
 
 ### BI Analyst
 
@@ -87,6 +194,31 @@
 - [Specifying a new report or dashboard](https://www.cheatgrid.com/checklists/business-analysis/specifying-a-new-report-or-dashboard) (from Business Analyst Essentials)
 - [Report refresh failing after publishing](https://www.cheatgrid.com/checklists/excel-to-power-bi/report-refresh-failing-after-publishing) (from Business Analytics: Excel to Power BI)
 - [Preparing a model for self-service reporting](https://www.cheatgrid.com/checklists/excel-to-power-bi/preparing-a-model-for-self-service-reporting) (from Business Analytics: Excel to Power BI)
+- [Drowning in ad hoc data requests](https://www.cheatgrid.com/checklists/data-analyst/drowning-in-ad-hoc-data-requests) (from Data Analyst)
+- [Measure showing wrong totals or subtotals](https://www.cheatgrid.com/checklists/business-intelligence-analyst/measure-showing-wrong-totals-or-subtotals): A measure looks right on each row, but the total, a subtotal or a filtered view shows a number nobody can explain. *38 checks, 7 Must*
+- [Building a shared semantic layer](https://www.cheatgrid.com/checklists/business-intelligence-analyst/building-a-shared-semantic-layer): Several tools, teams or apps need the same metrics, and you want one place that defines them instead of each copy drifting apart. *45 checks, 8 Must*
+- [Building time comparison measures](https://www.cheatgrid.com/checklists/business-intelligence-analyst/building-time-comparison-measures): A report needs year to date, prior year, rolling or same period last year figures next to the current value. *44 checks, 9 Must*
+- [Certifying a dataset as trusted](https://www.cheatgrid.com/checklists/business-intelligence-analyst/certifying-a-dataset-as-trusted): A dataset or model is about to be marked as the official source others should build on, or someone asks for that badge. *40 checks, 9 Must*
+- [Setting KPI targets and thresholds](https://www.cheatgrid.com/checklists/business-intelligence-analyst/setting-kpi-targets-and-thresholds): A dashboard's KPIs need targets, warning levels and alerts so readers know when a number calls for action. *45 checks, 8 Must*
+- [Making a dashboard near real time](https://www.cheatgrid.com/checklists/business-intelligence-analyst/making-a-dashboard-near-real-time): The business asks for live or minute by minute numbers on a dashboard that today refreshes once or twice a day. *45 checks, 9 Must*
+- [Dashboard nobody uses or acts on](https://www.cheatgrid.com/checklists/business-intelligence-analyst/dashboard-nobody-uses-or-acts-on): Usage logs show few views, or people look at it but meetings still run on spreadsheets and gut feel. *36 checks, 9 Must*
+- [Report file growing too large](https://www.cheatgrid.com/checklists/excel-to-power-bi/report-file-growing-too-large) (from Business Analytics: Excel to Power BI)
+- [Handing over a report you built](https://www.cheatgrid.com/checklists/excel-to-power-bi/handing-over-a-report-you-built) (from Business Analytics: Excel to Power BI)
+- [Building a what-if scenario model](https://www.cheatgrid.com/checklists/excel-to-power-bi/building-a-what-if-scenario-model) (from Business Analytics: Excel to Power BI)
+- [Modeling a many-to-many relationship](https://www.cheatgrid.com/checklists/business-intelligence-analyst/modeling-a-many-to-many-relationship): A customer belongs to several segments, or an account to several owners, and a plain one-to-many join double counts. *41 checks, 8 Must*
+- [Users seeing data they should not](https://www.cheatgrid.com/checklists/business-intelligence-analyst/users-seeing-data-they-should-not): Someone reports seeing another region's or customer's figures, or a restricted column shows up where it should be hidden. *44 checks, 9 Must*
+- [Setting up a BI deployment pipeline](https://www.cheatgrid.com/checklists/business-intelligence-analyst/setting-up-a-bi-deployment-pipeline): Reports and models are edited straight in production and a bad change has already reached users once. *44 checks, 9 Must*
+- [Cleaning up duplicate and unused reports](https://www.cheatgrid.com/checklists/business-intelligence-analyst/cleaning-up-duplicate-and-unused-reports): The report list has grown past what anyone can name, users find three versions of one number, and nobody knows what is safe to delete. *43 checks, 9 Must*
+- [Model refresh taking too long](https://www.cheatgrid.com/checklists/business-intelligence-analyst/model-refresh-taking-too-long): The scheduled refresh keeps running longer, now overlaps business hours or times out, and morning reports show stale data. *44 checks, 9 Must*
+- [Checking data after each model refresh](https://www.cheatgrid.com/checklists/business-intelligence-analyst/checking-data-after-each-model-refresh): A refresh succeeded but loaded half the rows, and nobody noticed until a manager quoted the number. *39 checks, 9 Must*
+- [Building a date table for a model](https://www.cheatgrid.com/checklists/excel-to-power-bi/building-a-date-table-for-a-model) (from Business Analytics: Excel to Power BI)
+- [Writing a measure that changes the filters](https://www.cheatgrid.com/checklists/excel-to-power-bi/writing-a-measure-that-changes-the-filters) (from Business Analytics: Excel to Power BI)
+- [Query breaking after the source changed](https://www.cheatgrid.com/checklists/excel-to-power-bi/query-breaking-after-the-source-changed) (from Business Analytics: Excel to Power BI)
+- [Blank category showing up in visuals](https://www.cheatgrid.com/checklists/excel-to-power-bi/blank-category-showing-up-in-visuals) (from Business Analytics: Excel to Power BI)
+- [Comparing budget against actuals](https://www.cheatgrid.com/checklists/excel-to-power-bi/comparing-budget-against-actuals) (from Business Analytics: Excel to Power BI)
+- [Users exporting everything to spreadsheets](https://www.cheatgrid.com/checklists/excel-to-power-bi/users-exporting-everything-to-spreadsheets) (from Business Analytics: Excel to Power BI)
+- [Making a report page accessible](https://www.cheatgrid.com/checklists/excel-to-power-bi/making-a-report-page-accessible) (from Business Analytics: Excel to Power BI)
+- [Sharing data that holds personal details](https://www.cheatgrid.com/checklists/data-analyst/sharing-data-that-holds-personal-details) (from Data Analyst)
 
 ### Blockchain Developer
 
@@ -98,6 +230,25 @@
 - [Transaction reverting or stuck pending](https://www.cheatgrid.com/checklists/blockchain-developer/transaction-reverting-or-stuck-pending): When a transaction from your dApp, script or a user fails with a revert, burns gas for nothing, or sits pending without confirming. *37 checks, 7 Must*
 - [Upgrading a deployed contract](https://www.cheatgrid.com/checklists/blockchain-developer/upgrading-a-deployed-contract): When a live contract needs a fix or a new feature and you plan a proxy upgrade or a move to a new contract. *45 checks, 9 Must*
 - [Handling app secrets and API keys](https://www.cheatgrid.com/checklists/web-security-essentials/handling-app-secrets-and-api-keys) (from Web & Application Security)
+- [Writing a new token contract](https://www.cheatgrid.com/checklists/blockchain-developer/writing-a-new-token-contract): You are about to write and launch a fungible token or an NFT collection contract for a project. *40 checks, 8 Must*
+- [Verifying signed messages in a contract](https://www.cheatgrid.com/checklists/blockchain-developer/verifying-signed-messages-in-a-contract): Your contract will accept an off-chain signature, such as a gasless approval, a meta-transaction, an allowlist entry or an order. *40 checks, 9 Must*
+- [Deploying contracts to another chain](https://www.cheatgrid.com/checklists/blockchain-developer/deploying-contracts-to-another-chain): A contract that already runs on one chain is about to go live on a rollup or another chain as well. *36 checks, 8 Must*
+- [Setting up admin roles and keys](https://www.cheatgrid.com/checklists/blockchain-developer/setting-up-admin-roles-and-keys): A contract has owner or admin powers and you are deciding who holds them, before launch or right after it. *38 checks, 9 Must*
+- [Setting up monitoring for live contracts](https://www.cheatgrid.com/checklists/blockchain-developer/setting-up-monitoring-for-live-contracts): A contract holds real funds and you are deciding what to watch on-chain and who gets alerted. *45 checks, 9 Must*
+- [Live contract being exploited](https://www.cheatgrid.com/checklists/blockchain-developer/live-contract-being-exploited): Funds are leaving your contract in a way nobody intended, or someone just reported a critical bug in live code. *37 checks, 9 Must*
+- [Accepting other tokens into a contract](https://www.cheatgrid.com/checklists/blockchain-developer/accepting-other-tokens-into-a-contract): Your contract will take deposits or payments in tokens it did not issue, and you are writing the transfer and accounting logic. *35 checks, 9 Must*
+- [Using price data in a contract](https://www.cheatgrid.com/checklists/blockchain-developer/using-price-data-in-a-contract): Your contract needs an asset price to value collateral, settle a trade or decide a liquidation. *42 checks, 9 Must*
+- [Indexing contract events for an app](https://www.cheatgrid.com/checklists/blockchain-developer/indexing-contract-events-for-an-app): Your app needs history, lists or totals from a contract that a single read call cannot give it. *44 checks, 9 Must*
+- [Contract calls costing too much gas](https://www.cheatgrid.com/checklists/blockchain-developer/contract-calls-costing-too-much-gas): Users complain about fees, a function costs far more than expected, or a loop is getting close to the block gas limit. *44 checks, 6 Must*
+- [Integrating your contract with another protocol](https://www.cheatgrid.com/checklists/blockchain-developer/integrating-your-contract-with-another-protocol): Your contract is about to call a lending pool, exchange, vault or bridge that another team built and runs. *40 checks, 9 Must*
+- [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
+- [Adding a package or third-party script](https://www.cheatgrid.com/checklists/frontend-developer/adding-a-package-or-third-party-script) (from Frontend Developer)
+- [Contract math giving wrong amounts](https://www.cheatgrid.com/checklists/blockchain-developer/contract-math-giving-wrong-amounts): Balances, shares, rewards or fees come out slightly or badly off from what the spec or your test expected. *39 checks, 8 Must*
+- [Signing a multisig admin transaction](https://www.cheatgrid.com/checklists/blockchain-developer/signing-a-multisig-admin-transaction): You are asked to sign or execute a multisig or timelocked action that changes settings, upgrades code or moves treasury funds. *43 checks, 9 Must*
+- [Frontend showing wrong or stale chain data](https://www.cheatgrid.com/checklists/blockchain-developer/frontend-showing-wrong-or-stale-chain-data): The app shows old balances, missing transactions or numbers that do not match the block explorer. *45 checks, 8 Must*
+- [Cleaning up a secret pushed to git](https://www.cheatgrid.com/checklists/devsecops/cleaning-up-a-secret-pushed-to-git) (from DevSecOps)
+- [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git) (from Full Stack Developer)
+- [Vetting a new open source dependency](https://www.cheatgrid.com/checklists/devsecops/vetting-a-new-open-source-dependency) (from DevSecOps)
 
 ### Business Analyst Essentials
 
@@ -110,11 +261,27 @@
 - [Getting requirements signed off](https://www.cheatgrid.com/checklists/business-analysis/getting-requirements-signed-off): When requirements are written and you need stakeholders to formally agree before design or build starts. *38 checks, 9 Must*
 - [Capturing non-functional requirements](https://www.cheatgrid.com/checklists/business-analysis/capturing-non-functional-requirements): When a release or feature area is being specified and nobody has yet said how fast, available, secure or auditable it must be. *43 checks, 9 Must*
 - [Specifying a new report or dashboard](https://www.cheatgrid.com/checklists/business-analysis/specifying-a-new-report-or-dashboard): When the business asks for a report or dashboard and you must define what it shows before the data team builds it. *41 checks, 8 Must*
+- [Setting up a RACI for a process](https://www.cheatgrid.com/checklists/business-analysis/setting-up-a-raci-for-a-process): When a new or changed process needs clear owners, or work keeps falling between teams and nobody agrees who does what. *42 checks, 9 Must*
+- [Planning adoption of a business change](https://www.cheatgrid.com/checklists/business-analysis/planning-adoption-of-a-business-change): When a new system or process is a few weeks from go-live and you need the people affected to actually switch to it. *45 checks, 9 Must*
+- [Requirements keep changing mid-project](https://www.cheatgrid.com/checklists/business-analysis/requirements-keep-changing-mid-project): When stakeholders keep adding or changing requirements after sign-off and the team is losing track of what is in scope. *45 checks, 8 Must*
+- [Users not using the new process](https://www.cheatgrid.com/checklists/business-analysis/users-not-using-the-new-process): Weeks after go-live, use is low, people keep old spreadsheets or side channels, and complaints are reaching the sponsor. *36 checks, 6 Must*
 - [Refining the product backlog](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/refining-the-product-backlog) (from Agile & Scrum in Practice)
 - [Running a sprint review](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/running-a-sprint-review) (from Agile & Scrum in Practice)
 - [Querying data for a business question](https://www.cheatgrid.com/checklists/data-analyst/querying-data-for-a-business-question) (from Data Analyst)
+- [Handling a change request](https://www.cheatgrid.com/checklists/project-management-fundamentals/handling-a-change-request) (from Project Management Fundamentals)
 - [Defining project scope](https://www.cheatgrid.com/checklists/project-management-fundamentals/defining-project-scope) (from Project Management Fundamentals)
 - [Writing a product requirements document](https://www.cheatgrid.com/checklists/product-manager/writing-a-product-requirements-document) (from Product Manager)
+- [Writing user stories with acceptance criteria](https://www.cheatgrid.com/checklists/business-analysis/writing-user-stories-with-acceptance-criteria): Turning an agreed requirement into stories a developer and tester can pick up, usually just before refinement or sprint planning. *36 checks, 9 Must*
+- [Finding the real problem behind a request](https://www.cheatgrid.com/checklists/business-analysis/finding-the-real-problem-behind-a-request): A stakeholder arrives with a ready-made solution, like a new screen or report, and you need the need behind it before anyone builds. *38 checks, 8 Must*
+- [Mapping data between two systems](https://www.cheatgrid.com/checklists/business-analysis/mapping-data-between-two-systems): A new system, integration or migration needs every old field matched to a new one, with rules for what does not fit. *45 checks, 8 Must*
+- [Writing requirements for buying software](https://www.cheatgrid.com/checklists/business-analysis/writing-requirements-for-buying-software): The business wants to buy a product rather than build one, and you have to say what it must do before vendors pitch. *44 checks, 8 Must*
+- [Planning user acceptance testing](https://www.cheatgrid.com/checklists/business-analysis/planning-user-acceptance-testing): A build is nearly ready and business users have to confirm it does their job before it goes live. *45 checks, 9 Must*
+- [Tracing requirements through to testing](https://www.cheatgrid.com/checklists/business-analysis/tracing-requirements-through-to-testing): Before a release or an audit, you need to show every agreed requirement was built and tested, and nothing extra slipped in. *40 checks, 9 Must*
+- [Delivered solution not what the business needed](https://www.cheatgrid.com/checklists/business-analysis/delivered-solution-not-what-business-needed): A demo, test or go-live shows the build does what was written but not what the business expected, and you need to know why. *45 checks, 9 Must*
+- [Defining a shared business metric](https://www.cheatgrid.com/checklists/business-intelligence-analyst/defining-a-shared-business-metric) (from BI Analyst)
+- [Report numbers not matching the source](https://www.cheatgrid.com/checklists/business-intelligence-analyst/report-numbers-not-matching-the-source) (from BI Analyst)
+- [Presenting analysis findings to stakeholders](https://www.cheatgrid.com/checklists/data-analyst/presenting-analysis-findings-to-stakeholders) (from Data Analyst)
+- [Saying no to a request at work](https://www.cheatgrid.com/checklists/negotiation-and-influence/saying-no-to-a-request-at-work) (from Negotiation & Influence)
 
 ### Cloud Engineer
 
@@ -131,12 +298,42 @@
 - [Reviewing a plan before apply](https://www.cheatgrid.com/checklists/terraform-and-iac/reviewing-a-plan-before-apply) (from Infrastructure as Code with Terraform)
 - [Infrastructure drifted from the code](https://www.cheatgrid.com/checklists/terraform-and-iac/infrastructure-drifted-from-the-code) (from Infrastructure as Code with Terraform)
 - [Laying out environments and state](https://www.cheatgrid.com/checklists/terraform-and-iac/laying-out-environments-and-state) (from Infrastructure as Code with Terraform)
+- [Metrics and log volume exploding](https://www.cheatgrid.com/checklists/site-reliability-engineer/metrics-and-log-volume-exploding) (from Site Reliability Engineer)
 - [Serving a web app over HTTPS](https://www.cheatgrid.com/checklists/web-security-essentials/serving-a-web-app-over-https) (from Web & Application Security)
 - [Plan wants to destroy and recreate](https://www.cheatgrid.com/checklists/terraform-and-iac/plan-wants-to-destroy-and-recreate) (from Infrastructure as Code with Terraform)
 - [Handling secrets in infrastructure code](https://www.cheatgrid.com/checklists/terraform-and-iac/handling-secrets-in-infrastructure-code) (from Infrastructure as Code with Terraform)
 - [Building a pipeline for infrastructure changes](https://www.cheatgrid.com/checklists/terraform-and-iac/building-a-pipeline-for-infrastructure-changes) (from Infrastructure as Code with Terraform)
 - [Bringing hand-built infrastructure under code](https://www.cheatgrid.com/checklists/devops-engineer/bringing-hand-built-infrastructure-under-code) (from DevOps Engineer)
+- [Cloud access key leaked or exposed](https://www.cheatgrid.com/checklists/cybersecurity-analyst/cloud-access-key-leaked-or-exposed) (from Cybersecurity Analyst)
 - [Setting up a site-to-site VPN](https://www.cheatgrid.com/checklists/network-engineer/setting-up-a-site-to-site-vpn) (from Network Engineer)
+- [Setting up a serverless function](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-a-serverless-function): You are about to put new code on a managed function service, triggered by an event, a schedule or an HTTP call. *44 checks, 8 Must*
+- [Setting up a managed Kubernetes cluster](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-a-managed-kubernetes-cluster): A team or environment needs a new managed Kubernetes cluster and you are about to create it on your cloud provider. *45 checks, 9 Must*
+- [Running a regular cloud cost review](https://www.cheatgrid.com/checklists/cloud-engineer/running-a-regular-cloud-cost-review): Your monthly or quarterly cost review is due and you are going through spend to find waste and plan commitments. *45 checks, 9 Must*
+- [Access denied calling a cloud service](https://www.cheatgrid.com/checklists/cloud-engineer/access-denied-calling-a-cloud-service): A call to a cloud API fails with access denied or forbidden, even though you think the role already has the permission. *41 checks, 8 Must*
+- [Setting up backups and disaster recovery](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-backups-and-disaster-recovery): A workload is going live or holds its first real data, and you need to decide how it is backed up and brought back. *45 checks, 9 Must*
+- [Setting up autoscaling for a workload](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-autoscaling-for-a-workload): A workload's traffic swings through the day or week and you want capacity to follow it without resizing by hand. *43 checks, 9 Must*
+- [Resource exposed to the public internet](https://www.cheatgrid.com/checklists/cloud-engineer/resource-exposed-to-the-public-internet): A scan, alert or outside report says a bucket, database, VM port or snapshot of yours can be reached from the internet. *36 checks, 9 Must*
+- [Upgrading a production cluster](https://www.cheatgrid.com/checklists/platform-engineer/upgrading-a-production-cluster) (from Platform Engineer)
+- [Setting up database replication and failover](https://www.cheatgrid.com/checklists/system-design/setting-up-database-replication-and-failover) (from System Design)
+- [DNS names not resolving](https://www.cheatgrid.com/checklists/network-engineer/dns-names-not-resolving) (from Network Engineer)
+- [Pod stuck pending or not starting](https://www.cheatgrid.com/checklists/docker-and-kubernetes/pod-stuck-pending-or-not-starting) (from Containers: Docker to Kubernetes)
+- [Hardening a new Linux server](https://www.cheatgrid.com/checklists/linux-command-line/hardening-a-new-linux-server) (from Linux & the Command Line)
+- [Server running out of disk space](https://www.cheatgrid.com/checklists/devops-engineer/server-running-out-of-disk-space) (from DevOps Engineer)
+- [Moving an on-prem workload to the cloud](https://www.cheatgrid.com/checklists/cloud-engineer/moving-an-on-prem-workload-to-the-cloud): You have been asked to move an application that runs in your own data center onto a cloud provider. *45 checks, 9 Must*
+- [Connecting cloud networks across accounts](https://www.cheatgrid.com/checklists/cloud-engineer/connecting-cloud-networks-across-accounts): A workload in one cloud network or account needs to reach services, databases or shared tools living in another. *35 checks, 8 Must*
+- [Setting up encryption keys for cloud data](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-encryption-keys-for-cloud-data): A new bucket, database, disk or account needs encryption with keys you control, or another account must read encrypted data. *45 checks, 9 Must*
+- [Setting up alarms for cloud resources](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-alarms-for-cloud-resources): A workload is about to go live, or just did, and nobody gets told when its instances, databases or queues misbehave. *36 checks, 8 Must*
+- [Hitting a cloud service quota or limit](https://www.cheatgrid.com/checklists/cloud-engineer/hitting-a-cloud-service-quota): A launch, scale-out or deployment fails with a limit exceeded, quota or throttling error, often at the worst moment. *39 checks, 7 Must*
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
+- [Cloud or vendor outage hitting you](https://www.cheatgrid.com/checklists/site-reliability-engineer/cloud-or-vendor-outage-hitting-you) (from Site Reliability Engineer)
+- [Certificate expired and broke the service](https://www.cheatgrid.com/checklists/site-reliability-engineer/certificate-expired-and-broke-the-service) (from Site Reliability Engineer)
+- [Connecting an office network to the cloud](https://www.cheatgrid.com/checklists/network-engineer/connecting-an-office-network-to-the-cloud) (from Network Engineer)
+- [Giving pipelines short-lived cloud credentials](https://www.cheatgrid.com/checklists/devsecops/giving-pipelines-short-lived-cloud-credentials) (from DevSecOps)
+- [Rotating a secret without downtime](https://www.cheatgrid.com/checklists/devsecops/rotating-a-secret-without-downtime) (from DevSecOps)
+- [Serving content through a CDN](https://www.cheatgrid.com/checklists/system-design/serving-content-through-a-cdn) (from System Design)
+- [Taking over infrastructure you didn't build](https://www.cheatgrid.com/checklists/devops-engineer/taking-over-infrastructure-you-didnt-build) (from DevOps Engineer)
+- [SSH login refused or key rejected](https://www.cheatgrid.com/checklists/linux-command-line/ssh-login-refused-or-key-rejected) (from Linux & the Command Line)
 
 ### Cybersecurity Analyst
 
@@ -148,9 +345,27 @@
 - [Collecting forensic evidence from a host](https://www.cheatgrid.com/checklists/cybersecurity-analyst/collecting-forensic-evidence-from-a-host): A machine is part of an incident and you must capture what is on it before anyone cleans, reboots or reimages it. *43 checks, 9 Must*
 - [Writing a new detection rule](https://www.cheatgrid.com/checklists/cybersecurity-analyst/writing-a-new-detection-rule): A new threat, a gap or a past incident shows something your SIEM would not catch, and you need a rule that fires on it. *44 checks, 9 Must*
 - [Alert queue flooded with false positives](https://www.cheatgrid.com/checklists/cybersecurity-analyst/alert-queue-flooded-with-false-positives): A rule or a handful of rules keep firing on normal activity and the queue is too full for anyone to spot real alerts. *42 checks, 9 Must*
+- [Prioritizing vulnerability scan findings](https://www.cheatgrid.com/checklists/cybersecurity-analyst/prioritizing-vulnerability-scan-findings): A new scan report lands with hundreds or thousands of findings and you must say what gets fixed first and by whom. *37 checks, 9 Must*
+- [Hunting for a threat in your network](https://www.cheatgrid.com/checklists/cybersecurity-analyst/hunting-for-a-threat-in-your-network): A new threat report or advisory names indicators or techniques, and you need to know if they already show up in your environment. *38 checks, 8 Must*
+- [Suspicious traffic leaving the network](https://www.cheatgrid.com/checklists/cybersecurity-analyst/suspicious-traffic-leaving-the-network): A host is talking to a strange address, sending too much data out, or calling home at regular times, and you must explain it. *44 checks, 7 Must*
+- [Cloud access key leaked or exposed](https://www.cheatgrid.com/checklists/cybersecurity-analyst/cloud-access-key-leaked-or-exposed): A secret scanner, provider notice or public repo shows a cloud access key exposed, and you must act before it is abused. *40 checks, 8 Must*
 - [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
 - [Writing and automating a runbook](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-and-automating-a-runbook) (from Site Reliability Engineer)
 - [Checking exposure to a newly disclosed vulnerability](https://www.cheatgrid.com/checklists/devsecops/checking-exposure-to-a-newly-disclosed-vulnerability) (from DevSecOps)
+- [Confirming a vulnerability is fixed](https://www.cheatgrid.com/checklists/cybersecurity-analyst/confirming-a-vulnerability-is-fixed): An owner says a finding is patched and you need to prove it before closing it or reporting it to audit. *35 checks, 9 Must*
+- [Finding gaps in detection coverage](https://www.cheatgrid.com/checklists/cybersecurity-analyst/finding-gaps-in-detection-coverage): The periodic detection review comes round and you need to show which attacker techniques you would actually catch. *42 checks, 9 Must*
+- [Analyzing a suspicious file safely](https://www.cheatgrid.com/checklists/cybersecurity-analyst/analyzing-a-suspicious-file-safely): An attachment, download or binary found on a host needs a verdict before you decide how big the incident is. *45 checks, 9 Must*
+- [Sweeping for indicators from a threat report](https://www.cheatgrid.com/checklists/cybersecurity-analyst/sweeping-for-indicators-from-a-threat-report): A government advisory, vendor report or partner alert lists indicators and someone asks whether these attackers have been in your network. *44 checks, 8 Must*
+- [Blocking a malicious IP or domain](https://www.cheatgrid.com/checklists/cybersecurity-analyst/blocking-a-malicious-ip-or-domain): Triage or an investigation confirms a bad address or domain and you need it blocked across your controls quickly. *35 checks, 7 Must*
+- [Analyzing a packet capture](https://www.cheatgrid.com/checklists/cybersecurity-analyst/analyzing-a-packet-capture): An investigation needs to see exactly what crossed the wire, and someone has a capture or can take one. *45 checks, 9 Must*
+- [Writing a security incident report](https://www.cheatgrid.com/checklists/cybersecurity-analyst/writing-a-security-incident-report): An incident is contained and management, legal, auditors or a regulator need a written account of what happened and what it touched. *44 checks, 9 Must*
+- [Suspicious activity on a Linux server](https://www.cheatgrid.com/checklists/cybersecurity-analyst/suspicious-activity-on-a-linux-server): An alert, odd process, unknown account or strange outbound connection points to a Linux server that may be compromised. *45 checks, 9 Must*
+- [Digging through logs for an answer](https://www.cheatgrid.com/checklists/linux-command-line/digging-through-logs-for-an-answer) (from Linux & the Command Line)
+- [Running a user access review](https://www.cheatgrid.com/checklists/cybersecurity-analyst/running-a-user-access-review): The quarterly access review is due, or an audit asks who can reach sensitive systems and why. *42 checks, 9 Must*
+- [Reviewing firewall rules for risky access](https://www.cheatgrid.com/checklists/cybersecurity-analyst/reviewing-firewall-rules-for-risky-access): A periodic rule review is due, or an audit or incident shows traffic allowed that nobody can explain. *45 checks, 9 Must*
+- [Ransomware spreading on the network](https://www.cheatgrid.com/checklists/cybersecurity-analyst/ransomware-spreading-on-the-network): Files are being renamed or encrypted, ransom notes appear, or several hosts raise encryption alerts at once. *35 checks, 9 Must*
+- [Employee suspected of taking company data](https://www.cheatgrid.com/checklists/cybersecurity-analyst/employee-suspected-of-taking-company-data): A manager, HR or a data loss alert flags an employee, often a leaver, moving files somewhere they should not go. *45 checks, 9 Must*
+- [Handing over the on-call shift](https://www.cheatgrid.com/checklists/site-reliability-engineer/handing-over-the-on-call-shift) (from Site Reliability Engineer)
 
 ### Data Analyst
 
@@ -163,6 +378,9 @@
 - [Presenting analysis findings to stakeholders](https://www.cheatgrid.com/checklists/data-analyst/presenting-analysis-findings-to-stakeholders): Your analysis is done and you are writing the summary, deck or email that has to get a manager to decide something. *37 checks, 9 Must*
 - [Checking your analysis before you share it](https://www.cheatgrid.com/checklists/data-analyst/checking-your-analysis-before-you-share-it): Your numbers are ready and you are about to send them, minutes before the email, meeting or published report. *41 checks, 9 Must*
 - [Spreadsheet slow or crashing](https://www.cheatgrid.com/checklists/data-analyst/spreadsheet-slow-or-crashing): A workbook takes ages to open, recalculates after every keystroke, or freezes and crashes when you filter or save. *42 checks, 8 Must*
+- [Analysis query taking too long](https://www.cheatgrid.com/checklists/data-analyst/analysis-query-taking-too-long): A query you wrote runs for many minutes, times out, or the data team asks why it is hogging the warehouse. *42 checks, 9 Must*
+- [Analysing survey responses](https://www.cheatgrid.com/checklists/data-analyst/analysing-survey-responses): Survey results came back from customers or staff and you need to summarise them for a report. *45 checks, 9 Must*
+- [Drowning in ad hoc data requests](https://www.cheatgrid.com/checklists/data-analyst/drowning-in-ad-hoc-data-requests): Requests keep piling up faster than you can answer them and your planned work keeps slipping. *41 checks, 9 Must*
 - [Query returning wrong or duplicate rows](https://www.cheatgrid.com/checklists/sql-and-databases/query-returning-wrong-or-duplicate-rows) (from SQL & Relational Databases)
 - [Summarizing a new dataset](https://www.cheatgrid.com/checklists/statistics-for-data/summarizing-a-new-dataset) (from Statistics for Data Work)
 - [Explaining why a metric moved](https://www.cheatgrid.com/checklists/statistics-for-data/explaining-why-a-metric-moved) (from Statistics for Data Work)
@@ -179,6 +397,30 @@
 - [Report refresh failing after publishing](https://www.cheatgrid.com/checklists/excel-to-power-bi/report-refresh-failing-after-publishing) (from Business Analytics: Excel to Power BI)
 - [Writing commentary for a monthly report](https://www.cheatgrid.com/checklists/excel-to-power-bi/writing-commentary-for-a-monthly-report) (from Business Analytics: Excel to Power BI)
 - [Specifying a new report or dashboard](https://www.cheatgrid.com/checklists/business-analysis/specifying-a-new-report-or-dashboard) (from Business Analyst Essentials)
+- [Getting to know an unfamiliar database](https://www.cheatgrid.com/checklists/data-analyst/getting-to-know-an-unfamiliar-database): You start a new job or project and need answers from tables you have never seen before. *45 checks, 9 Must*
+- [Comparing results across time periods](https://www.cheatgrid.com/checklists/data-analyst/comparing-results-across-time-periods): Someone asks how this month, quarter or year compares with the last one, or with the same period a year ago. *35 checks, 8 Must*
+- [Analysing a conversion funnel](https://www.cheatgrid.com/checklists/data-analyst/analysing-a-conversion-funnel): You need to show where people drop off between first visit, sign up, purchase or any other series of steps. *40 checks, 8 Must*
+- [Setting up a recurring report](https://www.cheatgrid.com/checklists/data-analyst/setting-up-a-recurring-report): A one off analysis turns into something people want every week or month, and you have to make it repeatable. *45 checks, 8 Must*
+- [Sharing data that holds personal details](https://www.cheatgrid.com/checklists/data-analyst/sharing-data-that-holds-personal-details): Someone asks for an extract, spreadsheet or dashboard that includes customer or employee names, emails or other personal details. *39 checks, 8 Must*
+- [Building a data analyst portfolio project](https://www.cheatgrid.com/checklists/data-analyst/building-a-data-analyst-portfolio-project): You want a project to show employers that you can take a real dataset from question to finding. *42 checks, 9 Must*
+- [Making an analysis reproducible](https://www.cheatgrid.com/checklists/data-scientist/making-an-analysis-reproducible) (from Data Scientist)
+- [Handing over a report you built](https://www.cheatgrid.com/checklists/excel-to-power-bi/handing-over-a-report-you-built) (from Business Analytics: Excel to Power BI)
+- [Estimating an effect without an experiment](https://www.cheatgrid.com/checklists/statistics-for-data/estimating-an-effect-without-an-experiment) (from Statistics for Data Work)
+- [Building a what-if scenario model](https://www.cheatgrid.com/checklists/excel-to-power-bi/building-a-what-if-scenario-model) (from Business Analytics: Excel to Power BI)
+- [Preparing for a job interview](https://www.cheatgrid.com/checklists/job-search-career-change/preparing-for-a-job-interview) (from Land Your Next Job)
+- [Preparing a data source for a dashboard](https://www.cheatgrid.com/checklists/data-analyst/preparing-a-data-source-for-a-dashboard): You have the tables or exports in hand and are about to build a dashboard on them, before the first chart exists. *45 checks, 9 Must*
+- [Dashboard filters giving unexpected numbers](https://www.cheatgrid.com/checklists/data-analyst/dashboard-filters-giving-unexpected-numbers): Picking a filter on a dashboard changes a number in a way that makes no sense, or one chart ignores the filter. *34 checks, 8 Must*
+- [Percentages or averages not adding up](https://www.cheatgrid.com/checklists/data-analyst/percentages-or-averages-not-adding-up): A total row, a percent of total or an average looks wrong, or two people get different rates from the same data. *38 checks, 8 Must*
+- [Data incomplete when a report is due](https://www.cheatgrid.com/checklists/data-analyst/data-incomplete-when-a-report-is-due): The report goes out today but the numbers look low, a source has not landed, or the latest day seems partly missing. *39 checks, 8 Must*
+- [Pulling a data extract for someone](https://www.cheatgrid.com/checklists/data-analyst/pulling-a-data-extract-for-someone): Someone asks for a list or file of records, such as customers, orders or accounts, to use in their own work. *44 checks, 9 Must*
+- [Lookup returning errors or wrong matches](https://www.cheatgrid.com/checklists/excel-to-power-bi/lookup-returning-errors-or-wrong-matches) (from Business Analytics: Excel to Power BI)
+- [Loading data from a formatted spreadsheet](https://www.cheatgrid.com/checklists/excel-to-power-bi/loading-data-from-a-formatted-spreadsheet) (from Business Analytics: Excel to Power BI)
+- [Your numbers disagree with another team's](https://www.cheatgrid.com/checklists/data-scientist/your-numbers-disagree-with-another-teams) (from Data Scientist)
+- [Analyzing retention by cohort](https://www.cheatgrid.com/checklists/data-scientist/analyzing-retention-by-cohort) (from Data Scientist)
+- [Handling missing data in an analysis](https://www.cheatgrid.com/checklists/statistics-for-data/handling-missing-data-in-an-analysis) (from Statistics for Data Work)
+- [Deciding what to do with outliers](https://www.cheatgrid.com/checklists/statistics-for-data/deciding-what-to-do-with-outliers) (from Statistics for Data Work)
+- [Comparing budget against actuals](https://www.cheatgrid.com/checklists/excel-to-power-bi/comparing-budget-against-actuals) (from Business Analytics: Excel to Power BI)
+- [Dashboard nobody uses or acts on](https://www.cheatgrid.com/checklists/business-intelligence-analyst/dashboard-nobody-uses-or-acts-on) (from BI Analyst)
 
 ### Data Engineer
 
@@ -191,11 +433,38 @@
 - [Capturing changes from a production database](https://www.cheatgrid.com/checklists/data-engineer/capturing-changes-from-a-production-database): You need every insert, update and delete from an application database streamed out, without hammering it with full extracts. *44 checks, 9 Must*
 - [Laying out a new lakehouse table](https://www.cheatgrid.com/checklists/data-engineer/laying-out-a-new-lakehouse-table): You are creating a table in an open table format on object storage and deciding partitions, file sizes and upkeep. *39 checks, 9 Must*
 - [Setting up data quality monitoring](https://www.cheatgrid.com/checklists/data-engineer/setting-up-data-quality-monitoring): A pipeline feeds tables people rely on, and you want to hear about stale, missing or wrong data before they do. *43 checks, 9 Must*
+- [Getting a pipeline ready for production](https://www.cheatgrid.com/checklists/data-engineer/getting-a-pipeline-ready-for-production): A pipeline works on your machine or in dev, and it is about to run on a schedule that others will rely on. *44 checks, 9 Must*
+- [Changing a table other teams depend on](https://www.cheatgrid.com/checklists/data-engineer/changing-a-table-other-teams-depend-on): You need to rename, retype or drop a column, or change the grain, of a table that dashboards, analysts or models read. *42 checks, 9 Must*
+- [Wrong data landed in a production table](https://www.cheatgrid.com/checklists/data-engineer/wrong-data-landed-in-a-production-table): Someone reports a table or dashboard with duplicates, missing rows or impossible values, and the pipeline run said success. *44 checks, 8 Must*
+- [Cloud warehouse bill climbing](https://www.cheatgrid.com/checklists/data-engineer/cloud-warehouse-bill-climbing): The monthly bill for the cloud warehouse or lakehouse compute jumped, and finance or your lead wants to know why. *41 checks, 9 Must*
 - [Query returning wrong or duplicate rows](https://www.cheatgrid.com/checklists/sql-and-databases/query-returning-wrong-or-duplicate-rows) (from SQL & Relational Databases)
 - [Running a one-off data fix in production](https://www.cheatgrid.com/checklists/sql-and-databases/running-a-one-off-data-fix-in-production) (from SQL & Relational Databases)
 - [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
 - [Setting up a cloud storage bucket](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-a-cloud-storage-bucket) (from Cloud Engineer)
 - [Handling app secrets and API keys](https://www.cheatgrid.com/checklists/web-security-essentials/handling-app-secrets-and-api-keys) (from Web & Application Security)
+- [Queue backlog keeps growing](https://www.cheatgrid.com/checklists/system-design/queue-backlog-keeps-growing) (from System Design)
+- [Backfilling a table](https://www.cheatgrid.com/checklists/data-engineer/backfilling-a-table): When months or years of history must be loaded or reloaded into a table, after a new source, a logic fix or a lost range. *44 checks, 8 Must*
+- [Testing a pipeline change before merge](https://www.cheatgrid.com/checklists/data-engineer/testing-a-pipeline-change-before-merge): When a change to a transformation, job or pipeline is ready for review and you need to know it works on real data. *35 checks, 8 Must*
+- [Table not refreshed on time](https://www.cheatgrid.com/checklists/data-engineer/table-not-refreshed-on-time): When someone reports a dashboard showing yesterday's data, or a freshness alert fires, and the table should have updated by now. *45 checks, 9 Must*
+- [Agreeing a data contract with producers](https://www.cheatgrid.com/checklists/data-engineer/agreeing-a-data-contract-with-a-source-team): When you start depending on another team's database, events or files and want to agree what they will send and how changes reach you. *45 checks, 9 Must*
+- [Publishing a dataset for other teams](https://www.cheatgrid.com/checklists/data-engineer/publishing-a-dataset-for-other-teams): When analysts, product teams or another service will start reading a table you built and you want them to use it correctly. *44 checks, 9 Must*
+- [Designing event topics for a stream](https://www.cheatgrid.com/checklists/data-engineer/designing-event-topics-for-a-stream): When a new kind of event will flow through the message broker and you choose the topic, key, schema and retention. *45 checks, 9 Must*
+- [Warehouse transformation run taking too long](https://www.cheatgrid.com/checklists/data-engineer/warehouse-transformation-run-taking-too-long): When the nightly build of warehouse models keeps creeping later, misses its deadline, or a single model suddenly takes hours. *45 checks, 9 Must*
+- [Lakehouse table getting slower over time](https://www.cheatgrid.com/checklists/data-engineer/lakehouse-table-getting-slower-over-time): When reads and writes on an open-format lakehouse table that used to be fast keep slowing down week after week. *41 checks, 9 Must*
+- [Handling personal data in pipelines](https://www.cheatgrid.com/checklists/data-engineer/handling-personal-data-in-pipelines): When a new source brings in names, emails or other personal data, or a request arrives to delete one person's data everywhere. *43 checks, 9 Must*
+- [Upgrading the orchestrator or processing engine](https://www.cheatgrid.com/checklists/data-engineer/upgrading-the-orchestrator-or-processing-engine): When the scheduler, processing engine or transformation tool needs a major version upgrade because of end of support, a needed feature or a security fix. *45 checks, 9 Must*
+- [Retiring an old table or pipeline](https://www.cheatgrid.com/checklists/data-engineer/retiring-an-old-table-or-pipeline): When a table or pipeline looks unused or replaced and you want to switch it off without breaking anyone. *42 checks, 9 Must*
+- [Writing and automating a runbook](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-and-automating-a-runbook) (from Site Reliability Engineer)
+- [Switching a full reload to incremental](https://www.cheatgrid.com/checklists/data-engineer/switching-a-full-reload-to-incremental): A table that reloads everything each run has grown too slow or costly, and you want to load only new and changed rows. *44 checks, 9 Must*
+- [Ingesting files from partners and vendors](https://www.cheatgrid.com/checklists/data-engineer/ingesting-files-from-partners-and-vendors): A vendor, client or another company starts sending regular CSV, Excel or JSON files to a shared folder or bucket for you to load. *43 checks, 9 Must*
+- [Upstream schema change broke the pipeline](https://www.cheatgrid.com/checklists/data-engineer/upstream-schema-change-broke-the-pipeline): A load fails, or starts writing nulls, after a column was renamed, dropped, retyped or added in a source table, file or event. *44 checks, 9 Must*
+- [Duplicate or missing events in a stream](https://www.cheatgrid.com/checklists/data-engineer/duplicate-or-missing-events-in-a-stream): Counts from a streaming job do not match the source: some events appear twice, some never arrive, some land in the wrong window. *45 checks, 9 Must*
+- [Syncing warehouse data into business tools](https://www.cheatgrid.com/checklists/data-engineer/syncing-warehouse-data-into-business-tools): Sales, support or marketing want a warehouse table, like a customer score or segment, to show up inside their CRM, ad platform or support tool. *43 checks, 9 Must*
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [Data deleted or overwritten by mistake](https://www.cheatgrid.com/checklists/sql-and-databases/data-deleted-or-overwritten-by-mistake) (from SQL & Relational Databases)
+- [Times and dates coming out wrong](https://www.cheatgrid.com/checklists/computer-science-fundamentals/times-and-dates-coming-out-wrong) (from Computer Science Fundamentals)
+- [Text showing garbled or broken characters](https://www.cheatgrid.com/checklists/computer-science-fundamentals/text-showing-garbled-characters) (from Computer Science Fundamentals)
+- [Choosing a data serialization format](https://www.cheatgrid.com/checklists/computer-science-fundamentals/choosing-a-serialization-format) (from Computer Science Fundamentals)
 
 ### Data Scientist
 
@@ -208,6 +477,8 @@
 - [Model results too good to be true](https://www.cheatgrid.com/checklists/data-scientist/model-results-too-good-to-be-true): Your model scores near perfect on test data, or far above anything known for the problem, and you do not trust it. *38 checks, 9 Must*
 - [Explaining what drives a model's predictions](https://www.cheatgrid.com/checklists/data-scientist/explaining-what-drives-a-models-predictions): A stakeholder asks why the model scored someone high, or which factors matter, and you reach for feature importance or SHAP values. *37 checks, 9 Must*
 - [Forecasting a business metric](https://www.cheatgrid.com/checklists/data-scientist/forecasting-a-business-metric): Someone needs next quarter's sales, demand or signups for a plan or budget and asks you for the number. *42 checks, 9 Must*
+- [Presenting findings to decision makers](https://www.cheatgrid.com/checklists/data-scientist/presenting-findings-to-decision-makers): An analysis is done and you have a meeting or write-up to get a non-technical audience to act on it. *42 checks, 7 Must*
+- [Making an analysis reproducible](https://www.cheatgrid.com/checklists/data-scientist/making-an-analysis-reproducible): You are about to share a notebook or result, hand work over, or must rerun last quarter's analysis and get the same numbers. *39 checks, 9 Must*
 - [Designing an A/B test or experiment](https://www.cheatgrid.com/checklists/statistics-for-data/designing-an-ab-test-or-experiment) (from Statistics for Data Work)
 - [Choosing and running a hypothesis test](https://www.cheatgrid.com/checklists/statistics-for-data/choosing-and-running-a-hypothesis-test) (from Statistics for Data Work)
 - [Explaining why a metric moved](https://www.cheatgrid.com/checklists/statistics-for-data/explaining-why-a-metric-moved) (from Statistics for Data Work)
@@ -222,6 +493,44 @@
 - [Model overfitting the training data](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/model-overfitting-the-training-data) (from Machine Learning Foundations)
 - [Training a tree ensemble model](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/training-a-tree-ensemble-model) (from Machine Learning Foundations)
 - [Checking your analysis before you share it](https://www.cheatgrid.com/checklists/data-analyst/checking-your-analysis-before-you-share-it) (from Data Analyst)
+- [Building features for a model](https://www.cheatgrid.com/checklists/data-scientist/building-features-for-a-model): You have a framed problem and a clean table, and now need to decide what the model gets to see at prediction time. *40 checks, 9 Must*
+- [Modeling a rare outcome](https://www.cheatgrid.com/checklists/data-scientist/modeling-a-rare-outcome): The thing you predict, like fraud, monthly churn or a defect, happens to only a small share of rows. *36 checks, 9 Must*
+- [Getting labels for a supervised model](https://www.cheatgrid.com/checklists/data-scientist/getting-labels-for-a-supervised-model): There is no clean column that says what you want to predict, so labels must be defined from events or made by people. *41 checks, 9 Must*
+- [Turning model scores into decisions](https://www.cheatgrid.com/checklists/data-scientist/turning-model-scores-into-decisions): The model outputs a probability or score and someone has to decide who gets the call, the offer, the review or the block. *42 checks, 9 Must*
+- [Handing a model over to engineering](https://www.cheatgrid.com/checklists/data-scientist/handing-a-model-over-to-engineering): Your model works in a notebook and another team will run it in production, so you are writing down what they need. *45 checks, 9 Must*
+- [Analysis too slow or out of memory](https://www.cheatgrid.com/checklists/data-scientist/analysis-too-slow-or-out-of-memory): Your notebook takes minutes on a step that should be instant, or the kernel dies while loading or joining data. *45 checks, 9 Must*
+- [Analyzing retention by cohort](https://www.cheatgrid.com/checklists/data-scientist/analyzing-retention-by-cohort): You need to say whether users or customers are sticking around, and whether newer groups keep coming back better or worse than older ones. *39 checks, 9 Must*
+- [Your numbers disagree with another team's](https://www.cheatgrid.com/checklists/data-scientist/your-numbers-disagree-with-another-teams): You present a number and finance, product or a dashboard shows a different one for what sounds like the same thing. *36 checks, 6 Must*
+- [Working with personal data in analysis](https://www.cheatgrid.com/checklists/data-scientist/working-with-personal-data-in-analysis): Your analysis or model needs customer records with names, contacts, locations or health and money details, and you are pulling them for the first time. *38 checks, 9 Must*
+- [Measuring a model's business impact](https://www.cheatgrid.com/checklists/data-scientist/measuring-a-models-business-impact): A model or score is about to launch, or just has, and leadership wants to know what it actually changed in money or behavior. *44 checks, 8 Must*
+- [Training a first model on new data](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-a-first-model-on-new-data) (from Machine Learning Engineer)
+- [Setting up a hyperparameter search](https://www.cheatgrid.com/checklists/machine-learning-engineer/setting-up-a-hyperparameter-search) (from Machine Learning Engineer)
+- [Building an end-to-end training pipeline](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/building-an-end-to-end-training-pipeline) (from Machine Learning Foundations)
+- [Model accuracy dropping in production](https://www.cheatgrid.com/checklists/machine-learning-engineer/model-accuracy-dropping-in-production) (from Machine Learning Engineer)
+- [Model wins offline, loses in production test](https://www.cheatgrid.com/checklists/machine-learning-engineer/model-wins-offline-loses-in-production-test) (from Machine Learning Engineer)
+- [Analysis query taking too long](https://www.cheatgrid.com/checklists/data-analyst/analysis-query-taking-too-long) (from Data Analyst)
+- [Drowning in ad hoc data requests](https://www.cheatgrid.com/checklists/data-analyst/drowning-in-ad-hoc-data-requests) (from Data Analyst)
+- [Version controlling a data science project](https://www.cheatgrid.com/checklists/data-scientist/version-controlling-a-data-science-project): Starting a new analysis or model project, or the moment a folder of notebooks gets shared with a teammate. *35 checks, 9 Must*
+- [Experiment data that looks broken](https://www.cheatgrid.com/checklists/data-scientist/experiment-data-that-looks-broken): Group sizes are off from the planned split, metrics jump on day one, or results look impossible for the change made. *38 checks, 9 Must*
+- [Stakeholder pushing back on your findings](https://www.cheatgrid.com/checklists/data-scientist/stakeholder-pushing-back-on-your-findings): A stakeholder rejects a result or keeps asking for new cuts of the data until something looks like a win. *36 checks, 8 Must*
+- [Measuring marketing channel impact](https://www.cheatgrid.com/checklists/data-scientist/measuring-marketing-channel-impact): Marketing asks which channels really drive sales so they can shift budget between them. *44 checks, 9 Must*
+- [Estimating customer lifetime value](https://www.cheatgrid.com/checklists/data-scientist/estimating-customer-lifetime-value): Finance or marketing needs a value per customer to set acquisition spend, prices or retention budgets. *44 checks, 7 Must*
+- [Handling missing data in an analysis](https://www.cheatgrid.com/checklists/statistics-for-data/handling-missing-data-in-an-analysis) (from Statistics for Data Work)
+- [Deciding what to do with outliers](https://www.cheatgrid.com/checklists/statistics-for-data/deciding-what-to-do-with-outliers) (from Statistics for Data Work)
+- [Running many tests on one dataset](https://www.cheatgrid.com/checklists/statistics-for-data/running-many-tests-on-one-dataset) (from Statistics for Data Work)
+- [Planning a sample and its size](https://www.cheatgrid.com/checklists/statistics-for-data/planning-a-sample-and-its-size) (from Statistics for Data Work)
+- [Modeling a yes or no outcome](https://www.cheatgrid.com/checklists/statistics-for-data/modeling-a-yes-or-no-outcome) (from Statistics for Data Work)
+- [Analysing time until an event](https://www.cheatgrid.com/checklists/statistics-for-data/analysing-time-until-an-event) (from Statistics for Data Work)
+- [Explaining uncertainty to decision makers](https://www.cheatgrid.com/checklists/statistics-for-data/explaining-uncertainty-to-decision-makers) (from Statistics for Data Work)
+- [Finding that did not hold up again](https://www.cheatgrid.com/checklists/statistics-for-data/finding-that-did-not-hold-up-again) (from Statistics for Data Work)
+- [Comparing candidate models fairly](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/comparing-candidate-models-fairly) (from Machine Learning Foundations)
+- [Model barely beating a simple baseline](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/model-barely-beating-a-simple-baseline) (from Machine Learning Foundations)
+- [Building features from time-ordered data](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/building-features-from-time-ordered-data) (from Machine Learning Foundations)
+- [Detecting anomalies in a dataset](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/detecting-anomalies-in-a-dataset) (from Machine Learning Foundations)
+- [Getting to know an unfamiliar database](https://www.cheatgrid.com/checklists/data-analyst/getting-to-know-an-unfamiliar-database) (from Data Analyst)
+- [Analysing a conversion funnel](https://www.cheatgrid.com/checklists/data-analyst/analysing-a-conversion-funnel) (from Data Analyst)
+- [Writing a tracking plan for a feature](https://www.cheatgrid.com/checklists/product-manager/writing-a-tracking-plan-for-a-feature) (from Product Manager)
+- [Defining a shared business metric](https://www.cheatgrid.com/checklists/business-intelligence-analyst/defining-a-shared-business-metric) (from BI Analyst)
 
 ### Developer Relations (DevRel)
 
@@ -233,6 +542,16 @@
 - [Writing a project README](https://www.cheatgrid.com/checklists/technical-writer/writing-a-project-readme) (from Technical Writer)
 - [Preparing a talk or presentation](https://www.cheatgrid.com/checklists/effective-communication/preparing-a-talk-or-presentation) (from Communicating with Impact)
 - [Writing a how-to guide](https://www.cheatgrid.com/checklists/technical-writer/writing-a-how-to-guide) (from Technical Writer)
+- [Reporting DevRel impact to leadership](https://www.cheatgrid.com/checklists/developer-relations/reporting-devrel-impact-to-leadership): A quarterly review, budget round or reorg is coming and you must show what DevRel changed for the business. *42 checks, 9 Must*
+- [Launching a developer community](https://www.cheatgrid.com/checklists/developer-relations/launching-a-developer-community): You are starting a community space for a product or project, or rebooting one that never took off. *45 checks, 9 Must*
+- [Promoting content across developer channels](https://www.cheatgrid.com/checklists/developer-relations/promoting-content-across-developer-channels): A tutorial, video or talk recording is done, or one already went out to silence, and developers need to find it. *40 checks, 8 Must*
+- [Submitting a conference talk proposal](https://www.cheatgrid.com/checklists/developer-relations/submitting-a-conference-talk-proposal): A call for papers is open and you want a talk accepted at a developer event. *44 checks, 9 Must*
+- [Preparing a live demo for a talk](https://www.cheatgrid.com/checklists/developer-relations/preparing-a-talk-with-a-live-demo): A talk, stream or meetup slot is coming up and code will run live in front of the audience. *45 checks, 9 Must*
+- [Moderating a developer community space](https://www.cheatgrid.com/checklists/developer-relations/moderating-a-developer-community-space): You run or share moderation of a live community chat or forum and need rules, tools and people that keep it healthy. *44 checks, 8 Must*
+- [Developer backlash over a product change](https://www.cheatgrid.com/checklists/developer-relations/developer-backlash-over-a-product-change): Developers are angry in public, on forums, social media or your own chat, about a pricing, licence, policy or breaking change. *43 checks, 8 Must*
+- [Community engagement dropping off](https://www.cheatgrid.com/checklists/developer-relations/community-engagement-dropping-off): Fewer posts, fewer member answers, the same few voices; you need to know why before the space goes quiet. *42 checks, 8 Must*
+- [Editing your own draft](https://www.cheatgrid.com/checklists/technical-writer/editing-your-own-draft) (from Technical Writer)
+- [Writing release notes](https://www.cheatgrid.com/checklists/technical-writer/writing-release-notes) (from Technical Writer)
 
 ### DevOps Engineer
 
@@ -253,28 +572,97 @@
 - [Plan wants to destroy and recreate](https://www.cheatgrid.com/checklists/terraform-and-iac/plan-wants-to-destroy-and-recreate) (from Infrastructure as Code with Terraform)
 - [Handling secrets in infrastructure code](https://www.cheatgrid.com/checklists/terraform-and-iac/handling-secrets-in-infrastructure-code) (from Infrastructure as Code with Terraform)
 - [Deploying an API without downtime](https://www.cheatgrid.com/checklists/backend-developer/deploying-an-api-without-downtime) (from Backend Developer)
+- [Rolling out a risky production change](https://www.cheatgrid.com/checklists/site-reliability-engineer/rolling-out-a-risky-production-change) (from Site Reliability Engineer)
 - [Setting up alerts that page on-call](https://www.cheatgrid.com/checklists/site-reliability-engineer/setting-up-alerts-that-page-on-call) (from Site Reliability Engineer)
 - [Writing and automating a runbook](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-and-automating-a-runbook) (from Site Reliability Engineer)
 - [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
+- [Metrics and log volume exploding](https://www.cheatgrid.com/checklists/site-reliability-engineer/metrics-and-log-volume-exploding) (from Site Reliability Engineer)
 - [Granting least-privilege cloud access](https://www.cheatgrid.com/checklists/cloud-engineer/granting-least-privilege-cloud-access) (from Cloud Engineer)
 - [Cannot reach a cloud resource](https://www.cheatgrid.com/checklists/cloud-engineer/cannot-reach-a-cloud-resource) (from Cloud Engineer)
 - [Cloud bill higher than expected](https://www.cheatgrid.com/checklists/cloud-engineer/cloud-bill-higher-than-expected) (from Cloud Engineer)
 - [Handling app secrets and API keys](https://www.cheatgrid.com/checklists/web-security-essentials/handling-app-secrets-and-api-keys) (from Web & Application Security)
+- [Cloud access key leaked or exposed](https://www.cheatgrid.com/checklists/cybersecurity-analyst/cloud-access-key-leaked-or-exposed) (from Cybersecurity Analyst)
+- [Server suddenly slow or unresponsive](https://www.cheatgrid.com/checklists/linux-command-line/server-suddenly-slow-or-unresponsive) (from Linux & the Command Line)
+- [SSH login refused or key rejected](https://www.cheatgrid.com/checklists/linux-command-line/ssh-login-refused-or-key-rejected) (from Linux & the Command Line)
+- [Hardening a new Linux server](https://www.cheatgrid.com/checklists/linux-command-line/hardening-a-new-linux-server) (from Linux & the Command Line)
 - [Digging through logs for an answer](https://www.cheatgrid.com/checklists/linux-command-line/digging-through-logs-for-an-answer) (from Linux & the Command Line)
 - [Updating packages on a live server](https://www.cheatgrid.com/checklists/linux-command-line/updating-packages-on-a-live-server) (from Linux & the Command Line)
 - [Running a program as a systemd service](https://www.cheatgrid.com/checklists/linux-command-line/running-a-program-as-a-systemd-service) (from Linux & the Command Line)
 - [Setting up firewall rules on a server](https://www.cheatgrid.com/checklists/linux-command-line/setting-up-firewall-rules-on-a-server) (from Linux & the Command Line)
 - [Process stuck or won't die](https://www.cheatgrid.com/checklists/linux-command-line/process-stuck-or-wont-die) (from Linux & the Command Line)
+- [Pod stuck pending or not starting](https://www.cheatgrid.com/checklists/docker-and-kubernetes/pod-stuck-pending-or-not-starting) (from Containers: Docker to Kubernetes)
+- [Traffic not reaching a pod](https://www.cheatgrid.com/checklists/docker-and-kubernetes/traffic-not-reaching-a-pod) (from Containers: Docker to Kubernetes)
 - [Setting requests and limits for a workload](https://www.cheatgrid.com/checklists/docker-and-kubernetes/setting-requests-and-limits-for-a-workload) (from Containers: Docker to Kubernetes)
 - [Tagging and publishing container images](https://www.cheatgrid.com/checklists/docker-and-kubernetes/tagging-and-publishing-container-images) (from Containers: Docker to Kubernetes)
 - [Exposing an app outside the cluster](https://www.cheatgrid.com/checklists/docker-and-kubernetes/exposing-an-app-outside-the-cluster) (from Containers: Docker to Kubernetes)
 - [Packaging an app as a reusable chart](https://www.cheatgrid.com/checklists/docker-and-kubernetes/packaging-an-app-as-a-reusable-chart) (from Containers: Docker to Kubernetes)
+- [Setting up cluster metrics and logs](https://www.cheatgrid.com/checklists/docker-and-kubernetes/setting-up-cluster-metrics-and-logs) (from Containers: Docker to Kubernetes)
 - [Upgrading a production cluster](https://www.cheatgrid.com/checklists/platform-engineer/upgrading-a-production-cluster) (from Platform Engineer)
 - [Adding security checks to a CI pipeline](https://www.cheatgrid.com/checklists/devsecops/adding-security-checks-to-a-ci-pipeline) (from DevSecOps)
 - [Vulnerability findings blocking a release](https://www.cheatgrid.com/checklists/devsecops/vulnerability-findings-blocking-a-release) (from DevSecOps)
+- [Triaging a failed CI test run](https://www.cheatgrid.com/checklists/qa-automation-engineer/triaging-a-failed-ci-test-run) (from QA Automation Engineer)
 - [DNS names not resolving](https://www.cheatgrid.com/checklists/network-engineer/dns-names-not-resolving) (from Network Engineer)
 - [Serving a web app over HTTPS](https://www.cheatgrid.com/checklists/web-security-essentials/serving-a-web-app-over-https) (from Web & Application Security)
 - [Testing a module before release](https://www.cheatgrid.com/checklists/terraform-and-iac/testing-a-module-before-release) (from Infrastructure as Code with Terraform)
+- [Writing a script others will run](https://www.cheatgrid.com/checklists/devops-engineer/writing-a-script-others-will-run): You are turning a manual chore into a shell script that teammates, cron or a pipeline will run without you watching. *40 checks, 9 Must*
+- [Choosing a release strategy for a service](https://www.cheatgrid.com/checklists/devops-engineer/choosing-a-release-strategy-for-a-service): A service is about to go live or just had a bad release, and you are choosing between rolling, blue-green and canary releases. *42 checks, 9 Must*
+- [Setting up a code quality gate](https://www.cheatgrid.com/checklists/devops-engineer/setting-up-a-code-quality-gate): You are adding static analysis and coverage checks that can block a merge, on a new or existing repo. *41 checks, 9 Must*
+- [Managing app config across environments](https://www.cheatgrid.com/checklists/devops-engineer/managing-app-config-across-environments): One service runs in dev, staging and production with different settings, flags and endpoints, and you are setting up how they are kept. *41 checks, 8 Must*
+- [Taking over infrastructure you didn't build](https://www.cheatgrid.com/checklists/devops-engineer/taking-over-infrastructure-you-didnt-build): You just inherited servers, pipelines and cloud accounts from someone who left or a team that moved on. *45 checks, 9 Must*
+- [CI pipeline too slow](https://www.cheatgrid.com/checklists/devops-engineer/ci-pipeline-too-slow): Builds that used to take minutes now take much longer, and developers wait on every pull request. *44 checks, 6 Must*
+- [Works in staging, fails in production](https://www.cheatgrid.com/checklists/devops-engineer/works-in-staging-fails-in-production): A release passed every check in staging and broke in production, or keeps doing so. *37 checks, 9 Must*
+- [CI builds failing at random](https://www.cheatgrid.com/checklists/devops-engineer/ci-builds-failing-at-random): Builds fail and then pass on retry with no code change, and people have started rerunning until green. *45 checks, 9 Must*
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [On-call paged too often](https://www.cheatgrid.com/checklists/site-reliability-engineer/on-call-paged-too-often) (from Site Reliability Engineer)
+- [Certificate expired and broke the service](https://www.cheatgrid.com/checklists/site-reliability-engineer/certificate-expired-and-broke-the-service) (from Site Reliability Engineer)
+- [Getting a new service production ready](https://www.cheatgrid.com/checklists/backend-developer/getting-a-new-service-production-ready) (from Backend Developer)
+- [Requests failing with 502 or 504](https://www.cheatgrid.com/checklists/backend-developer/requests-failing-with-502-or-504) (from Backend Developer)
+- [Running a regular cloud cost review](https://www.cheatgrid.com/checklists/cloud-engineer/running-a-regular-cloud-cost-review) (from Cloud Engineer)
+- [Setting up backups and disaster recovery](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-backups-and-disaster-recovery) (from Cloud Engineer)
+- [Setting up health checks for a workload](https://www.cheatgrid.com/checklists/docker-and-kubernetes/setting-up-health-checks-for-a-workload) (from Containers: Docker to Kubernetes)
+- [Autoscaling a workload](https://www.cheatgrid.com/checklists/docker-and-kubernetes/autoscaling-a-workload) (from Containers: Docker to Kubernetes)
+- [Image builds slow or images bloated](https://www.cheatgrid.com/checklists/docker-and-kubernetes/image-builds-slow-or-images-bloated) (from Containers: Docker to Kubernetes)
+- [Scheduling a recurring job](https://www.cheatgrid.com/checklists/linux-command-line/scheduling-a-recurring-job) (from Linux & the Command Line)
+- [Adding or growing disk space](https://www.cheatgrid.com/checklists/linux-command-line/adding-or-growing-disk-space) (from Linux & the Command Line)
+- [Giving or removing a user's server access](https://www.cheatgrid.com/checklists/linux-command-line/giving-or-removing-a-users-server-access) (from Linux & the Command Line)
+- [Giving pipelines short-lived cloud credentials](https://www.cheatgrid.com/checklists/devsecops/giving-pipelines-short-lived-cloud-credentials) (from DevSecOps)
+- [Rotating a secret without downtime](https://www.cheatgrid.com/checklists/devsecops/rotating-a-secret-without-downtime) (from DevSecOps)
+- [Cleaning up a secret pushed to git](https://www.cheatgrid.com/checklists/devsecops/cleaning-up-a-secret-pushed-to-git) (from DevSecOps)
+- [Rolling out static analysis on existing code](https://www.cheatgrid.com/checklists/devsecops/rolling-out-static-analysis-on-existing-code) (from DevSecOps)
+- [Running smoke tests after a deploy](https://www.cheatgrid.com/checklists/qa-automation-engineer/running-smoke-tests-after-a-deploy) (from QA Automation Engineer)
+- [Automating server configuration from code](https://www.cheatgrid.com/checklists/devops-engineer/automating-server-configuration-from-code): When servers are still set up by hand or from notes and you want every machine built the same way by code you can rerun. *44 checks, 8 Must*
+- [Promoting one build through each environment](https://www.cheatgrid.com/checklists/devops-engineer/promoting-one-build-through-environments): When you want the exact build tested in staging to be the one that reaches production, with checks between each step. *44 checks, 9 Must*
+- [Running a self-hosted CI server](https://www.cheatgrid.com/checklists/devops-engineer/running-a-self-hosted-ci-server): When builds run on a CI server or runners your team hosts and keeps alive, from first install to its routine upkeep. *45 checks, 9 Must*
+- [Setting up a new team repository](https://www.cheatgrid.com/checklists/devops-engineer/setting-up-a-new-team-repository): When a new service or project gets its repo and you set the rules for branches, reviews, checks and access before code starts landing. *44 checks, 9 Must*
+- [Sharing pipeline steps across many repositories](https://www.cheatgrid.com/checklists/devops-engineer/sharing-pipeline-steps-across-repositories): When the same build and deploy steps are copied into many repos and you want one shared template every team can call. *43 checks, 8 Must*
+- [Running database migrations during deploys](https://www.cheatgrid.com/checklists/devops-engineer/running-database-migrations-during-deploys): When a release changes the database and you decide where in the pipeline the migration runs and what happens if it fails. *44 checks, 9 Must*
+- [Shipping an urgent fix to production](https://www.cheatgrid.com/checklists/devops-engineer/shipping-an-urgent-fix-to-production): When production has a bug that cannot wait for the next normal release and someone asks for a fix out today. *39 checks, 9 Must*
+- [Deploy stuck or failed halfway](https://www.cheatgrid.com/checklists/devops-engineer/deploy-stuck-or-failed-halfway): When a release stopped partway: some servers or pods run the new version, some the old, and the pipeline shows failed or still running. *44 checks, 9 Must*
+- [Testing that backups really restore](https://www.cheatgrid.com/checklists/devops-engineer/testing-that-backups-really-restore): On a quarterly drill, or after a change to storage, backup tooling, accounts or regions, when you prove a backup brings the service back. *35 checks, 8 Must*
+- [Standing up a new environment](https://www.cheatgrid.com/checklists/devops-engineer/standing-up-a-new-environment): When the team needs another copy of the system, a new staging, test, region or customer environment, and you are building it end to end. *42 checks, 9 Must*
+- [Access denied calling a cloud service](https://www.cheatgrid.com/checklists/cloud-engineer/access-denied-calling-a-cloud-service) (from Cloud Engineer)
+- [Adding monitoring to a backend service](https://www.cheatgrid.com/checklists/backend-developer/adding-monitoring-to-a-backend-service) (from Backend Developer)
+- [Setting up preview environments for pull requests](https://www.cheatgrid.com/checklists/platform-engineer/setting-up-preview-environments-for-pull-requests) (from Platform Engineer)
+- [Laying out GitOps repos and environments](https://www.cheatgrid.com/checklists/platform-engineer/laying-out-gitops-repos-and-environments) (from Platform Engineer)
+- [GitOps app stuck out of sync](https://www.cheatgrid.com/checklists/platform-engineer/gitops-app-stuck-out-of-sync) (from Platform Engineer)
+- [Chart upgrade failing or stuck](https://www.cheatgrid.com/checklists/docker-and-kubernetes/chart-upgrade-failing-or-stuck) (from Containers: Docker to Kubernetes)
+- [Granting people and apps cluster access](https://www.cheatgrid.com/checklists/docker-and-kubernetes/granting-people-and-apps-cluster-access) (from Containers: Docker to Kubernetes)
+- [Pods getting evicted from nodes](https://www.cheatgrid.com/checklists/docker-and-kubernetes/pods-getting-evicted-from-nodes) (from Containers: Docker to Kubernetes)
+- [App slow or throttled in the cluster](https://www.cheatgrid.com/checklists/docker-and-kubernetes/app-slow-or-throttled-in-the-cluster) (from Containers: Docker to Kubernetes)
+- [Service will not start](https://www.cheatgrid.com/checklists/linux-command-line/service-will-not-start) (from Linux & the Command Line)
+- [Editing config on a live server](https://www.cheatgrid.com/checklists/linux-command-line/editing-config-on-a-live-server) (from Linux & the Command Line)
+- [Before running a destructive command](https://www.cheatgrid.com/checklists/linux-command-line/before-running-a-destructive-command) (from Linux & the Command Line)
+- [Moving a service to a new server](https://www.cheatgrid.com/checklists/linux-command-line/moving-a-service-to-a-new-server) (from Linux & the Command Line)
+- [Apply failed partway through](https://www.cheatgrid.com/checklists/terraform-and-iac/apply-failed-partway-through) (from Infrastructure as Code with Terraform)
+- [State file broken, lost or overwritten](https://www.cheatgrid.com/checklists/terraform-and-iac/state-file-broken-lost-or-overwritten) (from Infrastructure as Code with Terraform)
+- [Upgrading the tool and provider versions](https://www.cheatgrid.com/checklists/terraform-and-iac/upgrading-the-tool-and-provider-versions) (from Infrastructure as Code with Terraform)
+- [Building a machine image for deployments](https://www.cheatgrid.com/checklists/terraform-and-iac/building-a-machine-image-for-deployments) (from Infrastructure as Code with Terraform)
+- [Tests pass locally but fail in CI](https://www.cheatgrid.com/checklists/qa-automation-engineer/tests-passing-locally-failing-in-ci) (from QA Automation Engineer)
+- [Cloud or vendor outage hitting you](https://www.cheatgrid.com/checklists/site-reliability-engineer/cloud-or-vendor-outage-hitting-you) (from Site Reliability Engineer)
+- [Dependency update pull requests piling up](https://www.cheatgrid.com/checklists/devsecops/dependency-update-pull-requests-piling-up) (from DevSecOps)
+- [Checking exposure to a newly disclosed vulnerability](https://www.cheatgrid.com/checklists/devsecops/checking-exposure-to-a-newly-disclosed-vulnerability) (from DevSecOps)
+- [Resource exposed to the public internet](https://www.cheatgrid.com/checklists/cloud-engineer/resource-exposed-to-the-public-internet) (from Cloud Engineer)
+- [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git) (from Full Stack Developer)
 
 ### Engineering Manager
 
@@ -288,13 +676,35 @@
 - [Two engineers in conflict](https://www.cheatgrid.com/checklists/engineering-manager/two-engineers-in-conflict): When two people on the team keep clashing in reviews, meetings or design calls and others are starting to notice. *42 checks, 9 Must*
 - [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
 - [Setting up an on-call rotation](https://www.cheatgrid.com/checklists/site-reliability-engineer/setting-up-an-on-call-rotation) (from Site Reliability Engineer)
+- [Prioritizing technical debt work](https://www.cheatgrid.com/checklists/software-architect/prioritizing-technical-debt-work) (from Software Architect)
 - [Choosing and reading team delivery metrics](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/choosing-and-reading-team-delivery-metrics) (from Agile & Scrum in Practice)
 - [Running a sprint retrospective](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/running-a-sprint-retrospective) (from Agile & Scrum in Practice)
+- [Calendar too full of meetings](https://www.cheatgrid.com/checklists/personal-productivity/calendar-too-full-of-meetings) (from Personal Productivity & Deep Work)
 - [Giving feedback to a team member](https://www.cheatgrid.com/checklists/first-time-manager/giving-feedback-to-a-team-member) (from First-Time Manager)
 - [Team not raising problems early](https://www.cheatgrid.com/checklists/first-time-manager/team-not-raising-problems-early) (from First-Time Manager)
 - [Setting goals with a team member](https://www.cheatgrid.com/checklists/first-time-manager/setting-goals-with-a-team-member) (from First-Time Manager)
 - [Talking career growth with a team member](https://www.cheatgrid.com/checklists/first-time-manager/talking-career-growth-with-a-team-member) (from First-Time Manager)
 - [Running a weekly team meeting](https://www.cheatgrid.com/checklists/first-time-manager/running-a-weekly-team-meeting) (from First-Time Manager)
+- [Setting code review norms for a team](https://www.cheatgrid.com/checklists/engineering-manager/setting-code-review-norms-for-a-team): When reviews drag on or turn into style fights and the team needs agreed rules for how changes get reviewed and merged. *41 checks, 9 Must*
+- [Writing an engineering update for leadership](https://www.cheatgrid.com/checklists/engineering-manager/writing-an-engineering-update-for-leadership): When you send your regular written update to your manager or leadership on what the team shipped, what is at risk and what you need. *39 checks, 9 Must*
+- [Making the case for more headcount](https://www.cheatgrid.com/checklists/engineering-manager/making-the-case-for-more-headcount): When the team cannot cover its work and you need to ask leadership for new roles during planning or budget time. *42 checks, 9 Must*
+- [Deciding whether to build or buy](https://www.cheatgrid.com/checklists/engineering-manager/deciding-whether-to-build-or-buy): When the team needs a capability that a vendor or open source project already offers and someone must choose before work starts. *45 checks, 9 Must*
+- [Too many bugs reaching production](https://www.cheatgrid.com/checklists/engineering-manager/too-many-bugs-reaching-production): When customers, support or incident reports show bugs escaping more often, and you need to find why quality slipped. *41 checks, 9 Must*
+- [Team shipping slower than it used to](https://www.cheatgrid.com/checklists/engineering-manager/team-shipping-slower-than-it-used-to): When work that once took days now takes weeks, and you or your stakeholders notice the team has slowed down. *45 checks, 8 Must*
+- [Engineer showing signs of burnout](https://www.cheatgrid.com/checklists/engineering-manager/engineer-showing-signs-of-burnout): When a report seems exhausted, withdrawn, cynical or suddenly slower, and you suspect the work is wearing them down. *44 checks, 9 Must*
+- [On-call paged too often](https://www.cheatgrid.com/checklists/site-reliability-engineer/on-call-paged-too-often) (from Site Reliability Engineer)
+- [Aligning team boundaries with the architecture](https://www.cheatgrid.com/checklists/software-architect/aligning-team-boundaries-with-the-architecture) (from Software Architect)
+- [Planning work across several teams](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/planning-work-across-several-teams) (from Agile & Scrum in Practice)
+- [Leadership comparing velocity across teams](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/leadership-comparing-velocity-across-teams) (from Agile & Scrum in Practice)
+- [Taking over a team as manager](https://www.cheatgrid.com/checklists/first-time-manager/taking-over-a-team-as-a-new-manager) (from First-Time Manager)
+- [Writing performance reviews for your team](https://www.cheatgrid.com/checklists/first-time-manager/writing-performance-reviews-for-your-team) (from First-Time Manager)
+- [Onboarding a new team member](https://www.cheatgrid.com/checklists/first-time-manager/onboarding-a-new-team-member) (from First-Time Manager)
+- [Team overloaded and missing deadlines](https://www.cheatgrid.com/checklists/first-time-manager/team-overloaded-and-missing-deadlines) (from First-Time Manager)
+- [Team morale low or dropping](https://www.cheatgrid.com/checklists/first-time-manager/team-morale-dropping) (from First-Time Manager)
+- [Managing up to your own manager](https://www.cheatgrid.com/checklists/first-time-manager/managing-up-to-your-own-manager) (from First-Time Manager)
+- [Leading your team through a change](https://www.cheatgrid.com/checklists/first-time-manager/leading-your-team-through-a-change) (from First-Time Manager)
+- [Team bringing every decision to you](https://www.cheatgrid.com/checklists/first-time-manager/team-bringing-every-decision-to-you) (from First-Time Manager)
+- [Rolling out AI coding to a team](https://www.cheatgrid.com/checklists/ai-assisted-coding/rolling-out-ai-coding-to-a-team) (from AI-Assisted Coding)
 
 ### First-Time Manager
 
@@ -308,10 +718,21 @@
 - [Interviewing candidates for your team](https://www.cheatgrid.com/checklists/first-time-manager/interviewing-candidates-for-your-team): You have an open role and are about to run interviews, maybe for the first time on this side of the table. *45 checks, 8 Must*
 - [Having a difficult conversation at work](https://www.cheatgrid.com/checklists/negotiation-and-influence/having-a-difficult-conversation-at-work) (from Negotiation & Influence)
 - [Saying no to a request at work](https://www.cheatgrid.com/checklists/negotiation-and-influence/saying-no-to-a-request-at-work) (from Negotiation & Influence)
+- [Calendar too full of meetings](https://www.cheatgrid.com/checklists/personal-productivity/calendar-too-full-of-meetings) (from Personal Productivity & Deep Work)
 - [Writing your performance self-review](https://www.cheatgrid.com/checklists/negotiation-and-influence/writing-your-performance-self-review) (from Negotiation & Influence)
 - [Delegating work you used to do](https://www.cheatgrid.com/checklists/engineering-manager/delegating-work-you-used-to-do) (from Engineering Manager)
 - [Engineer underperforming on the team](https://www.cheatgrid.com/checklists/engineering-manager/engineer-underperforming-on-the-team) (from Engineering Manager)
 - [Listening when someone brings a problem](https://www.cheatgrid.com/checklists/effective-communication/listening-when-someone-brings-a-problem) (from Communicating with Impact)
+- [Taking over a team as manager](https://www.cheatgrid.com/checklists/first-time-manager/taking-over-a-team-as-a-new-manager): You have just been promoted or hired to lead a team, maybe your former peers, and the first weeks start now. *44 checks, 8 Must*
+- [Leading your team through a change](https://www.cheatgrid.com/checklists/first-time-manager/leading-your-team-through-a-change): A reorg, new process, new tool or policy is coming from above and you have to announce it and carry the team through. *45 checks, 9 Must*
+- [Managing up to your own manager](https://www.cheatgrid.com/checklists/first-time-manager/managing-up-to-your-own-manager): You report to someone too and need their support, cover and clear expectations, especially when you start or your manager changes. *44 checks, 9 Must*
+- [Team bringing every decision to you](https://www.cheatgrid.com/checklists/first-time-manager/team-bringing-every-decision-to-you): You are the bottleneck: people wait for your answer on things they could decide, and your own work slips. *45 checks, 9 Must*
+- [Writing performance reviews for your team](https://www.cheatgrid.com/checklists/first-time-manager/writing-performance-reviews-for-your-team): Review season is open and you have to rate and write up each person on your team. *44 checks, 9 Must*
+- [Team morale low or dropping](https://www.cheatgrid.com/checklists/first-time-manager/team-morale-dropping): The team seems flat: less energy in meetings, more complaints or silence, people doing the minimum. *45 checks, 7 Must*
+- [Team overloaded and missing deadlines](https://www.cheatgrid.com/checklists/first-time-manager/team-overloaded-and-missing-deadlines): Deadlines slip, people work late, requests keep arriving and you are not sure what to drop. *43 checks, 8 Must*
+- [Onboarding a new team member](https://www.cheatgrid.com/checklists/first-time-manager/onboarding-a-new-team-member): Someone has accepted an offer or moved onto your team and their first day is coming up. *44 checks, 9 Must*
+- [Conversation turning heated or hostile](https://www.cheatgrid.com/checklists/effective-communication/conversation-turning-heated-or-hostile) (from Communicating with Impact)
+- [Stakeholder demanding an unrealistic deadline](https://www.cheatgrid.com/checklists/engineering-manager/stakeholder-demanding-an-unrealistic-deadline) (from Engineering Manager)
 
 ### Forward Deployed Engineer
 
@@ -323,21 +744,50 @@
 - [Monitoring a client's AI system in production](https://www.cheatgrid.com/checklists/forward-deployed-engineer/monitoring-a-clients-ai-system-in-production): When a client system is live and you need to see quality, cost and failures before the client tells you about them. *45 checks, 9 Must*
 - [Proving ROI of a live AI deployment](https://www.cheatgrid.com/checklists/forward-deployed-engineer/proving-roi-of-a-live-ai-deployment): Before a quarterly business review, renewal or expansion, when the client asks what the system is actually worth. *45 checks, 9 Must*
 - [Handling an incident on a client system](https://www.cheatgrid.com/checklists/forward-deployed-engineer/handling-an-incident-on-a-client-system): When a client's live AI system is down, wrong or unsafe and the client is waiting for answers. *42 checks, 9 Must*
+- [Client AI system getting worse after launch](https://www.cheatgrid.com/checklists/forward-deployed-engineer/client-ai-system-getting-worse): When a system that passed acceptance starts drawing complaints weeks or months later and nothing obvious broke. *43 checks, 9 Must*
 - [Building an LLM eval set](https://www.cheatgrid.com/checklists/ai-engineer/building-an-llm-eval-set) (from AI Engineer (LLM Applications))
 - [LLM app giving wrong or made-up answers](https://www.cheatgrid.com/checklists/ai-engineer/llm-app-giving-wrong-answers) (from AI Engineer (LLM Applications))
 - [LLM bill climbing faster than usage](https://www.cheatgrid.com/checklists/ai-engineer/llm-bill-climbing-faster-than-usage) (from AI Engineer (LLM Applications))
 - [Hardening an LLM feature against prompt injection](https://www.cheatgrid.com/checklists/ai-engineer/hardening-against-prompt-injection) (from AI Engineer (LLM Applications))
 - [Tracing and monitoring agents in production](https://www.cheatgrid.com/checklists/ai-agents-builder/tracing-and-monitoring-agents-in-production) (from Building AI Agents)
+- [Changing the model behind an agent](https://www.cheatgrid.com/checklists/ai-agents-builder/changing-the-model-behind-an-agent) (from Building AI Agents)
 - [Mapping stakeholders for a new initiative](https://www.cheatgrid.com/checklists/business-analysis/mapping-stakeholders-for-a-new-initiative) (from Business Analyst Essentials)
 - [Interviewing a stakeholder for requirements](https://www.cheatgrid.com/checklists/business-analysis/interviewing-a-stakeholder-for-requirements) (from Business Analyst Essentials)
 - [Writing a business case](https://www.cheatgrid.com/checklists/business-analysis/writing-a-business-case) (from Business Analyst Essentials)
+- [Requirements keep changing mid-project](https://www.cheatgrid.com/checklists/business-analysis/requirements-keep-changing-mid-project) (from Business Analyst Essentials)
 - [Handling app secrets and API keys](https://www.cheatgrid.com/checklists/web-security-essentials/handling-app-secrets-and-api-keys) (from Web & Application Security)
 - [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
 - [Building a RAG pipeline over your documents](https://www.cheatgrid.com/checklists/ai-engineer/building-a-rag-pipeline) (from AI Engineer (LLM Applications))
 - [Calling an LLM API from your app](https://www.cheatgrid.com/checklists/ai-engineer/calling-an-llm-api-from-your-app) (from AI Engineer (LLM Applications))
 - [Getting reliable structured output from a model](https://www.cheatgrid.com/checklists/ai-engineer/getting-reliable-structured-output) (from AI Engineer (LLM Applications))
+- [Putting guardrails on an agent's actions](https://www.cheatgrid.com/checklists/ai-agents-builder/putting-guardrails-on-an-agents-actions) (from Building AI Agents)
 - [Containerizing an application](https://www.cheatgrid.com/checklists/devops-engineer/containerizing-an-application) (from DevOps Engineer)
 - [Stakeholder demanding an unrealistic deadline](https://www.cheatgrid.com/checklists/engineering-manager/stakeholder-demanding-an-unrealistic-deadline) (from Engineering Manager)
+- [Getting set up at a new client](https://www.cheatgrid.com/checklists/forward-deployed-engineer/getting-set-up-at-a-new-client): Your first days on a new client account, before any real build work, when you need people, access and an environment to work in. *39 checks, 8 Must*
+- [Reporting progress to a client sponsor](https://www.cheatgrid.com/checklists/forward-deployed-engineer/reporting-progress-to-a-client-sponsor): The weekly or fortnightly update to the person paying for the work, or a steering meeting with their leadership. *45 checks, 9 Must*
+- [Building a client proof of concept](https://www.cheatgrid.com/checklists/forward-deployed-engineer/building-a-proof-of-concept-for-a-client): You have agreed on a problem with the client and need a working demo within weeks to win the go-ahead. *45 checks, 9 Must*
+- [Estimating what a client AI system costs](https://www.cheatgrid.com/checklists/forward-deployed-engineer/estimating-what-a-client-ai-system-costs): Before the client commits to building or scaling, when they ask what the AI system will cost to run each month. *44 checks, 9 Must*
+- [Passing a client's security and risk review](https://www.cheatgrid.com/checklists/forward-deployed-engineer/passing-a-clients-security-and-risk-review): The client's security, legal or risk team must sign off before your AI system touches their data or users. *44 checks, 9 Must*
+- [Handling sensitive client data in AI systems](https://www.cheatgrid.com/checklists/forward-deployed-engineer/handling-sensitive-client-data-in-ai-systems): Your AI system will read client records, documents or user messages that hold personal, confidential or regulated data. *39 checks, 9 Must*
+- [Changing a live client AI system](https://www.cheatgrid.com/checklists/forward-deployed-engineer/changing-a-live-client-ai-system): You need to ship a new prompt, model, retrieval setting or code change to an AI system the client already relies on. *43 checks, 9 Must*
+- [Handing a system over to the client](https://www.cheatgrid.com/checklists/forward-deployed-engineer/handing-a-system-over-to-the-client): Your engagement is ending or moving on, and the client's own team will run and change the AI system. *44 checks, 9 Must*
+- [Agent did the wrong thing](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-did-the-wrong-thing) (from Building AI Agents)
+- [Writing and automating a runbook](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-and-automating-a-runbook) (from Site Reliability Engineer)
+- [Deploying an app to a cluster](https://www.cheatgrid.com/checklists/devops-engineer/deploying-an-app-to-a-cluster) (from DevOps Engineer)
+- [Pod stuck pending or not starting](https://www.cheatgrid.com/checklists/docker-and-kubernetes/pod-stuck-pending-or-not-starting) (from Containers: Docker to Kubernetes)
+- [Cannot reach a cloud resource](https://www.cheatgrid.com/checklists/cloud-engineer/cannot-reach-a-cloud-resource) (from Cloud Engineer)
+- [AI pilot stuck and never going live](https://www.cheatgrid.com/checklists/forward-deployed-engineer/ai-pilot-stuck-and-never-going-live): The pilot showed it works, months have passed, and there is still no date, budget or owner for production. *39 checks, 9 Must*
+- [Client staff not using the AI system](https://www.cheatgrid.com/checklists/forward-deployed-engineer/client-staff-not-using-the-ai-system): The system is live and works on paper, but usage is low or users quietly went back to the old way. *45 checks, 9 Must*
+- [Extending a deployment to another team](https://www.cheatgrid.com/checklists/forward-deployed-engineer/extending-a-deployment-to-another-client-team): The first team is using the system and a second team or region wants it too. *44 checks, 8 Must*
+- [Feeding client needs back to product](https://www.cheatgrid.com/checklists/forward-deployed-engineer/feeding-client-needs-back-to-product): A client needs something your own platform cannot do, and you are about to build it by hand for them. *37 checks, 7 Must*
+- [Client asking for more than agreed](https://www.cheatgrid.com/checklists/negotiation-and-influence/client-asking-for-more-than-agreed) (from Negotiation & Influence)
+- [Winning over a skeptical stakeholder](https://www.cheatgrid.com/checklists/negotiation-and-influence/winning-over-a-skeptical-stakeholder) (from Negotiation & Influence)
+- [Explaining a complex topic to non-experts](https://www.cheatgrid.com/checklists/effective-communication/explaining-a-complex-topic-to-non-experts) (from Communicating with Impact)
+- [Documenting an AI system for review](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/documenting-an-ai-system-for-review) (from AI Governance & Ethics)
+- [LLM calls failing or timing out](https://www.cheatgrid.com/checklists/ai-engineer/llm-calls-failing-or-timing-out) (from AI Engineer (LLM Applications))
+- [Agent too slow to respond](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-too-slow-to-respond) (from Building AI Agents)
+- [Agent took a harmful action in production](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-took-a-harmful-action-in-production) (from Building AI Agents)
+- [Works in staging, fails in production](https://www.cheatgrid.com/checklists/devops-engineer/works-in-staging-fails-in-production) (from DevOps Engineer)
 
 ### Frontend Developer
 
@@ -349,6 +799,13 @@
 - [Building a reusable UI component](https://www.cheatgrid.com/checklists/frontend-developer/building-a-reusable-ui-component): Turning a piece of interface into a component that other screens, apps or teams will build on. *45 checks, 9 Must*
 - [Building UI before the API is ready](https://www.cheatgrid.com/checklists/frontend-developer/building-ui-before-the-api-is-ready): A screen has to be built while the backend endpoint it needs is still being designed or built by someone else. *45 checks, 8 Must*
 - [Adding sign-in to a frontend app](https://www.cheatgrid.com/checklists/frontend-developer/adding-sign-in-to-a-frontend-app): Wiring login, sign-up, sign-out and protected screens into the interface against a backend or an auth provider. *43 checks, 9 Must*
+- [Building an accessible custom widget](https://www.cheatgrid.com/checklists/frontend-developer/building-an-accessible-custom-widget): Building a dialog, menu, tabs, combobox or other control that no plain HTML element fully covers. *44 checks, 9 Must*
+- [Auditing a built page for accessibility](https://www.cheatgrid.com/checklists/frontend-developer/auditing-a-built-page-for-accessibility): Before a release, after a user complaint, or when asked whether an existing page meets accessibility requirements. *45 checks, 9 Must*
+- [Content jumping around while page loads](https://www.cheatgrid.com/checklists/frontend-developer/content-jumping-while-page-loads): Elements shift under the user's finger as the page loads, or the layout shift score in a speed report fails. *40 checks, 9 Must*
+- [Getting a page found in search](https://www.cheatgrid.com/checklists/frontend-developer/getting-a-page-found-in-search): A new public page, route or section has to show up and look right in search results and shared link previews. *37 checks, 8 Must*
+- [Checking a page across browsers](https://www.cheatgrid.com/checklists/frontend-developer/checking-a-page-across-browsers): Before releasing a page or feature built with newer CSS, dates, media or scroll effects, so it works beyond the browser you develop in. *33 checks, 9 Must*
+- [Bug only some users can see](https://www.cheatgrid.com/checklists/frontend-developer/bug-only-some-users-can-see): A user reports something broken that works on your machine, in your browser, with your account. *42 checks, 9 Must*
+- [Adding a package or third-party script](https://www.cheatgrid.com/checklists/frontend-developer/adding-a-package-or-third-party-script): Before installing a new library, or pasting a vendor's chat widget, tag or embed snippet into the site. *40 checks, 9 Must*
 - [Building a feature from a design](https://www.cheatgrid.com/checklists/react-developer/building-a-feature-from-a-design) (from React)
 - [Building a form with validation](https://www.cheatgrid.com/checklists/react-developer/building-a-form-with-validation) (from React)
 - [Deciding where state should live](https://www.cheatgrid.com/checklists/react-developer/deciding-where-state-should-live) (from React)
@@ -357,8 +814,55 @@
 - [Choosing how a page renders](https://www.cheatgrid.com/checklists/react-developer/choosing-how-a-page-renders) (from React)
 - [Testing a component or hook](https://www.cheatgrid.com/checklists/react-developer/testing-a-component-or-hook) (from React)
 - [Checking a UI change before merge](https://www.cheatgrid.com/checklists/react-developer/checking-a-ui-change-before-merge) (from React)
+- [Getting a web app ready for launch](https://www.cheatgrid.com/checklists/react-developer/getting-a-web-app-ready-for-launch) (from React)
+- [Showing user-supplied content safely](https://www.cheatgrid.com/checklists/react-developer/showing-user-supplied-content-safely) (from React)
+- [Page slow to load](https://www.cheatgrid.com/checklists/react-developer/page-slow-to-load) (from React)
+- [Interface lagging on typing or scrolling](https://www.cheatgrid.com/checklists/react-developer/interface-lagging-on-typing-or-scrolling) (from React)
+- [Effect running too often or looping](https://www.cheatgrid.com/checklists/react-developer/effect-running-too-often-or-looping) (from React)
+- [Hydration mismatch errors](https://www.cheatgrid.com/checklists/react-developer/hydration-mismatch-errors) (from React)
+- [Works locally, broken after deploy](https://www.cheatgrid.com/checklists/react-developer/works-locally-broken-after-deploy) (from React)
+- [Adding passkey sign-in to an app](https://www.cheatgrid.com/checklists/web-security-essentials/adding-passkey-sign-in-to-an-app) (from Web & Application Security)
 - [Automating an end-to-end user flow](https://www.cheatgrid.com/checklists/qa-automation-engineer/automating-an-end-to-end-user-flow) (from QA Automation Engineer)
 - [API calls failing only in the browser](https://www.cheatgrid.com/checklists/full-stack-developer/api-calls-failing-only-in-the-browser) (from Full Stack Developer)
+- [Structuring CSS for a growing app](https://www.cheatgrid.com/checklists/frontend-developer/structuring-css-for-a-growing-app): Starting a new app, or noticing styles getting hard to change, when you decide how styles are named, scoped and shared across components. *37 checks, 7 Must*
+- [Typing data that comes from an API](https://www.cheatgrid.com/checklists/frontend-developer/typing-data-that-comes-from-an-api): Wiring a new endpoint or a changed response, when you write the types the UI will trust for that data. *37 checks, 9 Must*
+- [Keeping filters and pagination in the URL](https://www.cheatgrid.com/checklists/frontend-developer/keeping-filters-and-pagination-in-the-url): Building a list, search or dashboard view where people filter, sort or page, and expect refresh, back and shared links to keep it. *42 checks, 9 Must*
+- [Adding animation to an interface](https://www.cheatgrid.com/checklists/frontend-developer/adding-animation-to-an-interface): Adding transitions, list or page animations, or loading motion to a screen. *45 checks, 9 Must*
+- [Core Web Vitals failing for real users](https://www.cheatgrid.com/checklists/frontend-developer/core-web-vitals-failing-for-real-users): A field data report or search console says pages are poor, while your own test runs look fine. *41 checks, 8 Must*
+- [Setting up environment config for a frontend](https://www.cheatgrid.com/checklists/frontend-developer/setting-up-environment-config-for-a-frontend): Adding an API address, key or feature flag that differs between local, preview, staging and production. *39 checks, 9 Must*
+- [Users seeing an old version after release](https://www.cheatgrid.com/checklists/frontend-developer/users-seeing-an-old-version-after-release): After a deploy, some users still see the old interface, get errors loading parts of the app, or mix old and new behaviour. *44 checks, 9 Must*
+- [Page slowing down the longer it's open](https://www.cheatgrid.com/checklists/frontend-developer/page-slowing-down-the-longer-its-open): A tab or single-page app gets sluggish or crashes after hours open or many navigations, while a fresh load is fine. *40 checks, 8 Must*
+- [Saving data in the browser](https://www.cheatgrid.com/checklists/frontend-developer/saving-data-in-the-browser): Deciding to keep drafts, settings, cached data or tokens on the user's device instead of, or before, the server. *43 checks, 9 Must*
+- [Showing a large list or data table](https://www.cheatgrid.com/checklists/frontend-developer/showing-a-large-list-or-data-table): Building a screen with hundreds or thousands of rows: an admin table, feed, log view or search results. *44 checks, 8 Must*
+- [Production build failing but dev works](https://www.cheatgrid.com/checklists/frontend-developer/production-build-failing-but-dev-works): The dev server runs fine, but the production or CI build fails, or the built app breaks as soon as it starts. *38 checks, 8 Must*
+- [Showing live updates in the UI](https://www.cheatgrid.com/checklists/frontend-developer/showing-live-updates-in-the-ui): Adding notifications, live feeds, presence or progress that change on screen without a reload. *45 checks, 9 Must*
+- [Handling loading and error states](https://www.cheatgrid.com/checklists/react-developer/handling-loading-and-error-states) (from React)
+- [Writing a custom hook](https://www.cheatgrid.com/checklists/react-developer/writing-a-custom-hook) (from React)
+- [Saving user changes to the server](https://www.cheatgrid.com/checklists/react-developer/saving-user-changes-to-the-server) (from React)
+- [Splitting work between server and client](https://www.cheatgrid.com/checklists/react-developer/splitting-work-between-server-and-client) (from React)
+- [Component tests failing or flaky](https://www.cheatgrid.com/checklists/react-developer/component-tests-failing-or-flaky) (from React)
+- [Setting up error tracking in the browser](https://www.cheatgrid.com/checklists/react-developer/setting-up-error-tracking-in-the-browser) (from React)
+- [Adding themes and dark mode](https://www.cheatgrid.com/checklists/react-developer/adding-themes-and-dark-mode) (from React)
+- [Translating an app into other languages](https://www.cheatgrid.com/checklists/react-developer/translating-an-app-into-other-languages) (from React)
+- [Splitting up an oversized component](https://www.cheatgrid.com/checklists/react-developer/splitting-up-an-oversized-component) (from React)
+- [Page showing old data after a save](https://www.cheatgrid.com/checklists/full-stack-developer/page-showing-old-data-after-a-save) (from Full Stack Developer)
+- [Page waiting on too many API calls](https://www.cheatgrid.com/checklists/full-stack-developer/page-waiting-on-too-many-api-calls) (from Full Stack Developer)
+- [Tests pass locally but fail in CI](https://www.cheatgrid.com/checklists/qa-automation-engineer/tests-passing-locally-failing-in-ci) (from QA Automation Engineer)
+- [Adding images to a page](https://www.cheatgrid.com/checklists/frontend-developer/adding-images-to-a-page): You are placing photos, product shots or illustrations on a page and want them sharp, fast and readable on every screen. *42 checks, 7 Must*
+- [Page hard to use on a phone](https://www.cheatgrid.com/checklists/frontend-developer/page-hard-to-use-on-a-phone): The layout fits the screen, but on a real phone taps miss, inputs hide behind the keyboard or the page zooms on its own. *41 checks, 8 Must*
+- [Adding custom fonts to a site](https://www.cheatgrid.com/checklists/frontend-developer/adding-custom-fonts-to-a-site): Design hands you a brand typeface and you need it on the site without slow, invisible or smeared text. *40 checks, 9 Must*
+- [Button or link doing nothing](https://www.cheatgrid.com/checklists/frontend-developer/button-or-link-doing-nothing): Someone clicks a button or link and nothing happens, with no error on screen, and you have to find out why. *44 checks, 9 Must*
+- [Adding types to an untyped codebase](https://www.cheatgrid.com/checklists/frontend-developer/adding-types-to-an-untyped-codebase): You own or inherit an untyped JavaScript codebase and the team wants type checking without stopping feature work. *38 checks, 7 Must*
+- [JavaScript bundle growing too large](https://www.cheatgrid.com/checklists/frontend-developer/javascript-bundle-growing-too-large): The build report or a size check shows the shipped JavaScript growing release after release. *45 checks, 9 Must*
+- [Adding file upload to a page](https://www.cheatgrid.com/checklists/frontend-developer/adding-file-upload-to-a-page): Users need to attach images, documents or other files and you are building the picker, preview and progress. *45 checks, 8 Must*
+- [Moving pages to new URLs](https://www.cheatgrid.com/checklists/frontend-developer/moving-pages-to-new-urls): Routes are being renamed, merged or restructured and old links, bookmarks and search results must keep working. *38 checks, 9 Must*
+- [Building an HTML email](https://www.cheatgrid.com/checklists/frontend-developer/building-an-html-email): You need a transactional or marketing email template that reads right across mail apps and inboxes. *45 checks, 9 Must*
+- [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git) (from Full Stack Developer)
+- [Times and dates coming out wrong](https://www.cheatgrid.com/checklists/computer-science-fundamentals/times-and-dates-coming-out-wrong) (from Computer Science Fundamentals)
+- [Keeping tokens safe in a browser app](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tokens-safe-in-a-browser-app) (from Web & Application Security)
+- [Setting browser security headers](https://www.cheatgrid.com/checklists/web-security-essentials/setting-browser-security-headers) (from Web & Application Security)
+- [Writing stories for a component](https://www.cheatgrid.com/checklists/react-developer/writing-stories-for-a-component) (from React)
+- [Releasing a feature behind a flag](https://www.cheatgrid.com/checklists/full-stack-developer/releasing-a-feature-behind-a-flag) (from Full Stack Developer)
 
 ### Full Stack Developer
 
@@ -371,32 +875,113 @@
 - [Deploying a full stack app](https://www.cheatgrid.com/checklists/full-stack-developer/deploying-a-full-stack-app): You are putting the front end, API and database online for the first time, or moving them to a new host. *45 checks, 9 Must*
 - [Shipping a change across front and back](https://www.cheatgrid.com/checklists/full-stack-developer/shipping-a-change-across-front-and-back): One change needs a new column, a changed endpoint and a new screen, and they must go live together. *38 checks, 9 Must*
 - [API calls failing only in the browser](https://www.cheatgrid.com/checklists/full-stack-developer/api-calls-failing-only-in-the-browser): A request works in curl or Postman but the browser blocks it, drops the cookie or shows a CORS error. *41 checks, 9 Must*
+- [Bug somewhere between browser and database](https://www.cheatgrid.com/checklists/full-stack-developer/bug-somewhere-between-browser-and-database): Something shows the wrong result or fails, and you cannot yet tell whether the front end, API or database is at fault. *41 checks, 8 Must*
+- [Page showing old data after a save](https://www.cheatgrid.com/checklists/full-stack-developer/page-showing-old-data-after-a-save): A user saves a change, the request succeeds, but this page or another one still shows the old value. *42 checks, 8 Must*
+- [Page waiting on too many API calls](https://www.cheatgrid.com/checklists/full-stack-developer/page-waiting-on-too-many-api-calls): A page fires a chain of requests on load, and data appears in steps or only after several seconds. *37 checks, 6 Must*
+- [Getting a web app ready for launch](https://www.cheatgrid.com/checklists/react-developer/getting-a-web-app-ready-for-launch) (from React)
+- [Works locally, broken after deploy](https://www.cheatgrid.com/checklists/react-developer/works-locally-broken-after-deploy) (from React)
 - [Choosing how a page renders](https://www.cheatgrid.com/checklists/react-developer/choosing-how-a-page-renders) (from React)
 - [Fetching and caching server data](https://www.cheatgrid.com/checklists/react-developer/fetching-and-caching-server-data) (from React)
 - [Building a form with validation](https://www.cheatgrid.com/checklists/react-developer/building-a-form-with-validation) (from React)
+- [Page slow to load](https://www.cheatgrid.com/checklists/react-developer/page-slow-to-load) (from React)
+- [Hydration mismatch errors](https://www.cheatgrid.com/checklists/react-developer/hydration-mismatch-errors) (from React)
 - [Designing tables for a new feature](https://www.cheatgrid.com/checklists/backend-developer/designing-tables-for-a-new-feature) (from Backend Developer)
 - [Changing a live database schema](https://www.cheatgrid.com/checklists/backend-developer/changing-a-live-database-schema) (from Backend Developer)
 - [API endpoint suddenly slow](https://www.cheatgrid.com/checklists/backend-developer/api-endpoint-suddenly-slow) (from Backend Developer)
 - [Error rate spiking in production](https://www.cheatgrid.com/checklists/backend-developer/error-rate-spiking-in-production) (from Backend Developer)
 - [Calling an outside API from your service](https://www.cheatgrid.com/checklists/backend-developer/calling-an-outside-api-from-your-service) (from Backend Developer)
 - [Moving work into a background job](https://www.cheatgrid.com/checklists/backend-developer/moving-work-into-a-background-job) (from Backend Developer)
+- [Upgrading a framework or runtime](https://www.cheatgrid.com/checklists/backend-developer/upgrading-a-framework-or-runtime) (from Backend Developer)
 - [Designing a new REST API](https://www.cheatgrid.com/checklists/api-design/designing-a-new-rest-api) (from API Design)
+- [Requests failing with 401 or 403](https://www.cheatgrid.com/checklists/api-design/requests-failing-with-401-or-403) (from API Design)
 - [Slow query in production](https://www.cheatgrid.com/checklists/sql-and-databases/slow-query-in-production) (from SQL & Relational Databases)
+- [Running out of database connections](https://www.cheatgrid.com/checklists/sql-and-databases/running-out-of-database-connections) (from SQL & Relational Databases)
 - [Issuing and validating JWTs](https://www.cheatgrid.com/checklists/web-security-essentials/issuing-and-validating-jwts) (from Web & Application Security)
 - [Setting up login sessions and cookies](https://www.cheatgrid.com/checklists/web-security-essentials/setting-up-login-sessions-and-cookies) (from Web & Application Security)
 - [Storing and checking user passwords](https://www.cheatgrid.com/checklists/web-security-essentials/storing-and-checking-user-passwords) (from Web & Application Security)
+- [Adding authorization checks to API endpoints](https://www.cheatgrid.com/checklists/web-security-essentials/adding-authorization-checks-to-api-endpoints) (from Web & Application Security)
 - [Handling app secrets and API keys](https://www.cheatgrid.com/checklists/web-security-essentials/handling-app-secrets-and-api-keys) (from Web & Application Security)
 - [Handling untrusted input in backend code](https://www.cheatgrid.com/checklists/web-security-essentials/handling-untrusted-input-in-backend-code) (from Web & Application Security)
+- [Triaging a failed CI test run](https://www.cheatgrid.com/checklists/qa-automation-engineer/triaging-a-failed-ci-test-run) (from QA Automation Engineer)
 - [Deciding where state should live](https://www.cheatgrid.com/checklists/react-developer/deciding-where-state-should-live) (from React)
 - [Setting up routes and layouts](https://www.cheatgrid.com/checklists/react-developer/setting-up-routes-and-layouts) (from React)
 - [Testing a component or hook](https://www.cheatgrid.com/checklists/react-developer/testing-a-component-or-hook) (from React)
+- [Effect running too often or looping](https://www.cheatgrid.com/checklists/react-developer/effect-running-too-often-or-looping) (from React)
+- [Showing user-supplied content safely](https://www.cheatgrid.com/checklists/react-developer/showing-user-supplied-content-safely) (from React)
 - [Laying out a responsive page](https://www.cheatgrid.com/checklists/frontend-developer/laying-out-a-responsive-page) (from Frontend Developer)
 - [CSS rule not applying](https://www.cheatgrid.com/checklists/frontend-developer/css-rule-not-applying) (from Frontend Developer)
+- [Adding a package or third-party script](https://www.cheatgrid.com/checklists/frontend-developer/adding-a-package-or-third-party-script) (from Frontend Developer)
 - [Choosing indexes for a table](https://www.cheatgrid.com/checklists/sql-and-databases/choosing-indexes-for-a-table) (from SQL & Relational Databases)
 - [Query returning wrong or duplicate rows](https://www.cheatgrid.com/checklists/sql-and-databases/query-returning-wrong-or-duplicate-rows) (from SQL & Relational Databases)
 - [Adding sign-in with an OAuth provider](https://www.cheatgrid.com/checklists/web-security-essentials/adding-sign-in-with-an-oauth-provider) (from Web & Application Security)
+- [Rate limiting a public endpoint](https://www.cheatgrid.com/checklists/web-security-essentials/rate-limiting-a-public-endpoint) (from Web & Application Security)
 - [Rolling back a bad release](https://www.cheatgrid.com/checklists/devops-engineer/rolling-back-a-bad-release) (from DevOps Engineer)
 - [Running a local multi-container stack](https://www.cheatgrid.com/checklists/docker-and-kubernetes/running-a-local-multi-container-stack) (from Containers: Docker to Kubernetes)
+- [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git): You committed to the wrong branch, lost work after a reset, pushed something you should not have, or a merge went badly. *37 checks, 8 Must*
+- [Adding teams and workspaces to an app](https://www.cheatgrid.com/checklists/full-stack-developer/adding-teams-and-workspaces-to-an-app): An app built for single users now needs shared accounts: invite teammates, give roles, and keep each team's data apart. *44 checks, 9 Must*
+- [Sharing types between frontend and backend](https://www.cheatgrid.com/checklists/full-stack-developer/sharing-types-between-frontend-and-backend): When the frontend and API start drifting, or you set up a new endpoint and want both sides typed from one source. *36 checks, 7 Must*
+- [Node server crashing or freezing](https://www.cheatgrid.com/checklists/full-stack-developer/node-server-crashing-or-freezing): The API process restarts on its own, stops answering while still running, or slowly eats memory until the host kills it. *44 checks, 9 Must*
+- [Database migrations failing or out of sync](https://www.cheatgrid.com/checklists/full-stack-developer/database-migrations-failing-or-out-of-sync): A migration fails on deploy, the tool reports drift, or your local database no longer matches what teammates or production have. *40 checks, 9 Must*
+- [Users getting logged out unexpectedly](https://www.cheatgrid.com/checklists/full-stack-developer/users-getting-logged-out-unexpectedly): Users report being signed out at random, after a deploy, in a second tab, or only in some browsers. *44 checks, 9 Must*
+- [Users seeing someone else's data](https://www.cheatgrid.com/checklists/full-stack-developer/users-seeing-someone-elses-data): A user reports seeing another person's name, orders or dashboard, even briefly, or a log shows one account reading another's records. *45 checks, 9 Must*
+- [Releasing a feature behind a flag](https://www.cheatgrid.com/checklists/full-stack-developer/releasing-a-feature-behind-a-flag): You want to merge unfinished work or release a feature to some users first and switch it off fast if it misbehaves. *44 checks, 9 Must*
+- [Adding payments to a web app](https://www.cheatgrid.com/checklists/full-stack-developer/adding-payments-to-a-web-app): You are about to charge users for the first time, add subscriptions, or change how an existing checkout works. *45 checks, 9 Must*
+- [Adding search to an app](https://www.cheatgrid.com/checklists/full-stack-developer/adding-search-to-an-app): Users need to find records by typing, and a simple contains filter is getting slow or returning poor matches. *45 checks, 9 Must*
+- [Letting users delete their account](https://www.cheatgrid.com/checklists/full-stack-developer/letting-users-delete-their-account): You add a delete-account button, or a user asks you to remove all their data and you must do it properly. *40 checks, 9 Must*
+- [Letting users import data from a file](https://www.cheatgrid.com/checklists/full-stack-developer/letting-users-import-data-from-a-file): Users want to upload a spreadsheet or CSV to create records in bulk instead of typing them in one by one. *44 checks, 8 Must*
+- [Accepting file uploads in an API](https://www.cheatgrid.com/checklists/backend-developer/accepting-file-uploads-in-an-api) (from Backend Developer)
+- [Sending emails from your service](https://www.cheatgrid.com/checklists/backend-developer/sending-emails-from-your-service) (from Backend Developer)
+- [Adding monitoring to a backend service](https://www.cheatgrid.com/checklists/backend-developer/adding-monitoring-to-a-backend-service) (from Backend Developer)
+- [Wrapping work in a database transaction](https://www.cheatgrid.com/checklists/backend-developer/wrapping-work-in-a-database-transaction) (from Backend Developer)
+- [Running scheduled jobs in a service](https://www.cheatgrid.com/checklists/backend-developer/running-scheduled-jobs-in-a-service) (from Backend Developer)
+- [Setting up error tracking in the browser](https://www.cheatgrid.com/checklists/react-developer/setting-up-error-tracking-in-the-browser) (from React)
+- [Saving user changes to the server](https://www.cheatgrid.com/checklists/react-developer/saving-user-changes-to-the-server) (from React)
+- [Splitting work between server and client](https://www.cheatgrid.com/checklists/react-developer/splitting-work-between-server-and-client) (from React)
+- [Handling loading and error states](https://www.cheatgrid.com/checklists/react-developer/handling-loading-and-error-states) (from React)
+- [Handling partial updates and concurrent edits](https://www.cheatgrid.com/checklists/api-design/handling-partial-updates-and-concurrent-edits) (from API Design)
+- [Receiving webhooks from another service](https://www.cheatgrid.com/checklists/api-design/receiving-webhooks-from-another-service) (from API Design)
+- [Paginating and filtering a list endpoint](https://www.cheatgrid.com/checklists/api-design/paginating-and-filtering-a-list-endpoint) (from API Design)
+- [Running a one-off data fix in production](https://www.cheatgrid.com/checklists/sql-and-databases/running-a-one-off-data-fix-in-production) (from SQL & Relational Databases)
+- [Connecting an app to a serverless database](https://www.cheatgrid.com/checklists/sql-and-databases/connecting-an-app-to-a-serverless-database) (from SQL & Relational Databases)
+- [Serving a web app over HTTPS](https://www.cheatgrid.com/checklists/web-security-essentials/serving-a-web-app-over-https) (from Web & Application Security)
+- [Tests pass locally but fail in CI](https://www.cheatgrid.com/checklists/qa-automation-engineer/tests-passing-locally-failing-in-ci) (from QA Automation Engineer)
+- [Times and dates coming out wrong](https://www.cheatgrid.com/checklists/computer-science-fundamentals/times-and-dates-coming-out-wrong) (from Computer Science Fundamentals)
+- [Getting a page found in search](https://www.cheatgrid.com/checklists/frontend-developer/getting-a-page-found-in-search) (from Frontend Developer)
+- [Setting up a staging environment](https://www.cheatgrid.com/checklists/full-stack-developer/setting-up-a-staging-environment): Before the first real users arrive, or when changes keep breaking production because nothing between a laptop and live matches it. *44 checks, 8 Must*
+- [Pointing a custom domain at an app](https://www.cheatgrid.com/checklists/full-stack-developer/pointing-a-custom-domain-at-an-app): You are moving an app from a platform's default address to your own domain, or adding a second domain. *43 checks, 8 Must*
+- [Resolving merge conflicts across the stack](https://www.cheatgrid.com/checklists/full-stack-developer/resolving-merge-conflicts-across-the-stack): Git refuses to merge or rebase your branch, or a pull request shows conflicts in code, migrations or the lockfile. *35 checks, 9 Must*
+- [Building an admin area for an app](https://www.cheatgrid.com/checklists/full-stack-developer/building-an-admin-area-for-an-app): Support or the owner keeps asking you to look up users, fix records or refund things by hand in the database. *44 checks, 8 Must*
+- [Limiting features by pricing plan](https://www.cheatgrid.com/checklists/full-stack-developer/limiting-features-by-pricing-plan): Your app gets paid plans, and some features, seats or usage amounts must only work for customers on the right plan. *43 checks, 8 Must*
+- [Letting users export their data](https://www.cheatgrid.com/checklists/full-stack-developer/letting-users-export-their-data): Users ask to download their records as a spreadsheet, or a privacy request needs a full copy of what you hold on someone. *45 checks, 9 Must*
+- [Hosting bill suddenly much higher](https://www.cheatgrid.com/checklists/full-stack-developer/hosting-bill-suddenly-much-higher): The hosting or database invoice for an app you deployed jumps, or a usage warning email arrives, without a matching rise in real users. *44 checks, 9 Must*
+- [Taking over an app someone else built](https://www.cheatgrid.com/checklists/full-stack-developer/taking-over-an-app-someone-else-built): You inherit a running app from a former teammate, agency or freelancer and must change it without breaking what users rely on. *41 checks, 9 Must*
+- [Adding product analytics to an app](https://www.cheatgrid.com/checklists/full-stack-developer/adding-product-analytics-to-an-app): The team wants to know which features get used, how many sign-ups convert, or where people drop off, and asks you to wire up events. *43 checks, 9 Must*
+- [Deploying an API without downtime](https://www.cheatgrid.com/checklists/backend-developer/deploying-an-api-without-downtime) (from Backend Developer)
+- [Server bug that only happens in production](https://www.cheatgrid.com/checklists/backend-developer/server-bug-only-happening-in-production) (from Backend Developer)
+- [Requests failing with 502 or 504](https://www.cheatgrid.com/checklists/backend-developer/requests-failing-with-502-or-504) (from Backend Developer)
+- [Background jobs running twice or going missing](https://www.cheatgrid.com/checklists/backend-developer/background-jobs-running-twice-or-going-missing) (from Backend Developer)
+- [Setting a CORS policy for an API](https://www.cheatgrid.com/checklists/web-security-essentials/setting-a-cors-policy-for-an-api) (from Web & Application Security)
+- [Keeping tokens safe in a browser app](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tokens-safe-in-a-browser-app) (from Web & Application Security)
+- [Protecting forms from cross-site request forgery](https://www.cheatgrid.com/checklists/web-security-essentials/protecting-forms-from-cross-site-request-forgery) (from Web & Application Security)
+- [Building a password reset flow](https://www.cheatgrid.com/checklists/web-security-essentials/building-a-password-reset-flow) (from Web & Application Security)
+- [Building sign-up and email verification](https://www.cheatgrid.com/checklists/web-security-essentials/building-sign-up-and-email-verification) (from Web & Application Security)
+- [Adding multi-factor authentication to sign-in](https://www.cheatgrid.com/checklists/web-security-essentials/adding-multi-factor-authentication-to-sign-in) (from Web & Application Security)
+- [API responses leaking sensitive fields](https://www.cheatgrid.com/checklists/web-security-essentials/api-responses-leaking-sensitive-fields) (from Web & Application Security)
+- [Bots hammering login or sign-up forms](https://www.cheatgrid.com/checklists/web-security-essentials/bots-hammering-login-or-sign-up-forms) (from Web & Application Security)
+- [Keeping tenant data apart](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tenant-data-apart) (from Web & Application Security)
+- [Making write endpoints safe to retry](https://www.cheatgrid.com/checklists/api-design/making-write-endpoints-safe-to-retry) (from API Design)
+- [Designing error responses for an API](https://www.cheatgrid.com/checklists/api-design/designing-error-responses-for-an-api) (from API Design)
+- [Managing app config across environments](https://www.cheatgrid.com/checklists/devops-engineer/managing-app-config-across-environments) (from DevOps Engineer)
+- [Setting up environment config for a frontend](https://www.cheatgrid.com/checklists/frontend-developer/setting-up-environment-config-for-a-frontend) (from Frontend Developer)
+- [Production build failing but dev works](https://www.cheatgrid.com/checklists/frontend-developer/production-build-failing-but-dev-works) (from Frontend Developer)
+- [Users seeing an old version after release](https://www.cheatgrid.com/checklists/frontend-developer/users-seeing-an-old-version-after-release) (from Frontend Developer)
+- [Showing live updates in the UI](https://www.cheatgrid.com/checklists/frontend-developer/showing-live-updates-in-the-ui) (from Frontend Developer)
+- [Keeping filters and pagination in the URL](https://www.cheatgrid.com/checklists/frontend-developer/keeping-filters-and-pagination-in-the-url) (from Frontend Developer)
+- [Caching database reads](https://www.cheatgrid.com/checklists/system-design/caching-database-reads) (from System Design)
+- [Data deleted or overwritten by mistake](https://www.cheatgrid.com/checklists/sql-and-databases/data-deleted-or-overwritten-by-mistake) (from SQL & Relational Databases)
+- [Fixing a flaky automated test](https://www.cheatgrid.com/checklists/qa-automation-engineer/fixing-a-flaky-automated-test) (from QA Automation Engineer)
+- [Cleaning up a secret pushed to git](https://www.cheatgrid.com/checklists/devsecops/cleaning-up-a-secret-pushed-to-git) (from DevSecOps)
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
 
 ### Game Developer
 
@@ -411,6 +996,26 @@
 - [Adding in-app purchases or subscriptions](https://www.cheatgrid.com/checklists/android-developer/adding-in-app-purchases-or-subscriptions) (from Android Developer)
 - [Publishing an app release](https://www.cheatgrid.com/checklists/android-developer/publishing-an-app-release) (from Android Developer)
 - [Preparing a release for store review](https://www.cheatgrid.com/checklists/ios-developer/preparing-a-release-for-store-review) (from iOS Developer)
+- [Building enemy and NPC behavior](https://www.cheatgrid.com/checklists/game-developer/building-enemy-and-npc-behavior): Adding a new enemy type, companion or townsperson that has to notice and react to the player. *44 checks, 8 Must*
+- [Putting a game project under version control](https://www.cheatgrid.com/checklists/game-developer/putting-a-game-project-under-version-control): Starting a new game project, or bringing a teammate onto a project that has only lived in one folder. *28 checks, 9 Must*
+- [Frame rate dropping during play](https://www.cheatgrid.com/checklists/game-developer/frame-rate-dropping-during-play): The game stutters or runs slowly on target hardware, often only in certain scenes or when lots happens on screen. *44 checks, 8 Must*
+- [Saving and loading player progress](https://www.cheatgrid.com/checklists/game-developer/saving-and-loading-player-progress): Adding the first save system to a game, or changing what gets saved before shipping an update. *41 checks, 9 Must*
+- [Game works in editor, broken in build](https://www.cheatgrid.com/checklists/game-developer/game-works-in-editor-broken-in-build): Everything plays fine in the editor, but the exported build crashes, shows missing content or behaves differently. *43 checks, 9 Must*
+- [Localizing a game](https://www.cheatgrid.com/checklists/game-developer/localizing-a-game): Getting ready for a first translation, nearing string freeze, or adding another language to a game already out. *45 checks, 9 Must*
+- [Bug only on some devices or versions](https://www.cheatgrid.com/checklists/android-developer/bug-only-on-some-devices-or-versions) (from Android Developer)
+- [Code signing or provisioning errors](https://www.cheatgrid.com/checklists/ios-developer/code-signing-or-provisioning-errors) (from iOS Developer)
+- [Moving between scenes and levels](https://www.cheatgrid.com/checklists/game-developer/moving-between-scenes-and-levels): When the game needs a menu, several levels, a loading screen, or objects and data that carry from one scene to the next. *36 checks, 9 Must*
+- [Building game menus and the HUD](https://www.cheatgrid.com/checklists/game-developer/building-game-menus-and-the-hud): When adding a main menu, pause screen, settings or in-game HUD, or when the UI starts breaking on other screens. *45 checks, 9 Must*
+- [Setting up a game camera](https://www.cheatgrid.com/checklists/game-developer/setting-up-a-game-camera): When a character or scene needs a follow, top-down or orbit camera, or the current one clips through walls or makes players sick. *45 checks, 9 Must*
+- [Lighting a game scene](https://www.cheatgrid.com/checklists/game-developer/lighting-a-game-scene): When a level's geometry is in place and it looks flat, too dark, or the lighting costs too much frame time. *41 checks, 7 Must*
+- [Materials showing pink or rendering wrong](https://www.cheatgrid.com/checklists/game-developer/materials-showing-pink-or-rendering-wrong): When models show bright pink, black, missing textures or broken transparency after importing assets, changing render settings or switching platform. *44 checks, 7 Must*
+- [Character controls feel floaty or unresponsive](https://www.cheatgrid.com/checklists/game-developer/character-controls-feel-floaty-or-unresponsive): When playtesters say the character feels heavy, slippery, laggy or floaty, or jumps get missed at ledges. *42 checks, 8 Must*
+- [Tuning difficulty and game balance](https://www.cheatgrid.com/checklists/game-developer/tuning-difficulty-and-game-balance): After playtests show players quitting at one spot or breezing through, or when a new level, weapon or enemy joins the game. *45 checks, 7 Must*
+- [Shipping an update to a released game](https://www.cheatgrid.com/checklists/game-developer/shipping-an-update-to-a-released-game): When a patch, bug fix or content update is ready for a game players already own and have saves for. *42 checks, 8 Must*
+- [Building interest before a game launches](https://www.cheatgrid.com/checklists/game-developer/building-interest-before-a-game-launches): Months before release, when the store page can go up and nobody yet knows the game exists. *37 checks, 8 Must*
+- [App rejected in store review](https://www.cheatgrid.com/checklists/ios-developer/app-rejected-in-store-review) (from iOS Developer)
+- [App crashing or freezing in production](https://www.cheatgrid.com/checklists/android-developer/app-crashing-or-freezing-in-production) (from Android Developer)
+- [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git) (from Full Stack Developer)
 
 ### iOS Developer
 
@@ -425,6 +1030,29 @@
 - [Code signing or provisioning errors](https://www.cheatgrid.com/checklists/ios-developer/code-signing-or-provisioning-errors): A build, archive or install fails with a signing, certificate or provisioning profile error, locally or on the build server. *35 checks, 7 Must*
 - [Automating tests for a mobile app](https://www.cheatgrid.com/checklists/qa-automation-engineer/automating-tests-for-a-mobile-app) (from QA Automation Engineer)
 - [Building UI before the API is ready](https://www.cheatgrid.com/checklists/frontend-developer/building-ui-before-the-api-is-ready) (from Frontend Developer)
+- [Loading screen data from a REST API](https://www.cheatgrid.com/checklists/ios-developer/loading-screen-data-from-a-rest-api): You are wiring a screen to a real endpoint for the first time, or adding a new call to an existing screen. *45 checks, 9 Must*
+- [Changing a data model already shipped](https://www.cheatgrid.com/checklists/ios-developer/changing-a-data-model-already-shipped): You need a new field, entity or relationship in on-device storage that real users already have data in. *30 checks, 8 Must*
+- [Structuring a new feature's code](https://www.cheatgrid.com/checklists/ios-developer/structuring-a-new-features-code): You are starting a feature with several screens and want to decide where views, logic, navigation and data access go before writing them. *45 checks, 8 Must*
+- [Screen not refreshing when data changes](https://www.cheatgrid.com/checklists/ios-developer/screen-not-refreshing-when-data-changes): A declarative view shows old data, loses its state, or redraws far more often than it should after a change. *40 checks, 9 Must*
+- [Moving app code to structured concurrency](https://www.cheatgrid.com/checklists/ios-developer/moving-app-code-to-structured-concurrency): You are replacing completion handlers or queues with async code, or turning on stricter compiler checks and facing a wall of warnings. *44 checks, 9 Must*
+- [Writing unit tests for a feature](https://www.cheatgrid.com/checklists/ios-developer/writing-unit-tests-for-a-feature): A feature's logic is written or about to be, and you need tests that catch regressions without being slow or flaky. *35 checks, 9 Must*
+- [Making a screen accessible](https://www.cheatgrid.com/checklists/ios-developer/making-a-screen-accessible): A screen is built or redesigned and you want it usable with a screen reader, large text sizes and other system settings. *45 checks, 9 Must*
+- [Running a beta with outside testers](https://www.cheatgrid.com/checklists/ios-developer/running-a-beta-with-outside-testers): You want real users to try a build before release, with your team or a public group through the store's beta service. *39 checks, 8 Must*
+- [App rejected in store review](https://www.cheatgrid.com/checklists/ios-developer/app-rejected-in-store-review): Review sent back a rejection or a metadata issue and you need to fix it or reply without losing more days. *39 checks, 9 Must*
+- [Rolling out a release to users](https://www.cheatgrid.com/checklists/ios-developer/rolling-out-a-release-to-users): A version passed review and you are deciding how to release it and what to watch in its first days. *33 checks, 9 Must*
+- [Adding user sign-in to an app](https://www.cheatgrid.com/checklists/ios-developer/adding-user-sign-in-to-an-app): You are adding accounts to the app with email, a third-party login or passkeys, or adding another login method. *44 checks, 9 Must*
+- [Memory growing as screens open and close](https://www.cheatgrid.com/checklists/ios-developer/memory-growing-as-screens-open-and-close): Memory climbs each time a user opens and leaves a screen, or the memory graph shows screens that should be gone. *41 checks, 9 Must*
+- [App slow to launch](https://www.cheatgrid.com/checklists/ios-developer/app-slow-to-launch): Users see a long blank or splash screen before the first screen, or launch time grew over recent releases. *41 checks, 9 Must*
+- [Tests pass locally but fail in CI](https://www.cheatgrid.com/checklists/qa-automation-engineer/tests-passing-locally-failing-in-ci) (from QA Automation Engineer)
+- [Fixing a flaky automated test](https://www.cheatgrid.com/checklists/qa-automation-engineer/fixing-a-flaky-automated-test) (from QA Automation Engineer)
+- [Protecting sensitive data in an app](https://www.cheatgrid.com/checklists/ios-developer/protecting-sensitive-data-in-an-app): Starting a feature that handles tokens, personal details or payment data, or before an outside security review of the app. *45 checks, 9 Must*
+- [Syncing local data with a server](https://www.cheatgrid.com/checklists/ios-developer/keeping-local-data-in-sync-with-a-server): Designing a feature where users edit data offline or on several devices and the server has to end up agreeing. *45 checks, 9 Must*
+- [Sending push notifications through APNs](https://www.cheatgrid.com/checklists/ios-developer/adding-push-notifications-to-an-app): Starting work on notifications a server sends to users, or adding rich notifications users can act on to an app that already has them. *43 checks, 9 Must*
+- [Selling in-app purchases or subscriptions](https://www.cheatgrid.com/checklists/ios-developer/selling-in-app-purchases-or-subscriptions): Starting to charge inside the app for unlocks, consumables or a subscription, or adding a new plan to an existing paywall. *44 checks, 9 Must*
+- [Opening the right screen from a link](https://www.cheatgrid.com/checklists/ios-developer/opening-the-right-screen-from-a-link): Adding links from email, the web, notifications or other apps that should land the user on one screen inside the app. *42 checks, 8 Must*
+- [Adding a third-party SDK to an app](https://www.cheatgrid.com/checklists/ios-developer/adding-a-third-party-sdk-to-an-app): About to add an analytics, ads, payments or crash reporting SDK, or a new open source package, to the app. *43 checks, 7 Must*
+- [Builds taking too long to compile](https://www.cheatgrid.com/checklists/ios-developer/builds-taking-too-long-to-compile): Every small change waits a long time to build and run, or build times on the team's machines have crept up for weeks. *43 checks, 9 Must*
+- [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git) (from Full Stack Developer)
 
 ### Land Your Next Job
 
@@ -436,9 +1064,24 @@
 - [Preparing for a job interview](https://www.cheatgrid.com/checklists/job-search-career-change/preparing-for-a-job-interview): When an interview is booked, from a recruiter screen to a final round, and you have a few days to get ready. *44 checks, 9 Must*
 - [Applying everywhere but getting no interviews](https://www.cheatgrid.com/checklists/job-search-career-change/applying-everywhere-but-getting-no-interviews): When weeks of applications bring silence or automatic rejections and you cannot tell whether the resume, the targets or the channel is the problem. *37 checks, 6 Must*
 - [Getting interviews but never the offer](https://www.cheatgrid.com/checklists/job-search-career-change/getting-interviews-but-never-the-offer): When you keep reaching interviews, even final rounds, and keep hearing no or nothing, and want to find which stage loses you. *43 checks, 8 Must*
+- [Explaining a gap or layoff](https://www.cheatgrid.com/checklists/job-search-career-change/explaining-a-gap-or-layoff): When a gap, layoff or short stint on your record keeps coming up in screens and you dread the question. *39 checks, 9 Must*
 - [Being hard on yourself after a setback](https://www.cheatgrid.com/checklists/applied-positive-psychology/being-hard-on-yourself-after-a-setback) (from Applied Positive Psychology & Wellbeing)
 - [Negotiating a job offer](https://www.cheatgrid.com/checklists/negotiation-and-influence/negotiating-a-job-offer) (from Negotiation & Influence)
 - [Asking for a raise or promotion](https://www.cheatgrid.com/checklists/negotiation-and-influence/asking-for-a-raise-or-promotion) (from Negotiation & Influence)
+- [Moving into a new field](https://www.cheatgrid.com/checklists/job-search-career-change/moving-into-a-new-field): You have picked a target role in a different field and need to close the gap between your past jobs and what it asks for. *35 checks, 8 Must*
+- [Writing your base resume](https://www.cheatgrid.com/checklists/job-search-career-change/writing-your-base-resume): Your resume is years old or does not exist, and you need one main version before tailoring it to postings. *45 checks, 8 Must*
+- [Building a portfolio of your work](https://www.cheatgrid.com/checklists/job-search-career-change/building-a-portfolio-of-your-work): Your field hires on what it can see, or you are changing fields and your resume alone cannot show you can do the work. *37 checks, 9 Must*
+- [Submitting a job application](https://www.cheatgrid.com/checklists/job-search-career-change/submitting-a-job-application): You have a posting open and your resume ready, and you are about to click submit on the company portal or a job board. *34 checks, 9 Must*
+- [Answering the salary expectations question](https://www.cheatgrid.com/checklists/job-search-career-change/answering-the-salary-expectations-question): A form, recruiter or first interview asks what you expect to earn or what you earn now, long before any offer. *35 checks, 9 Must*
+- [Following up after an interview](https://www.cheatgrid.com/checklists/job-search-career-change/following-up-after-an-interview): An interview has just ended and you want the follow-up, notes and next steps done the same day while it is fresh. *35 checks, 8 Must*
+- [Deciding whether to accept an offer](https://www.cheatgrid.com/checklists/job-search-career-change/deciding-whether-to-accept-an-offer): An offer has arrived, maybe two, and you have days to say yes, no or ask for more. *40 checks, 8 Must*
+- [Writing a cover letter](https://www.cheatgrid.com/checklists/job-search-career-change/writing-a-cover-letter): A posting asks for a cover letter, or you need to explain what your resume cannot, like a move, a gap or a field change. *38 checks, 8 Must*
+- [Working with recruiters](https://www.cheatgrid.com/checklists/job-search-career-change/working-with-recruiters): A recruiter contacts you, or you plan to use agency recruiters, and you want them working in your favour. *38 checks, 9 Must*
+- [Job hunting while still employed](https://www.cheatgrid.com/checklists/job-search-career-change/job-hunting-while-still-employed): You have a job and want to look quietly, without your employer finding out or your current work slipping. *37 checks, 9 Must*
+- [Spotting a fake job or recruiter](https://www.cheatgrid.com/checklists/job-search-career-change/spotting-a-fake-job-or-recruiter): An offer or recruiter message looks good but feels off, like a chat-only interview or a request for money or details. *38 checks, 8 Must*
+- [Resigning from your current job](https://www.cheatgrid.com/checklists/job-search-career-change/resigning-from-your-current-job): You have accepted an offer and need to tell your manager, serve your notice and leave on good terms. *44 checks, 8 Must*
+- [Asking for flexible or remote work](https://www.cheatgrid.com/checklists/negotiation-and-influence/asking-for-flexible-or-remote-work) (from Negotiation & Influence)
+- [Getting ready for a stressful event](https://www.cheatgrid.com/checklists/mindfulness-and-stress/getting-ready-for-a-stressful-event) (from Mindfulness & Stress Mastery)
 
 ### Machine Learning Engineer
 
@@ -451,6 +1094,7 @@
 - [Model accuracy dropping in production](https://www.cheatgrid.com/checklists/machine-learning-engineer/model-accuracy-dropping-in-production): Monitoring, a user or a business metric says a live model's predictions are worse than they were at launch. *43 checks, 7 Must*
 - [Training loss not going down](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-loss-not-going-down): A training run, often a neural network, shows loss flat, exploding, or stuck far above where it should be. *43 checks, 8 Must*
 - [Model wins offline, loses in production test](https://www.cheatgrid.com/checklists/machine-learning-engineer/model-wins-offline-loses-in-production-test): A new model scored better offline, but the live test shows no gain or a loss on the business metric. *36 checks, 9 Must*
+- [Training too slow or out of memory](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-too-slow-or-out-of-memory): A training run crawls, crashes with an out-of-memory error, or costs far more compute than planned. *45 checks, 8 Must*
 - [Evaluating a model before anyone uses it](https://www.cheatgrid.com/checklists/data-scientist/evaluating-a-model-before-anyone-uses-it) (from Data Scientist)
 - [Model results too good to be true](https://www.cheatgrid.com/checklists/data-scientist/model-results-too-good-to-be-true) (from Data Scientist)
 - [Explaining what drives a model's predictions](https://www.cheatgrid.com/checklists/data-scientist/explaining-what-drives-a-models-predictions) (from Data Scientist)
@@ -463,8 +1107,32 @@
 - [Framing a problem for machine learning](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/framing-a-problem-for-machine-learning) (from Machine Learning Foundations)
 - [Packaging a trained model for serving](https://www.cheatgrid.com/checklists/mlops-engineer/packaging-a-trained-model-for-serving) (from MLOps Engineer)
 - [Launching a model for the first time](https://www.cheatgrid.com/checklists/mlops-engineer/getting-a-model-ready-for-production) (from MLOps Engineer)
+- [Model inference too slow](https://www.cheatgrid.com/checklists/mlops-engineer/model-inference-too-slow) (from MLOps Engineer)
 - [Adding a feature to the feature store](https://www.cheatgrid.com/checklists/mlops-engineer/adding-a-feature-to-the-feature-store) (from MLOps Engineer)
 - [Setting up a model registry and promotion](https://www.cheatgrid.com/checklists/mlops-engineer/setting-up-a-model-registry-and-promotion) (from MLOps Engineer)
+- [Retraining a live model on fresh data](https://www.cheatgrid.com/checklists/machine-learning-engineer/retraining-a-live-model-on-fresh-data): A model in production is getting stale, new data has piled up, and you retrain it to replace the current version. *42 checks, 9 Must*
+- [Writing a model card](https://www.cheatgrid.com/checklists/machine-learning-engineer/documenting-a-model-for-handoff): A model is going live or being shared beyond your team, and others need its data, intended use and limits in writing. *37 checks, 8 Must*
+- [Building an automated retraining pipeline](https://www.cheatgrid.com/checklists/mlops-engineer/building-an-automated-retraining-pipeline) (from MLOps Engineer)
+- [ML compute bill climbing](https://www.cheatgrid.com/checklists/mlops-engineer/ml-compute-bill-climbing) (from MLOps Engineer)
+- [Running training jobs on shared GPUs](https://www.cheatgrid.com/checklists/mlops-engineer/running-training-jobs-on-shared-gpus) (from MLOps Engineer)
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [Scaling training across several GPUs](https://www.cheatgrid.com/checklists/machine-learning-engineer/scaling-training-across-several-gpus): One GPU is too slow for your training job and you are moving it to several GPUs or several machines. *37 checks, 9 Must*
+- [Checkpointing and resuming long training runs](https://www.cheatgrid.com/checklists/machine-learning-engineer/checkpointing-and-resuming-long-training-runs): A training run will take hours or days, may be stopped or preempted, and you need it to pick up where it left off. *38 checks, 9 Must*
+- [Building a training set from production logs](https://www.cheatgrid.com/checklists/machine-learning-engineer/building-a-training-set-from-production-logs): You want to train or retrain on what really happened in production: logged requests, the model's predictions and the outcomes that came later. *43 checks, 9 Must*
+- [Taking over a data scientist's notebook](https://www.cheatgrid.com/checklists/machine-learning-engineer/taking-over-a-model-from-a-data-scientist): A data scientist hands you a notebook or model that works for them, and you must turn it into something you run and own. *45 checks, 9 Must*
+- [Training loss suddenly exploding or NaN](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-loss-suddenly-exploding-or-nan): Training was going fine, then the loss spiked or turned to NaN partway through and the run is ruined. *45 checks, 6 Must*
+- [Training labels noisy or wrong](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-labels-noisy-or-wrong): Your model plateaus or makes mistakes that look right to you, and you suspect the labels it learned from are the problem. *43 checks, 8 Must*
+- [Using personal data to train a model](https://www.cheatgrid.com/checklists/machine-learning-engineer/using-personal-data-to-train-a-model): The data you want to train on holds names, contact details or other personal information, and you are deciding what to keep and how. *42 checks, 9 Must*
+- [Upgrading the ML framework or GPU stack](https://www.cheatgrid.com/checklists/mlops-engineer/upgrading-the-ml-framework-or-gpu-stack) (from MLOps Engineer)
+- [Setting up CI/CD for ML code](https://www.cheatgrid.com/checklists/mlops-engineer/setting-up-ci-cd-for-ml-code) (from MLOps Engineer)
+- [Fine-tuning a pretrained neural network](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/fine-tuning-a-pretrained-neural-network) (from Machine Learning Foundations)
+- [Comparing candidate models fairly](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/comparing-candidate-models-fairly) (from Machine Learning Foundations)
+- [Model barely beating a simple baseline](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/model-barely-beating-a-simple-baseline) (from Machine Learning Foundations)
+- [Training a tree ensemble model](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/training-a-tree-ensemble-model) (from Machine Learning Foundations)
+- [Building features from time-ordered data](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/building-features-from-time-ordered-data) (from Machine Learning Foundations)
+- [Modeling a rare outcome](https://www.cheatgrid.com/checklists/data-scientist/modeling-a-rare-outcome) (from Data Scientist)
+- [Getting labels for a supervised model](https://www.cheatgrid.com/checklists/data-scientist/getting-labels-for-a-supervised-model) (from Data Scientist)
+- [Building features for a model](https://www.cheatgrid.com/checklists/data-scientist/building-features-for-a-model) (from Data Scientist)
 
 ### MLOps Engineer
 
@@ -476,6 +1144,12 @@
 - [Launching a model for the first time](https://www.cheatgrid.com/checklists/mlops-engineer/getting-a-model-ready-for-production): A week before a model's first launch, the team reviews whether predictions can be served, monitored, owned and turned off safely. *42 checks, 9 Must*
 - [Rolling out a new model version](https://www.cheatgrid.com/checklists/mlops-engineer/rolling-out-a-new-model-version): A retrained or new model is approved and has to replace the one serving live traffic without hurting users. *45 checks, 9 Must*
 - [Setting up monitoring for a live model](https://www.cheatgrid.com/checklists/mlops-engineer/setting-up-monitoring-for-a-live-model): A model is going live or already serving, and the team wants to see it degrading before the business does. *42 checks, 9 Must*
+- [Model good offline, bad in production](https://www.cheatgrid.com/checklists/mlops-engineer/model-good-offline-bad-in-production): A model that scored well in evaluation gives worse or odd predictions from its first day live. *40 checks, 7 Must*
+- [Model inference too slow](https://www.cheatgrid.com/checklists/mlops-engineer/model-inference-too-slow): Prediction latency misses its target, requests time out, or a model must fit a tighter budget before launch. *44 checks, 8 Must*
+- [Recording model lineage for audits](https://www.cheatgrid.com/checklists/mlops-engineer/recording-model-lineage-for-audits): A risk, compliance or customer review asks which data, code and approvals produced a model that makes decisions. *40 checks, 9 Must*
+- [Running training jobs on shared GPUs](https://www.cheatgrid.com/checklists/mlops-engineer/running-training-jobs-on-shared-gpus): Several people or pipelines need GPUs from the same cluster or account, and jobs queue, collide or sit idle. *39 checks, 9 Must*
+- [Designing an ML platform for several teams](https://www.cheatgrid.com/checklists/mlops-engineer/designing-an-ml-platform-for-several-teams): Several teams train and ship models in their own ways, and someone has to give them one shared path to production. *45 checks, 9 Must*
+- [ML compute bill climbing](https://www.cheatgrid.com/checklists/mlops-engineer/ml-compute-bill-climbing): The monthly bill for training and serving has grown faster than the number of models or users. *44 checks, 8 Must*
 - [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
 - [Setting up alerts that page on-call](https://www.cheatgrid.com/checklists/site-reliability-engineer/setting-up-alerts-that-page-on-call) (from Site Reliability Engineer)
 - [Deploying an app to a cluster](https://www.cheatgrid.com/checklists/devops-engineer/deploying-an-app-to-a-cluster) (from DevOps Engineer)
@@ -483,6 +1157,24 @@
 - [Wiring jobs into the orchestrator](https://www.cheatgrid.com/checklists/data-engineer/wiring-jobs-into-the-orchestrator) (from Data Engineer)
 - [Reviewing a plan before apply](https://www.cheatgrid.com/checklists/terraform-and-iac/reviewing-a-plan-before-apply) (from Infrastructure as Code with Terraform)
 - [Model accuracy dropping in production](https://www.cheatgrid.com/checklists/machine-learning-engineer/model-accuracy-dropping-in-production) (from Machine Learning Engineer)
+- [Setting up CI/CD for ML code](https://www.cheatgrid.com/checklists/mlops-engineer/setting-up-ci-cd-for-ml-code): When a model repo moves from notebooks and manual runs to merges that should test, train and ship without someone watching it. *44 checks, 9 Must*
+- [Upgrading the ML framework or GPU stack](https://www.cheatgrid.com/checklists/mlops-engineer/upgrading-the-ml-framework-or-gpu-stack): When a framework, GPU driver or accelerator library needs a new version, for a security fix, a feature or new hardware. *45 checks, 9 Must*
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [Setting requests and limits for a workload](https://www.cheatgrid.com/checklists/docker-and-kubernetes/setting-requests-and-limits-for-a-workload) (from Containers: Docker to Kubernetes)
+- [Pod stuck pending or not starting](https://www.cheatgrid.com/checklists/docker-and-kubernetes/pod-stuck-pending-or-not-starting) (from Containers: Docker to Kubernetes)
+- [Setting up autoscaling for a workload](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-autoscaling-for-a-workload) (from Cloud Engineer)
+- [Serving an open-weight model in production](https://www.cheatgrid.com/checklists/generative-ai-for-developers/serving-an-open-weight-model-in-production) (from Generative AI & LLM Engineering)
+- [Provisioning infrastructure for an ML project](https://www.cheatgrid.com/checklists/mlops-engineer/provisioning-infrastructure-for-an-ml-project): A new ML project or team needs storage, compute, a tracking server and serving environments set up as code before work starts. *45 checks, 9 Must*
+- [Setting up experiment tracking for a team](https://www.cheatgrid.com/checklists/mlops-engineer/setting-up-experiment-tracking-for-a-team): Several people train models and results live in notebooks and chat; you are setting up shared tracking. *44 checks, 9 Must*
+- [Serving many models on shared servers](https://www.cheatgrid.com/checklists/mlops-engineer/serving-many-models-on-shared-servers): The number of models outgrows one container per model, and you want several models sharing inference servers and GPUs. *42 checks, 9 Must*
+- [Securing model artifacts and endpoints](https://www.cheatgrid.com/checklists/mlops-engineer/securing-model-artifacts-and-endpoints): A model is about to handle sensitive data or outside traffic, and you need to show how its artifacts and endpoint are protected. *45 checks, 9 Must*
+- [Model endpoint returning errors or timeouts](https://www.cheatgrid.com/checklists/mlops-engineer/model-endpoint-returning-errors-or-timeouts): Calls to a live model start failing, timing out or returning server errors, often right after a deploy or a traffic change. *45 checks, 9 Must*
+- [Drift alert firing on a live model](https://www.cheatgrid.com/checklists/mlops-engineer/drift-alert-firing-on-a-live-model): A drift monitor fires and you must decide whether the model is in trouble, the data is broken, or it is noise. *42 checks, 8 Must*
+- [Online features missing or stale at serving](https://www.cheatgrid.com/checklists/mlops-engineer/online-features-missing-or-stale-at-serving): Predictions look off and logs show features at serving time are empty, defaulted or older than they should be. *45 checks, 9 Must*
+- [Image builds slow or images bloated](https://www.cheatgrid.com/checklists/docker-and-kubernetes/image-builds-slow-or-images-bloated) (from Containers: Docker to Kubernetes)
+- [Setting up data quality monitoring](https://www.cheatgrid.com/checklists/data-engineer/setting-up-data-quality-monitoring) (from Data Engineer)
+- [LLM server running out of GPU memory](https://www.cheatgrid.com/checklists/generative-ai-for-developers/llm-server-running-out-of-gpu-memory) (from Generative AI & LLM Engineering)
+- [Training too slow or out of memory](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-too-slow-or-out-of-memory) (from Machine Learning Engineer)
 
 ### Network Engineer
 
@@ -495,12 +1187,37 @@
 - [Changing firewall rules](https://www.cheatgrid.com/checklists/network-engineer/changing-firewall-rules): A team asks to open access, a new app or partner needs a path, or old rules need removing. *45 checks, 9 Must*
 - [Setting up a site-to-site VPN](https://www.cheatgrid.com/checklists/network-engineer/setting-up-a-site-to-site-vpn): You are connecting a branch, partner or cloud network to yours over the internet. *44 checks, 9 Must*
 - [Network slow or dropping packets](https://www.cheatgrid.com/checklists/network-engineer/network-slow-or-dropping-packets): Users say the network is slow, calls break up or transfers stall, while pings mostly work. *45 checks, 9 Must*
+- [Designing the network for a new site](https://www.cheatgrid.com/checklists/network-engineer/designing-the-network-for-a-new-site): An office, floor, warehouse or branch is being opened or rebuilt and you have to decide the topology, links and gear. *45 checks, 7 Must*
 - [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
 - [Writing and automating a runbook](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-and-automating-a-runbook) (from Site Reliability Engineer)
 - [Load balancing traffic across servers](https://www.cheatgrid.com/checklists/system-design/load-balancing-traffic-across-servers) (from System Design)
 - [Designing a cloud network for a workload](https://www.cheatgrid.com/checklists/cloud-engineer/designing-a-cloud-network-for-a-workload) (from Cloud Engineer)
 - [Cannot reach a cloud resource](https://www.cheatgrid.com/checklists/cloud-engineer/cannot-reach-a-cloud-resource) (from Cloud Engineer)
 - [Setting up alerts that page on-call](https://www.cheatgrid.com/checklists/site-reliability-engineer/setting-up-alerts-that-page-on-call) (from Site Reliability Engineer)
+- [Rolling out a risky production change](https://www.cheatgrid.com/checklists/site-reliability-engineer/rolling-out-a-risky-production-change) (from Site Reliability Engineer)
+- [Rolling out IPv6 on an existing network](https://www.cheatgrid.com/checklists/network-engineer/rolling-out-ipv6-on-an-existing-network): When the organization turns on IPv6 alongside IPv4, or a new site, ISP or cloud link starts handing out IPv6. *45 checks, 8 Must*
+- [Publishing an internal service to the internet](https://www.cheatgrid.com/checklists/network-engineer/publishing-an-internal-service-to-the-internet): When a team asks for a server, camera or app inside the network to be reachable from the internet, or an existing one moves. *41 checks, 9 Must*
+- [Setting up dynamic routing between routers](https://www.cheatgrid.com/checklists/network-engineer/setting-up-dynamic-routing-between-routers): When a network outgrows static routes, a new router or site joins, or you peer with an ISP or cloud provider. *39 checks, 9 Must*
+- [Planning Wi-Fi coverage for a building](https://www.cheatgrid.com/checklists/network-engineer/planning-wi-fi-coverage-for-a-building): When a new office, floor or warehouse needs Wi-Fi, or a space is refitted or gets far more users. *44 checks, 7 Must*
+- [Setting up remote access VPN for users](https://www.cheatgrid.com/checklists/network-engineer/setting-up-remote-access-vpn-for-users): When staff need internal systems from home or on the road, or the current remote access setup is being replaced. *43 checks, 9 Must*
+- [Setting up monitoring for network devices](https://www.cheatgrid.com/checklists/network-engineer/setting-up-monitoring-for-network-devices): When new switches, routers, firewalls or links go live, or after an outage nobody noticed until users called. *44 checks, 9 Must*
+- [Capturing traffic to find a network fault](https://www.cheatgrid.com/checklists/network-engineer/capturing-traffic-to-find-a-network-fault): When logs and pings disagree about whose fault it is and you need the packets to show where things break. *41 checks, 8 Must*
+- [Automating changes across network devices](https://www.cheatgrid.com/checklists/network-engineer/automating-changes-across-network-devices): When the same change has to land on dozens of devices, or hand-typed configs keep drifting apart. *39 checks, 8 Must*
+- [Connecting an office network to the cloud](https://www.cheatgrid.com/checklists/network-engineer/connecting-an-office-network-to-the-cloud): When workloads move to a cloud provider and offices or data centers need private reach to them. *42 checks, 9 Must*
+- [Switching loop taking the network down](https://www.cheatgrid.com/checklists/network-engineer/switching-loop-taking-the-network-down): When everything on a site or VLAN slows to a crawl at once, switch CPUs spike and port lights go solid. *40 checks, 9 Must*
+- [Adding a second internet connection](https://www.cheatgrid.com/checklists/network-engineer/adding-a-second-internet-connection): When an internet outage stopped work, or the business decides one ISP is too much risk for a site. *45 checks, 9 Must*
+- [Upgrading network device firmware](https://www.cheatgrid.com/checklists/network-engineer/upgrading-network-device-firmware): When a vendor advisory, a bug, end of support or a needed feature means devices need a new software image. *45 checks, 9 Must*
+- [Backing up and restoring network configs](https://www.cheatgrid.com/checklists/network-engineer/backing-up-and-restoring-network-configs): When setting up config backups for a fleet, checking that they still run, or rebuilding a dead device from one. *45 checks, 9 Must*
+- [Connection refused or timing out](https://www.cheatgrid.com/checklists/computer-science-fundamentals/connection-refused-or-timing-out) (from Computer Science Fundamentals)
+- [Blocking a malicious IP or domain](https://www.cheatgrid.com/checklists/cybersecurity-analyst/blocking-a-malicious-ip-or-domain) (from Cybersecurity Analyst)
+- [Setting up internal DNS and forwarding](https://www.cheatgrid.com/checklists/network-engineer/setting-up-internal-dns-and-forwarding): A site, domain or cloud network needs names resolved inside the organisation, or new forwarding to a partner or cloud zone. *45 checks, 8 Must*
+- [Subnet running out of IP addresses](https://www.cheatgrid.com/checklists/network-engineer/subnet-running-out-of-ip-addresses): Devices on one segment start failing to get an address or a conflict warning appears as the floor or site grows. *39 checks, 9 Must*
+- [Adding a new switch to the network](https://www.cheatgrid.com/checklists/network-engineer/adding-a-new-switch-to-the-network): A new access or distribution switch arrives and has to join a live network without breaking spanning tree or VLANs. *45 checks, 9 Must*
+- [Whole office lost internet access](https://www.cheatgrid.com/checklists/network-engineer/whole-office-lost-internet-access): Everyone at a site suddenly cannot reach outside websites or cloud apps, while internal servers may still work. *43 checks, 9 Must*
+- [Changing a live network device](https://www.cheatgrid.com/checklists/network-engineer/making-a-change-on-a-live-network-device): Any config change to a router, switch or firewall carrying real traffic, from a one-line edit to a planned maintenance window. *45 checks, 9 Must*
+- [Setting up QoS for voice and video](https://www.cheatgrid.com/checklists/network-engineer/setting-up-qos-for-voice-and-video): Calls or video meetings are moving onto the network and have to stay clear when links get busy. *44 checks, 9 Must*
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [Certificate expired and broke the service](https://www.cheatgrid.com/checklists/site-reliability-engineer/certificate-expired-and-broke-the-service) (from Site Reliability Engineer)
 
 ### Platform Engineer
 
@@ -513,6 +1230,8 @@
 - [Showing teams what their workloads cost](https://www.cheatgrid.com/checklists/platform-engineer/showing-teams-what-their-workloads-cost): When finance or leadership asks which team is spending what on the shared clusters and cloud. *42 checks, 8 Must*
 - [Offering canary releases on the platform](https://www.cheatgrid.com/checklists/platform-engineer/offering-canary-releases-on-the-platform): When teams ask for safer releases than a plain rolling update and the platform should give them canaries by default. *42 checks, 9 Must*
 - [Measuring whether the platform is working](https://www.cheatgrid.com/checklists/platform-engineer/measuring-whether-the-platform-is-working): When leadership asks what the platform has delivered, or the team needs to decide what to build next. *45 checks, 9 Must*
+- [Deploys failing for every team at once](https://www.cheatgrid.com/checklists/platform-engineer/deploys-failing-for-every-team-at-once): When several teams report in the same hour that deploys are failing or stuck and the cause is in the shared platform. *45 checks, 9 Must*
+- [Patching a vulnerability across every image](https://www.cheatgrid.com/checklists/platform-engineer/patching-a-vulnerability-across-every-image): When a serious vulnerability lands in a base image, runtime or shared library and every service built on the platform may carry it. *41 checks, 9 Must*
 - [Measuring and cutting team toil](https://www.cheatgrid.com/checklists/site-reliability-engineer/measuring-and-cutting-team-toil) (from Site Reliability Engineer)
 - [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
 - [Setting up alerts that page on-call](https://www.cheatgrid.com/checklists/site-reliability-engineer/setting-up-alerts-that-page-on-call) (from Site Reliability Engineer)
@@ -529,6 +1248,33 @@
 - [Choosing a base image for services](https://www.cheatgrid.com/checklists/devsecops/choosing-a-base-image-for-services) (from DevSecOps)
 - [Securing a CI/CD pipeline](https://www.cheatgrid.com/checklists/devops-engineer/securing-a-ci-cd-pipeline) (from DevOps Engineer)
 - [Laying out environments and state](https://www.cheatgrid.com/checklists/terraform-and-iac/laying-out-environments-and-state) (from Infrastructure as Code with Terraform)
+- [Designing multi-tenancy on shared clusters](https://www.cheatgrid.com/checklists/platform-engineer/designing-multi-tenancy-on-shared-clusters): Before more than one team shares a cluster, or when a new kind of tenant (a vendor, a data team, customer code) needs room. *43 checks, 9 Must*
+- [Changing a platform API teams depend on](https://www.cheatgrid.com/checklists/platform-engineer/changing-a-platform-api-teams-depend-on): When a self-service resource, template or platform default needs a new field, a different shape, or removal, and teams already use it. *35 checks, 9 Must*
+- [Bringing a new cluster into the fleet](https://www.cheatgrid.com/checklists/platform-engineer/bringing-a-new-cluster-into-the-fleet): When a new cluster exists (a new region, environment or team) and has to get the same controllers, policies and access as the rest. *45 checks, 9 Must*
+- [Handling a cluster policy exception request](https://www.cheatgrid.com/checklists/platform-engineer/handling-a-cluster-policy-exception-request): When a team asks to skip a guardrail (privileged pods, a missing label, an unsigned image) because their workload cannot meet it yet. *33 checks, 9 Must*
+- [Service catalog out of date](https://www.cheatgrid.com/checklists/platform-engineer/service-catalog-out-of-date): When the developer portal shows owners who left, services that no longer exist, or misses services, and people stop trusting it. *38 checks, 9 Must*
+- [Sizing node pools for shared clusters](https://www.cheatgrid.com/checklists/platform-engineer/sizing-node-pools-for-shared-clusters): When pods wait for capacity, nodes run half empty, or a new class of workload (GPU, memory-heavy, batch) arrives on shared clusters. *42 checks, 9 Must*
+- [GitOps app stuck out of sync](https://www.cheatgrid.com/checklists/platform-engineer/gitops-app-stuck-out-of-sync): When the GitOps tool shows an app out of sync, progressing forever, or flipping back to out of sync right after every sync. *41 checks, 9 Must*
+- [Self-service resource stuck not ready](https://www.cheatgrid.com/checklists/platform-engineer/self-service-resource-stuck-not-ready): When a team's requested database, bucket or environment shows not ready or not synced, and they ask the platform team why. *39 checks, 7 Must*
+- [Upgrading platform controllers and add-ons](https://www.cheatgrid.com/checklists/platform-engineer/upgrading-platform-controllers-and-add-ons): When a controller the platform runs (GitOps, policy, secrets, provisioning, ingress) has a new release, a security fix, or blocks a cluster upgrade. *43 checks, 9 Must*
+- [Setting up preview environments for pull requests](https://www.cheatgrid.com/checklists/platform-engineer/setting-up-preview-environments-for-pull-requests): When teams want to see and test each change in a running copy before merge, instead of queueing for one shared staging environment. *44 checks, 9 Must*
+- [Setting up a managed Kubernetes cluster](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-a-managed-kubernetes-cluster) (from Cloud Engineer)
+- [Setting up cluster metrics and logs](https://www.cheatgrid.com/checklists/docker-and-kubernetes/setting-up-cluster-metrics-and-logs) (from Containers: Docker to Kubernetes)
+- [Pod stuck pending or not starting](https://www.cheatgrid.com/checklists/docker-and-kubernetes/pod-stuck-pending-or-not-starting) (from Containers: Docker to Kubernetes)
+- [Rolling out a risky production change](https://www.cheatgrid.com/checklists/site-reliability-engineer/rolling-out-a-risky-production-change) (from Site Reliability Engineer)
+- [Setting up an on-call rotation](https://www.cheatgrid.com/checklists/site-reliability-engineer/setting-up-an-on-call-rotation) (from Site Reliability Engineer)
+- [Running a regular cloud cost review](https://www.cheatgrid.com/checklists/cloud-engineer/running-a-regular-cloud-cost-review) (from Cloud Engineer)
+- [Building a new service template](https://www.cheatgrid.com/checklists/platform-engineer/building-a-new-service-template): Teams keep copying an old repo to start services, or the platform is adding a starter for a new language or service type. *45 checks, 9 Must*
+- [Moving an existing service onto the platform](https://www.cheatgrid.com/checklists/platform-engineer/moving-an-existing-service-onto-the-platform): A team asks to move a service they run by hand onto the platform, or leadership sets a migration target for every team. *45 checks, 7 Must*
+- [Teams working around the platform](https://www.cheatgrid.com/checklists/platform-engineer/teams-working-around-the-platform): You find teams deploying with their own scripts, clusters or cloud accounts instead of the paved road. *39 checks, 9 Must*
+- [Cluster control plane slow or throttling](https://www.cheatgrid.com/checklists/platform-engineer/cluster-control-plane-slow-or-throttling): You run commands against the cluster and they hang, controllers log rate-limit or timeout errors, and deploys slow down for every team on it. *43 checks, 8 Must*
+- [Granting people and apps cluster access](https://www.cheatgrid.com/checklists/docker-and-kubernetes/granting-people-and-apps-cluster-access) (from Containers: Docker to Kubernetes)
+- [Restricting traffic between pods](https://www.cheatgrid.com/checklists/docker-and-kubernetes/restricting-traffic-between-pods) (from Containers: Docker to Kubernetes)
+- [Chart upgrade failing or stuck](https://www.cheatgrid.com/checklists/docker-and-kubernetes/chart-upgrade-failing-or-stuck) (from Containers: Docker to Kubernetes)
+- [Deployment rejected by an admission policy](https://www.cheatgrid.com/checklists/devsecops/deployment-rejected-by-an-admission-policy) (from DevSecOps)
+- [Enforcing image signatures at admission](https://www.cheatgrid.com/checklists/devsecops/enforcing-image-signatures-at-admission) (from DevSecOps)
+- [Rotating a secret without downtime](https://www.cheatgrid.com/checklists/devsecops/rotating-a-secret-without-downtime) (from DevSecOps)
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
 
 ### Product Designer
 
@@ -548,6 +1294,21 @@
 - [Refining the product backlog](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/refining-the-product-backlog) (from Agile & Scrum in Practice)
 - [Running a usability test](https://www.cheatgrid.com/checklists/ux-designer/running-a-usability-test) (from UX Designer)
 - [Planning and running user interviews](https://www.cheatgrid.com/checklists/ux-designer/planning-and-running-user-interviews) (from UX Designer)
+- [Changing a shared design system component](https://www.cheatgrid.com/checklists/product-designer/changing-a-shared-design-system-component): A component many teams already use needs a new variant, a visual change or a breaking change to its properties. *42 checks, 9 Must*
+- [Structuring a shared design file](https://www.cheatgrid.com/checklists/product-designer/structuring-a-shared-design-file): Engineers and other designers on a project need to find the current, approved version of the designs in a shared file. *45 checks, 9 Must*
+- [Designing layouts for every screen size](https://www.cheatgrid.com/checklists/product-designer/designing-layouts-for-every-screen-size): A new screen or feature has to work on phones, tablets and wide desktops, and you are deciding how the layout adapts. *37 checks, 9 Must*
+- [Redesigning a feature people already use](https://www.cheatgrid.com/checklists/product-designer/redesigning-a-feature-people-already-use): You are changing a screen or flow that real users rely on every day. *43 checks, 8 Must*
+- [Designing a first-run onboarding flow](https://www.cheatgrid.com/checklists/product-designer/designing-a-first-run-onboarding-flow): New users sign up and need to reach their first useful result, and you are designing what they see in their first session. *45 checks, 9 Must*
+- [Setting up design system contributions](https://www.cheatgrid.com/checklists/product-designer/setting-up-design-system-contributions): Product teams want to add or change components themselves, and the system needs a way to accept their work without losing quality. *45 checks, 9 Must*
+- [Preparing for a product design interview](https://www.cheatgrid.com/checklists/product-designer/preparing-for-a-product-design-interview): You have a design interview loop coming up with a portfolio review, a design challenge or an app critique. *45 checks, 9 Must*
+- [Writing a product design case study](https://www.cheatgrid.com/checklists/product-designer/writing-a-product-design-case-study): You are updating your portfolio for a job search or promotion and need to turn a real project into a case study. *41 checks, 9 Must*
+- [Designing one feature for several platforms](https://www.cheatgrid.com/checklists/product-designer/designing-one-feature-for-several-platforms): A feature must ship on web, iOS and Android, and you are deciding what stays the same and what follows each platform's patterns. *44 checks, 8 Must*
+- [Choosing success metrics for a feature](https://www.cheatgrid.com/checklists/product-manager/choosing-success-metrics-for-a-feature) (from Product Manager)
+- [Reviewing a feature after launch](https://www.cheatgrid.com/checklists/product-manager/reviewing-a-feature-after-launch) (from Product Manager)
+- [Validating a new product idea](https://www.cheatgrid.com/checklists/product-manager/validating-a-new-product-idea) (from Product Manager)
+- [Turning research into personas and journeys](https://www.cheatgrid.com/checklists/ux-designer/turning-research-into-personas-and-journeys) (from UX Designer)
+- [Giving feedback on someone's work](https://www.cheatgrid.com/checklists/effective-communication/giving-feedback-on-someones-work) (from Communicating with Impact)
+- [Running a sprint review](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/running-a-sprint-review) (from Agile & Scrum in Practice)
 
 ### Product Manager
 
@@ -560,6 +1321,8 @@
 - [Getting a product decision approved](https://www.cheatgrid.com/checklists/product-manager/getting-a-product-decision-approved): An exec review, roadmap readout or contested call is coming up, and the people who decide need to agree, or at least not block it. *42 checks, 8 Must*
 - [Planning a product launch](https://www.cheatgrid.com/checklists/product-manager/planning-a-product-launch): A feature or product is weeks from release and you must get sales, support, marketing and the team ready for it. *42 checks, 9 Must*
 - [Making sense of customer feedback](https://www.cheatgrid.com/checklists/product-manager/making-sense-of-customer-feedback): Feedback piles up from support, sales, reviews and surveys, and you need to turn it into input for priorities. *40 checks, 7 Must*
+- [Big customer demanding a feature](https://www.cheatgrid.com/checklists/product-manager/big-customer-demanding-a-feature): Sales or a key account says a deal or renewal depends on a feature that is not on the roadmap. *43 checks, 9 Must*
+- [Feature launched but barely used](https://www.cheatgrid.com/checklists/product-manager/feature-launched-but-barely-used): Usage after release is far below what you expected, and you need to find out why before deciding to fix or remove it. *41 checks, 8 Must*
 - [Planning and running user interviews](https://www.cheatgrid.com/checklists/ux-designer/planning-and-running-user-interviews) (from UX Designer)
 - [Refining the product backlog](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/refining-the-product-backlog) (from Agile & Scrum in Practice)
 - [Running a sprint review](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/running-a-sprint-review) (from Agile & Scrum in Practice)
@@ -570,6 +1333,23 @@
 - [Reading out an A/B test result](https://www.cheatgrid.com/checklists/data-scientist/reading-out-an-ab-test-result) (from Data Scientist)
 - [Turning research into personas and journeys](https://www.cheatgrid.com/checklists/ux-designer/turning-research-into-personas-and-journeys) (from UX Designer)
 - [Running a usability test](https://www.cheatgrid.com/checklists/ux-designer/running-a-usability-test) (from UX Designer)
+- [Designing a customer survey](https://www.cheatgrid.com/checklists/product-manager/designing-a-customer-survey): You want to hear from many customers at once, to size a problem, check satisfaction or test interest in an idea. *40 checks, 8 Must*
+- [Running a competitor analysis](https://www.cheatgrid.com/checklists/product-manager/running-a-competitor-analysis): Before a strategy or positioning decision, a big bet, or when a competitor ships something your sales team keeps hearing about. *45 checks, 9 Must*
+- [Deciding whether a feature can ship](https://www.cheatgrid.com/checklists/product-manager/deciding-whether-a-feature-can-ship): The build is nearly done and you have to say go or no go for releasing it to customers. *45 checks, 9 Must*
+- [Writing a tracking plan for a feature](https://www.cheatgrid.com/checklists/product-manager/writing-a-tracking-plan-for-a-feature): A feature is about to be built and you need the events and properties defined so you can measure it after launch. *44 checks, 9 Must*
+- [Pricing a new feature or plan](https://www.cheatgrid.com/checklists/product-manager/pricing-a-new-feature-or-plan): A new feature or plan is coming and someone has to decide whether it is paid, which tier gets it, and what it costs. *38 checks, 9 Must*
+- [Running a beta program](https://www.cheatgrid.com/checklists/product-manager/running-a-beta-program): A feature works but is not ready for everyone, and you want real users on it before the full launch. *45 checks, 8 Must*
+- [Presenting the roadmap to leadership](https://www.cheatgrid.com/checklists/product-manager/presenting-the-roadmap-to-leadership): A quarterly roadmap update, a leadership review or a board slide is coming and you need to show what is planned and why. *45 checks, 9 Must*
+- [Reviewing a feature after launch](https://www.cheatgrid.com/checklists/product-manager/reviewing-a-feature-after-launch): A few weeks after a feature ships, when it is time to judge whether it worked and decide what happens next. *41 checks, 9 Must*
+- [Committed roadmap date about to slip](https://www.cheatgrid.com/checklists/product-manager/committed-roadmap-date-about-to-slip): Something promised to customers, sales or leadership will clearly miss its date, and you have to decide what to do and tell people. *43 checks, 9 Must*
+- [Signups not turning into active users](https://www.cheatgrid.com/checklists/product-manager/signups-not-turning-into-active-users): Sign-ups look healthy but few new users come back or reach the point where the product proves its value. *44 checks, 8 Must*
+- [Customers cancelling more than usual](https://www.cheatgrid.com/checklists/product-manager/customers-cancelling-more-than-usual): Cancellations or downgrades have climbed above normal and you need to find out why before the next renewal wave. *45 checks, 9 Must*
+- [Writing user stories with acceptance criteria](https://www.cheatgrid.com/checklists/business-analysis/writing-user-stories-with-acceptance-criteria) (from Business Analyst Essentials)
+- [Planning a sprint](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/planning-a-sprint) (from Agile & Scrum in Practice)
+- [Planning work across several teams](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/planning-work-across-several-teams) (from Agile & Scrum in Practice)
+- [Writing release notes](https://www.cheatgrid.com/checklists/technical-writer/writing-release-notes) (from Technical Writer)
+- [Saying no to a request at work](https://www.cheatgrid.com/checklists/negotiation-and-influence/saying-no-to-a-request-at-work) (from Negotiation & Influence)
+- [Analysing survey responses](https://www.cheatgrid.com/checklists/data-analyst/analysing-survey-responses) (from Data Analyst)
 
 ### QA Automation Engineer
 
@@ -581,8 +1361,37 @@
 - [Writing BDD scenarios for a story](https://www.cheatgrid.com/checklists/qa-automation-engineer/writing-bdd-scenarios-for-a-story): Before or during a sprint, turning a story's acceptance criteria into Given When Then scenarios the team agrees on. *37 checks, 9 Must*
 - [Testing a feature that calls other services](https://www.cheatgrid.com/checklists/qa-automation-engineer/testing-a-feature-that-calls-other-services): The feature under test calls a database, a queue, an outside provider or another team's service, and you must decide what to fake. *40 checks, 9 Must*
 - [Automating tests for a mobile app](https://www.cheatgrid.com/checklists/qa-automation-engineer/automating-tests-for-a-mobile-app): A native or hybrid app needs automated tests and the web approach does not carry over cleanly. *44 checks, 9 Must*
+- [Running a load test before release](https://www.cheatgrid.com/checklists/qa-automation-engineer/running-a-load-test-before-release): A launch, a marketing push or a big change is coming and someone asks whether the system will hold the traffic. *45 checks, 8 Must*
+- [Triaging a failed CI test run](https://www.cheatgrid.com/checklists/qa-automation-engineer/triaging-a-failed-ci-test-run): The pipeline is red on a pull request or the nightly run, and someone asks whether the build or the tests are at fault. *36 checks, 8 Must*
+- [Running a regression pass before release](https://www.cheatgrid.com/checklists/qa-automation-engineer/running-a-regression-pass-before-release): A release candidate is ready and you need to decide what to retest and whether you can say it is safe to ship. *44 checks, 8 Must*
 - [Building a test suite for an API](https://www.cheatgrid.com/checklists/api-design/building-a-test-suite-for-an-api) (from API Design)
 - [Setting up contract tests between services](https://www.cheatgrid.com/checklists/software-architect/setting-up-contract-tests-between-services) (from Software Architect)
+- [Checking a page across browsers](https://www.cheatgrid.com/checklists/frontend-developer/checking-a-page-across-browsers) (from Frontend Developer)
+- [Auditing a built page for accessibility](https://www.cheatgrid.com/checklists/frontend-developer/auditing-a-built-page-for-accessibility) (from Frontend Developer)
+- [Fixing a flaky automated test](https://www.cheatgrid.com/checklists/qa-automation-engineer/fixing-a-flaky-automated-test): A test fails now and then and passes on rerun, and the team has started ignoring red builds because of it. *44 checks, 8 Must*
+- [Tests breaking after every UI change](https://www.cheatgrid.com/checklists/qa-automation-engineer/tests-breaking-after-every-ui-change): A routine frontend change, a renamed class or a moved button, turns a batch of browser tests red though the feature still works. *39 checks, 9 Must*
+- [Managing test data for automated tests](https://www.cheatgrid.com/checklists/qa-automation-engineer/managing-test-data-for-automated-tests): Your automated tests need accounts, records or files in a known state, and shared data keeps making them collide or fail. *40 checks, 8 Must*
+- [Tests pass locally but fail in CI](https://www.cheatgrid.com/checklists/qa-automation-engineer/tests-passing-locally-failing-in-ci): Tests that are green on your machine fail every time in the pipeline. *44 checks, 8 Must*
+- [Choosing which tests to automate](https://www.cheatgrid.com/checklists/qa-automation-engineer/choosing-which-tests-to-automate): A feature or a manual regression set is ready and you have to decide which checks become automated tests, and at which layer. *34 checks, 8 Must*
+- [Retesting a bug after a fix](https://www.cheatgrid.com/checklists/qa-automation-engineer/retesting-a-bug-after-a-fix): A developer marks a bug fixed and it comes back to you to confirm before the ticket is closed. *40 checks, 8 Must*
+- [Running smoke tests after a deploy](https://www.cheatgrid.com/checklists/qa-automation-engineer/running-smoke-tests-after-a-deploy): A build has just deployed to staging or production and you need to know fast whether the main paths still work. *38 checks, 8 Must*
+- [Bug slipped past testing into production](https://www.cheatgrid.com/checklists/qa-automation-engineer/bug-slipped-past-testing-into-production): A bug reached users that testing should have caught, and you need to work out why the tests missed it. *37 checks, 9 Must*
+- [Test suite taking too long to run](https://www.cheatgrid.com/checklists/qa-automation-engineer/test-suite-taking-too-long-to-run): The automated suite has grown until feedback takes so long that developers merge before it finishes or skip it. *43 checks, 8 Must*
+- [Writing a test plan for a release](https://www.cheatgrid.com/checklists/qa-automation-engineer/writing-a-test-plan-for-a-release): A release or larger project is scoped and you need to agree what gets tested, where, by whom, and when testing counts as done. *44 checks, 9 Must*
+- [Testing a feature behind a feature flag](https://www.cheatgrid.com/checklists/qa-automation-engineer/testing-a-feature-behind-a-feature-flag): A feature ships hidden behind a flag and you need to test it before and while it is rolled out to users. *38 checks, 9 Must*
+- [Reviewing the health of a test suite](https://www.cheatgrid.com/checklists/qa-automation-engineer/reviewing-the-health-of-a-test-suite): Your regular look at the whole automated suite: what fails, what is skipped, what is slow, and what nobody trusts anymore. *39 checks, 7 Must*
+- [Tracing requirements through to testing](https://www.cheatgrid.com/checklists/business-analysis/tracing-requirements-through-to-testing) (from Business Analyst Essentials)
+- [Planning user acceptance testing](https://www.cheatgrid.com/checklists/business-analysis/planning-user-acceptance-testing) (from Business Analyst Essentials)
+- [Estimating work as a team](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/estimating-work-as-a-team) (from Agile & Scrum in Practice)
+- [Running an exploratory testing session](https://www.cheatgrid.com/checklists/qa-automation-engineer/running-an-exploratory-testing-session): A feature lands in a test build and you have a timeboxed slot to explore it beyond the scripted cases. *37 checks, 8 Must*
+- [Reviewing a story for testability](https://www.cheatgrid.com/checklists/qa-automation-engineer/reviewing-a-story-for-testability): A story is about to be refined or pulled into a sprint and you read it before any code is written. *41 checks, 8 Must*
+- [Reviewing a test automation pull request](https://www.cheatgrid.com/checklists/qa-automation-engineer/reviewing-a-test-automation-pull-request): A teammate opens a pull request that adds or changes automated tests and asks you to review it. *44 checks, 8 Must*
+- [Test environment broken or out of date](https://www.cheatgrid.com/checklists/qa-automation-engineer/test-environment-broken-or-out-of-date): Tests or manual checks fail across the board in a shared test environment and you suspect the environment, not the app. *36 checks, 7 Must*
+- [Reporting test status to stakeholders](https://www.cheatgrid.com/checklists/qa-automation-engineer/reporting-test-status-to-stakeholders): A manager or the team asks how testing is going for a sprint or release. *38 checks, 9 Must*
+- [Testing a data migration](https://www.cheatgrid.com/checklists/qa-automation-engineer/testing-a-data-migration): A release includes a script or schema change that converts existing data, and you are asked to test it before it runs live. *45 checks, 9 Must*
+- [Writing security tests for a feature](https://www.cheatgrid.com/checklists/web-security-essentials/writing-security-tests-for-a-feature) (from Web & Application Security)
+- [Agent-written tests that prove nothing](https://www.cheatgrid.com/checklists/ai-assisted-coding/agent-written-tests-that-prove-nothing) (from AI-Assisted Coding)
+- [Fitting bug fixes into sprint work](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/fitting-bug-fixes-into-sprint-work) (from Agile & Scrum in Practice)
 
 ### Site Reliability Engineer
 
@@ -594,14 +1403,46 @@
 - [Writing and automating a runbook](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-and-automating-a-runbook): An alert has no runbook, the same manual fix keeps coming up, or a runbook step is ready to become a button. *39 checks, 9 Must*
 - [Running a chaos experiment](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-chaos-experiment): You believe a failover, retry or autoscaler works and want proof, or a postmortem asks whether it would hold next time. *45 checks, 9 Must*
 - [Planning capacity for a service](https://www.cheatgrid.com/checklists/site-reliability-engineer/planning-capacity-for-a-service): Quarterly planning asks for a forecast, a launch or seasonal peak is coming, or headroom keeps shrinking. *44 checks, 9 Must*
+- [Error budget running out](https://www.cheatgrid.com/checklists/site-reliability-engineer/error-budget-running-out): The budget burn alert fires, a dashboard shows most of the budget gone early, or product pushes to ship anyway. *35 checks, 9 Must*
+- [Cascading failure across services](https://www.cheatgrid.com/checklists/site-reliability-engineer/cascading-failure-across-services): One slow or failed service drags others down and the outage spreads faster than people can follow. *38 checks, 8 Must*
+- [Metrics and log volume exploding](https://www.cheatgrid.com/checklists/site-reliability-engineer/metrics-and-log-volume-exploding): The metrics server runs out of memory, queries time out, or the monitoring bill jumps without more traffic. *42 checks, 9 Must*
+- [Rolling out a risky production change](https://www.cheatgrid.com/checklists/site-reliability-engineer/rolling-out-a-risky-production-change): A migration, config change or big release could take production down and you want a way to stop it fast. *42 checks, 9 Must*
 - [Getting a new service production ready](https://www.cheatgrid.com/checklists/backend-developer/getting-a-new-service-production-ready) (from Backend Developer)
 - [Adding monitoring to a backend service](https://www.cheatgrid.com/checklists/backend-developer/adding-monitoring-to-a-backend-service) (from Backend Developer)
 - [Error rate spiking in production](https://www.cheatgrid.com/checklists/backend-developer/error-rate-spiking-in-production) (from Backend Developer)
 - [API endpoint suddenly slow](https://www.cheatgrid.com/checklists/backend-developer/api-endpoint-suddenly-slow) (from Backend Developer)
 - [Making service calls fail safely](https://www.cheatgrid.com/checklists/system-design/making-service-calls-fail-safely) (from System Design)
+- [Reviewing a design for failure points](https://www.cheatgrid.com/checklists/system-design/reviewing-a-design-for-failure-points) (from System Design)
+- [Latency climbing as traffic grows](https://www.cheatgrid.com/checklists/system-design/latency-climbing-as-traffic-grows) (from System Design)
+- [Queue backlog keeps growing](https://www.cheatgrid.com/checklists/system-design/queue-backlog-keeps-growing) (from System Design)
 - [Rolling back a bad release](https://www.cheatgrid.com/checklists/devops-engineer/rolling-back-a-bad-release) (from DevOps Engineer)
 - [Centralizing logs from servers and containers](https://www.cheatgrid.com/checklists/devops-engineer/centralizing-logs-from-servers-and-containers) (from DevOps Engineer)
 - [Server running out of disk space](https://www.cheatgrid.com/checklists/devops-engineer/server-running-out-of-disk-space) (from DevOps Engineer)
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident): An alert or report says users are hurt and you are on call, or you are pulled in to lead the response. *45 checks, 8 Must*
+- [SLOs green but users complaining](https://www.cheatgrid.com/checklists/site-reliability-engineer/slos-green-but-users-complaining): Dashboards and SLOs say the service is fine, yet support tickets or a key customer say it is broken or slow. *45 checks, 9 Must*
+- [On-call paged too often](https://www.cheatgrid.com/checklists/site-reliability-engineer/on-call-paged-too-often): On-call is woken several times a week, most pages need no action, and people start ignoring or muting alerts. *45 checks, 9 Must*
+- [Same incident keeps coming back](https://www.cheatgrid.com/checklists/site-reliability-engineer/same-incident-keeps-coming-back): An outage you already wrote a postmortem for happens again. *41 checks, 8 Must*
+- [Handing over the on-call shift](https://www.cheatgrid.com/checklists/site-reliability-engineer/handing-over-the-on-call-shift): Your on-call shift is ending or starting, and the incoming person needs everything that is still open, silenced or scheduled. *35 checks, 7 Must*
+- [Metrics missing or gaps in graphs](https://www.cheatgrid.com/checklists/site-reliability-engineer/metrics-missing-or-gaps-in-graphs): A dashboard shows gaps or no data, an alert stayed silent through an outage, or a metric quietly stopped updating. *41 checks, 8 Must*
+- [Preparing for a big traffic event](https://www.cheatgrid.com/checklists/site-reliability-engineer/preparing-for-a-big-traffic-event): A launch, sale, campaign or seasonal peak is coming and the service must hold traffic it has never seen. *45 checks, 9 Must*
+- [Cloud or vendor outage hitting you](https://www.cheatgrid.com/checklists/site-reliability-engineer/cloud-or-vendor-outage-hitting-you): Your service is failing because a cloud region, managed service or third-party provider is down, and you cannot fix their side. *44 checks, 9 Must*
+- [Certificate expired and broke the service](https://www.cheatgrid.com/checklists/site-reliability-engineer/certificate-expired-and-broke-the-service): Clients suddenly fail with handshake errors and an expired certificate is the suspect, or one is about to expire. *38 checks, 9 Must*
+- [Setting up tracing across services](https://www.cheatgrid.com/checklists/site-reliability-engineer/setting-up-tracing-across-services): Requests cross several services and nobody can tell where the time or the errors come from, so you add distributed tracing. *44 checks, 8 Must*
+- [Reviewing a service's reliability each quarter](https://www.cheatgrid.com/checklists/site-reliability-engineer/reviewing-a-services-reliability-each-quarter): Each quarter or before planning, you sit down with a service's team to look back at reliability and decide what to fix next. *45 checks, 9 Must*
+- [Requests failing with 502 or 504](https://www.cheatgrid.com/checklists/backend-developer/requests-failing-with-502-or-504) (from Backend Developer)
+- [Server suddenly slow or unresponsive](https://www.cheatgrid.com/checklists/linux-command-line/server-suddenly-slow-or-unresponsive) (from Linux & the Command Line)
+- [Container keeps crashing or restarting](https://www.cheatgrid.com/checklists/devops-engineer/container-keeps-crashing-or-restarting) (from DevOps Engineer)
+- [Running out of database connections](https://www.cheatgrid.com/checklists/sql-and-databases/running-out-of-database-connections) (from SQL & Relational Databases)
+- [Setting up backups and disaster recovery](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-backups-and-disaster-recovery) (from Cloud Engineer)
+- [Running a load test before release](https://www.cheatgrid.com/checklists/qa-automation-engineer/running-a-load-test-before-release) (from QA Automation Engineer)
+- [DNS names not resolving](https://www.cheatgrid.com/checklists/network-engineer/dns-names-not-resolving) (from Network Engineer)
+- [Tracking DORA metrics for a team](https://www.cheatgrid.com/checklists/site-reliability-engineer/tracking-dora-metrics-for-a-team): When leadership asks whether delivery and reliability are improving, or you start measuring deploy frequency, lead time, change failure and recovery time. *37 checks, 9 Must*
+- [Service falling over again while recovering](https://www.cheatgrid.com/checklists/site-reliability-engineer/service-falling-over-again-while-recovering): When a service comes back after an outage, then crashes or stalls again as soon as traffic returns. *40 checks, 7 Must*
+- [Rotating TLS certificates without an outage](https://www.cheatgrid.com/checklists/site-reliability-engineer/rotating-certificates-and-secrets): When a TLS certificate is near expiry or due for rotation and has to be replaced on every endpoint that serves it. *39 checks, 9 Must*
+- [Protecting a service from overload](https://www.cheatgrid.com/checklists/system-design/protecting-a-service-from-overload) (from System Design)
+- [Running a service in several regions](https://www.cheatgrid.com/checklists/system-design/running-a-service-in-several-regions) (from System Design)
+- [Setting up autoscaling for a workload](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-autoscaling-for-a-workload) (from Cloud Engineer)
+- [Failover losing writes or splitting brain](https://www.cheatgrid.com/checklists/system-design/failover-losing-writes-or-splitting-brain) (from System Design)
 
 ### Software Architect
 
@@ -613,14 +1454,41 @@
 - [Designing an event-sourced service](https://www.cheatgrid.com/checklists/software-architect/designing-an-event-sourced-service): When a service needs a full history of changes or separate read and write models, before the first event is stored for good. *42 checks, 9 Must*
 - [Setting up contract tests between services](https://www.cheatgrid.com/checklists/software-architect/setting-up-contract-tests-between-services): When services owned by different teams call each other and end-to-end tests are slow, flaky, or missing breaking changes before release. *40 checks, 9 Must*
 - [Writing an architecture decision record](https://www.cheatgrid.com/checklists/software-architect/writing-an-architecture-decision-record): Right after a significant technical choice is agreed, or when a decision keeps being reopened because nobody remembers why it was made. *42 checks, 9 Must*
+- [Adding architecture fitness functions to a build](https://www.cheatgrid.com/checklists/software-architect/adding-architecture-fitness-functions-to-a-build): When agreed rules like layer direction, module boundaries or latency limits keep getting broken and reviews alone are not catching it. *39 checks, 9 Must*
+- [Prioritizing technical debt work](https://www.cheatgrid.com/checklists/software-architect/prioritizing-technical-debt-work): When debt slows delivery and you must decide what to pay down, what to live with, and how to win time for it in planning. *42 checks, 9 Must*
+- [Migrating a monolith to microservices](https://www.cheatgrid.com/checklists/software-architect/migrating-a-monolith-to-microservices): When the monolith blocks teams or scaling and you plan to move parts out step by step without stopping feature work or rewriting. *43 checks, 7 Must*
+- [Pinning down quality attribute requirements](https://www.cheatgrid.com/checklists/software-architect/pinning-down-quality-attribute-requirements): At the start of a new system or big change, before choosing a shape, when goals like fast, secure and scalable are still vague. *39 checks, 9 Must*
+- [Choosing a data store for a system](https://www.cheatgrid.com/checklists/software-architect/choosing-a-data-store-for-a-system): When a new system or service needs storage, or an existing store is hitting limits and the team asks whether to move. *40 checks, 9 Must*
 - [Drawing service boundaries](https://www.cheatgrid.com/checklists/system-design/drawing-service-boundaries) (from System Design)
 - [Keeping data consistent across services](https://www.cheatgrid.com/checklists/system-design/keeping-data-consistent-across-services) (from System Design)
+- [Reviewing a design for failure points](https://www.cheatgrid.com/checklists/system-design/reviewing-a-design-for-failure-points) (from System Design)
 - [Changing a live API without breaking clients](https://www.cheatgrid.com/checklists/api-design/changing-a-live-api-without-breaking-clients) (from API Design)
 - [Choosing an API style for a service](https://www.cheatgrid.com/checklists/api-design/choosing-an-api-style-for-a-service) (from API Design)
 - [Threat modeling a new feature](https://www.cheatgrid.com/checklists/web-security-essentials/threat-modeling-a-new-feature) (from Web & Application Security)
 - [Making service calls fail safely](https://www.cheatgrid.com/checklists/system-design/making-service-calls-fail-safely) (from System Design)
 - [Adding a message queue between services](https://www.cheatgrid.com/checklists/system-design/adding-a-message-queue-between-services) (from System Design)
 - [Estimating load and storage for a design](https://www.cheatgrid.com/checklists/system-design/estimating-load-and-storage-for-a-design) (from System Design)
+- [Separating read and write models](https://www.cheatgrid.com/checklists/software-architect/separating-read-and-write-models): When one model is straining under both complex updates and very different read screens, and someone proposes CQRS. *45 checks, 9 Must*
+- [Documenting a system's architecture](https://www.cheatgrid.com/checklists/software-architect/documenting-a-systems-architecture): When a system has grown past what anyone can explain from memory, a new team joins, or a review asks how it fits together. *44 checks, 9 Must*
+- [Code drifting from the intended architecture](https://www.cheatgrid.com/checklists/software-architect/code-drifting-from-the-intended-architecture): When the code no longer matches the diagrams: layers call each other freely, modules reach into each other, nobody knows the rules. *41 checks, 8 Must*
+- [Integrating new code with a legacy system](https://www.cheatgrid.com/checklists/software-architect/integrating-new-code-with-a-legacy-system): When new services must read from or write to an old system whose data model and behavior you cannot change. *45 checks, 9 Must*
+- [Small changes rippling across the codebase](https://www.cheatgrid.com/checklists/software-architect/small-changes-rippling-across-the-codebase): When a change that should touch one place needs edits in many files or modules, and estimates keep blowing up because of it. *43 checks, 8 Must*
+- [Sharing code between teams and services](https://www.cheatgrid.com/checklists/software-architect/sharing-code-between-teams-and-services): When several services or teams need the same logic and someone proposes a shared library, a shared service or just copying it. *41 checks, 9 Must*
+- [Aligning team boundaries with the architecture](https://www.cheatgrid.com/checklists/software-architect/aligning-team-boundaries-with-the-architecture): When team structure and system structure pull against each other, or a reorganization is planned and someone asks how it affects the architecture. *40 checks, 9 Must*
+- [Setting architecture standards for teams](https://www.cheatgrid.com/checklists/software-architect/setting-architecture-standards-for-teams): When teams build the same things in different ways and you need shared rules without becoming a bottleneck. *43 checks, 9 Must*
+- [Retiring an old system or service](https://www.cheatgrid.com/checklists/software-architect/retiring-an-old-system-or-service): When a system or service has been replaced or is no longer worth running and you need to switch it off without surprises. *44 checks, 9 Must*
+- [Getting a new service production ready](https://www.cheatgrid.com/checklists/backend-developer/getting-a-new-service-production-ready) (from Backend Developer)
+- [Upgrading a framework or runtime](https://www.cheatgrid.com/checklists/backend-developer/upgrading-a-framework-or-runtime) (from Backend Developer)
+- [Designing events other services consume](https://www.cheatgrid.com/checklists/software-architect/designing-events-other-services-consume): A service is about to publish business events that other teams will subscribe to, and the event shape becomes a contract. *42 checks, 9 Must*
+- [Choosing a multi-tenancy model for a product](https://www.cheatgrid.com/checklists/software-architect/choosing-a-multi-tenancy-model-for-a-product): You must decide how far each customer organisation is kept apart in compute, data and identity, for a new product or an isolation request. *41 checks, 9 Must*
+- [Business rules scattered outside the domain model](https://www.cheatgrid.com/checklists/software-architect/business-rules-scattered-outside-the-domain-model): Rules for one business concept live in controllers, services, SQL and the frontend, and nobody can say where a rule is enforced. *38 checks, 9 Must*
+- [Reviewing a team's design proposal](https://www.cheatgrid.com/checklists/software-architect/reviewing-a-teams-design-proposal): A team sends a design doc or RFC for review before building, and you are asked to approve it or push back. *44 checks, 9 Must*
+- [Evaluating a new technology for adoption](https://www.cheatgrid.com/checklists/software-architect/evaluating-a-new-technology-for-adoption): A team wants to bring in a new framework, language, database or platform, and someone has to decide whether it joins the stack. *45 checks, 8 Must*
+- [Event-sourced read models out of sync](https://www.cheatgrid.com/checklists/software-architect/event-sourced-read-models-out-of-sync): Read models built from an event store show stale or wrong data, or a rebuild gives different results than the live view. *44 checks, 9 Must*
+- [Deciding whether to build or buy](https://www.cheatgrid.com/checklists/engineering-manager/deciding-whether-to-build-or-buy) (from Engineering Manager)
+- [Getting buy-in without formal authority](https://www.cheatgrid.com/checklists/negotiation-and-influence/getting-buy-in-without-formal-authority) (from Negotiation & Influence)
+- [Designing an event-driven workflow](https://www.cheatgrid.com/checklists/system-design/designing-an-event-driven-workflow) (from System Design)
+- [Reviewing someone else's API design](https://www.cheatgrid.com/checklists/api-design/reviewing-someone-elses-api-design) (from API Design)
 
 ### Technical Writer
 
@@ -632,8 +1500,20 @@
 - [Writing an API reference](https://www.cheatgrid.com/checklists/technical-writer/writing-an-api-reference): An API is shipping or changing, and its reference docs need to come from, or match, the OpenAPI description. *43 checks, 9 Must*
 - [Writing code samples that actually run](https://www.cheatgrid.com/checklists/technical-writer/writing-code-samples-that-actually-run): A page needs code or API request examples that readers will copy and run. *32 checks, 9 Must*
 - [Setting up a docs style guide](https://www.cheatgrid.com/checklists/technical-writer/setting-up-a-docs-style-guide): Several people write the docs and pages read inconsistently, or a new team needs shared writing rules. *44 checks, 9 Must*
+- [Updating docs for a product change](https://www.cheatgrid.com/checklists/technical-writer/updating-docs-for-a-product-change): A feature is shipping, changing or being renamed, and you need to find and update every place that describes it. *45 checks, 9 Must*
+- [Writing release notes](https://www.cheatgrid.com/checklists/technical-writer/writing-release-notes): A release is about to ship, and the changes in tickets and commits have to become notes users understand. *41 checks, 9 Must*
+- [Docs site build failing](https://www.cheatgrid.com/checklists/technical-writer/docs-site-build-failing): The docs build breaks in CI or locally, and nobody can publish until it is fixed. *45 checks, 8 Must*
+- [Docs out of date with the product](https://www.cheatgrid.com/checklists/technical-writer/docs-out-of-date-with-the-product): Users or support report that a page no longer matches what the product does. *43 checks, 8 Must*
+- [Readers cannot find the right page](https://www.cheatgrid.com/checklists/technical-writer/readers-cannot-find-the-right-page): Support keeps answering questions the docs already cover, or search and feedback show people landing on the wrong pages. *39 checks, 6 Must*
+- [Versioning docs across product releases](https://www.cheatgrid.com/checklists/technical-writer/versioning-docs-across-product-releases): Customers run several product or API versions at once, and the docs have to serve each of them correctly. *35 checks, 9 Must*
+- [Auditing an existing documentation set](https://www.cheatgrid.com/checklists/technical-writer/auditing-an-existing-documentation-set): You joined a team, inherited a docs site, or need to decide what to fix, merge or delete before a big change. *43 checks, 9 Must*
 - [Writing an architecture decision record](https://www.cheatgrid.com/checklists/software-architect/writing-an-architecture-decision-record) (from Software Architect)
 - [Announcing a deprecation to developers](https://www.cheatgrid.com/checklists/developer-relations/announcing-a-deprecation-to-developers) (from Developer Relations (DevRel))
+- [Planning docs for a new feature](https://www.cheatgrid.com/checklists/technical-writer/planning-docs-for-a-new-feature): When a new feature enters development and you need to decide what docs it needs before the release date arrives. *44 checks, 9 Must*
+- [Same questions keep reaching support](https://www.cheatgrid.com/checklists/technical-writer/same-questions-keep-reaching-support): When support or community staff say they keep answering questions the docs should cover, or link the docs and readers still ask. *39 checks, 9 Must*
+- [Documenting a system's architecture](https://www.cheatgrid.com/checklists/software-architect/documenting-a-systems-architecture) (from Software Architect)
+- [Reviewing someone else's API design](https://www.cheatgrid.com/checklists/api-design/reviewing-someone-elses-api-design) (from API Design)
+- [Drafting writing with AI](https://www.cheatgrid.com/checklists/prompt-engineering/drafting-writing-with-ai) (from Prompt Engineering & Everyday AI)
 
 ### UX Designer
 
@@ -652,6 +1532,17 @@
 - [Reviewing a built feature against the design](https://www.cheatgrid.com/checklists/product-designer/reviewing-a-built-feature-against-the-design) (from Product Designer)
 - [Stakeholders overriding design decisions](https://www.cheatgrid.com/checklists/product-designer/stakeholders-overriding-design-decisions) (from Product Designer)
 - [Preparing for a job interview](https://www.cheatgrid.com/checklists/job-search-career-change/preparing-for-a-job-interview) (from Land Your Next Job)
+- [Wireframing a new feature](https://www.cheatgrid.com/checklists/ux-designer/wireframing-a-new-feature): You have a brief or a user flow and need the first low-fidelity screens before anyone argues about colors. *38 checks, 9 Must*
+- [Recruiting participants for user research](https://www.cheatgrid.com/checklists/ux-designer/recruiting-participants-for-user-research): You have a study planned and need the right people to show up for interviews or usability tests. *44 checks, 9 Must*
+- [Organizing a site's content and labels](https://www.cheatgrid.com/checklists/ux-designer/organizing-a-sites-content-and-labels): A site or app has grown, content is hard to find, and you need groups and labels that match how users think. *43 checks, 9 Must*
+- [Writing interface copy for a screen](https://www.cheatgrid.com/checklists/ux-designer/writing-interface-copy-for-a-screen): Your screens are laid out and you need the real labels, buttons, headings and messages instead of placeholder words. *45 checks, 9 Must*
+- [Designing screens for mobile](https://www.cheatgrid.com/checklists/ux-designer/designing-screens-for-mobile): You are designing an app or a mobile web view and the desktop habits of hover, wide tables and small links no longer work. *42 checks, 8 Must*
+- [Turning test findings into design changes](https://www.cheatgrid.com/checklists/ux-designer/turning-test-findings-into-design-changes): Your usability sessions are done, notes are everywhere, and you need to decide what to fix before the next round. *44 checks, 8 Must*
+- [Running a heuristic evaluation](https://www.cheatgrid.com/checklists/ux-designer/running-a-heuristic-evaluation): You need a quick expert review of a design or live product before testing with users, or when there is no time to test. *39 checks, 9 Must*
+- [Running a design sprint](https://www.cheatgrid.com/checklists/ux-designer/running-a-design-sprint): A team needs an answer to a big product question within a week, and you are planning or facilitating the sprint. *44 checks, 9 Must*
+- [Users dropping off partway through a flow](https://www.cheatgrid.com/checklists/ux-designer/users-dropping-off-partway-through-a-flow): Analytics, support or a stakeholder shows that many users start a flow such as signup or checkout but never finish it. *44 checks, 9 Must*
+- [Building a portfolio of your work](https://www.cheatgrid.com/checklists/job-search-career-change/building-a-portfolio-of-your-work) (from Land Your Next Job)
+- [Moving into a new field](https://www.cheatgrid.com/checklists/job-search-career-change/moving-into-a-new-field) (from Land Your Next Job)
 
 ## 🛠️ Skills
 
@@ -667,7 +1558,19 @@
 - [Daily standup that drags on](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/daily-standup-that-drags-on): When the daily standup keeps running long, turns into status reporting to one person, or people tune out and start skipping it. *41 checks, 8 Must*
 - [Planning work across several teams](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/planning-work-across-several-teams): Before a joint planning event or a new quarter, when several teams share one product and their work depends on each other. *40 checks, 9 Must*
 - [Kicking off a new agile team](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/kicking-off-a-new-agile-team): When a team forms, merges or takes on a new mission, before its first sprint, and needs shared rules for how it will work. *43 checks, 8 Must*
+- [Work keeps spilling into next sprint](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/work-keeps-spilling-into-next-sprint): When unfinished stories carry over sprint after sprint and the team rarely meets its sprint goal. *33 checks, 8 Must*
+- [Urgent work landing mid-sprint](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/urgent-work-landing-mid-sprint): When bugs, support tickets or stakeholder requests keep arriving during the sprint and pull people off the planned work. *34 checks, 6 Must*
+- [Tickets stuck in progress too long](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/tickets-stuck-in-progress-too-long): When items sit in progress or review for days, cycle time keeps climbing, or the board shows much started and little finished. *36 checks, 7 Must*
 - [Facilitating a group meeting](https://www.cheatgrid.com/checklists/effective-communication/facilitating-a-group-meeting) (from Communicating with Impact)
+- [Fitting bug fixes into sprint work](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/fitting-bug-fixes-into-sprint-work): Bugs keep arriving from users and testing, and the team argues whether they go in the sprint, the backlog, or both. *34 checks, 9 Must*
+- [Retro actions never getting done](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/retro-actions-never-getting-done): The same problems come up at every retrospective and the actions agreed last time were never started. *35 checks, 8 Must*
+- [Leadership comparing velocity across teams](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/leadership-comparing-velocity-across-teams): A manager wants a velocity league table, or asks why one team scores far more points than another. *36 checks, 6 Must*
+- [Scrum events feeling like empty rituals](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/scrum-events-feeling-like-empty-rituals): People sit through planning, review or retros on autopilot, cameras off, and some ask to drop them as a waste of time. *40 checks, 8 Must*
+- [Two team members in conflict](https://www.cheatgrid.com/checklists/first-time-manager/two-team-members-in-conflict) (from First-Time Manager)
+- [Stakeholder demanding an unrealistic deadline](https://www.cheatgrid.com/checklists/engineering-manager/stakeholder-demanding-an-unrealistic-deadline) (from Engineering Manager)
+- [Prioritizing technical debt work](https://www.cheatgrid.com/checklists/software-architect/prioritizing-technical-debt-work) (from Software Architect)
+- [Writing BDD scenarios for a story](https://www.cheatgrid.com/checklists/qa-automation-engineer/writing-bdd-scenarios-for-a-story) (from QA Automation Engineer)
+- [Saying no to a request at work](https://www.cheatgrid.com/checklists/negotiation-and-influence/saying-no-to-a-request-at-work) (from Negotiation & Influence)
 
 ### AI Governance & Ethics
 
@@ -680,6 +1583,25 @@
 - [Reviewing an AI tool used in hiring](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/reviewing-an-ai-tool-used-in-hiring): HR wants to screen, rank, assess or interview candidates with an AI tool, or already does, and asks compliance to clear it. *38 checks, 9 Must*
 - [Approving an AI system for launch](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/approving-an-ai-system-for-launch): A system that passed review earlier is about to go live, and you must confirm the promised controls really exist before signing. *45 checks, 9 Must*
 - [Re-reviewing a live AI system](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/re-reviewing-a-live-ai-system): A deployed system reaches its scheduled review date, or its model, data, users or purpose change, and its approval needs checking again. *37 checks, 8 Must*
+- [Handling an AI incident or complaint](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/handling-an-ai-incident-or-complaint): An AI system harmed someone, drew a bias complaint, leaked data or made the news, and you must contain it and report it. *44 checks, 9 Must*
+- [Writing an AI transparency notice](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/writing-an-ai-transparency-notice): A product starts using AI with customers, staff or the public, and people must be told what it does and where. *45 checks, 9 Must*
+- [Assessing an AI vendor before buying](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/assessing-an-ai-vendor-before-buying): A team wants to buy or switch on a third-party AI product, and procurement sends it to you for review. *40 checks, 9 Must*
+- [Launching AI in a new country](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/launching-ai-in-a-new-country): The business plans to offer an existing AI feature or product in a new country or region, and asks what changes. *41 checks, 9 Must*
+- [Staff using shadow AI tools](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/staff-using-unapproved-ai-tools): You find employees pasting work data into public AI tools or extensions nobody approved, or an audit turns it up. *43 checks, 9 Must*
+- [Setting up AI literacy training for staff](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/setting-up-ai-literacy-training-for-staff): Rules or leadership require that people who build, buy or use AI understand it, and you must decide who learns what. *30 checks, 9 Must*
+- [Setting up an AI governance program](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/setting-up-an-ai-governance-program): When leadership asks for AI governance and nothing exists yet, or a framework on paper never reached the teams building and buying AI. *45 checks, 9 Must*
+- [Building an AI system inventory](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/building-an-ai-system-inventory): When you need a list of every AI system in use, for an audit, a customer questionnaire or a board question. *45 checks, 9 Must*
+- [Writing an AI use policy](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/writing-an-ai-use-policy): When the organisation needs written rules on how staff and teams may use, buy or build AI, or the current policy is out of date. *44 checks, 9 Must*
+- [Documenting an AI system for review](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/documenting-an-ai-system-for-review): When a team must write up an AI system so reviewers, auditors or a regulator can judge it without the builders in the room. *44 checks, 9 Must*
+- [Handling a privacy request involving AI](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/handling-a-privacy-request-involving-ai): When a person asks to access, delete, correct or object to their data, and the data has fed an AI system or its decisions. *41 checks, 9 Must*
+- [Reporting AI risk to leadership](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/reporting-ai-risk-to-leadership): When the board, a risk committee or executives want a regular picture of AI use, risk and compliance. *45 checks, 8 Must*
+- [Mapping a new AI rule to obligations](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/mapping-a-new-ai-rule-to-obligations): When a new AI law, regulator guidance or standard is published or comes into force and leadership asks what it means for us. *45 checks, 9 Must*
+- [Setting behaviour rules for an AI assistant](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/setting-behaviour-rules-for-an-ai-assistant): When a chatbot or AI assistant is about to face customers or staff and someone must decide what it may say and do. *45 checks, 9 Must*
+- [Writing AI terms into a vendor contract](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/writing-ai-terms-into-a-vendor-contract): When a contract for an AI product, or a tool with AI features, reaches legal review or comes up for renewal. *45 checks, 9 Must*
+- [Teams skipping AI governance review](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/teams-skipping-ai-governance-review): When you keep finding AI systems already live that never came through review, or teams only tell you at launch. *40 checks, 7 Must*
+- [Building on a general-purpose AI model](https://www.cheatgrid.com/checklists/ai-governance-and-ethics/building-on-a-general-purpose-ai-model): When a product team plans to build a feature on a large general-purpose model from a provider, or fine-tune one. *41 checks, 9 Must*
+- [Keeping private information out of AI chats](https://www.cheatgrid.com/checklists/prompt-engineering/keeping-private-information-out-of-ai-chats) (from Prompt Engineering & Everyday AI)
+- [Setting up a RACI for a process](https://www.cheatgrid.com/checklists/business-analysis/setting-up-a-raci-for-a-process) (from Business Analyst Essentials)
 
 ### AI-Assisted Coding
 
@@ -692,6 +1614,38 @@
 - [Codebase getting messier with AI code](https://www.cheatgrid.com/checklists/ai-assisted-coding/codebase-getting-messier-with-ai-code): When the codebase feels harder to change after months of AI help: more duplication, bigger files, clashing patterns. *41 checks, 8 Must*
 - [Assistant inventing APIs or packages](https://www.cheatgrid.com/checklists/ai-assisted-coding/assistant-inventing-apis-or-packages): When suggested code calls a method, option or package that does not exist, or behaves differently from what the docs say. *34 checks, 9 Must*
 - [Writing a project instructions file for agents](https://www.cheatgrid.com/checklists/ai-assisted-coding/writing-a-project-instructions-file-for-agents): When setting up an assistant on a repository, or when it keeps repeating mistakes you have to correct by hand. *34 checks, 9 Must*
+- [Burning through AI usage limits](https://www.cheatgrid.com/checklists/ai-assisted-coding/burning-through-ai-usage-limits): When you hit usage or rate limits mid-task, or token spend jumps without more work getting done. *40 checks, 8 Must*
+- [Checking AI output before you commit](https://www.cheatgrid.com/checklists/ai-assisted-coding/checking-ai-output-before-you-commit): Right after an assistant or agent finishes a change, before you commit it or open a pull request under your name. *39 checks, 9 Must*
+- [Security check on AI-generated code](https://www.cheatgrid.com/checklists/ai-assisted-coding/security-check-on-ai-generated-code): When an assistant writes code that takes user input, touches logins or permissions, runs shell commands, builds queries or handles secrets. *41 checks, 9 Must*
+- [Refactoring across many files with an agent](https://www.cheatgrid.com/checklists/ai-assisted-coding/refactoring-across-many-files-with-an-agent): When you want an agent to rename, restructure or move a pattern across a large part of the codebase. *36 checks, 9 Must*
+- [Agent going in circles on a fix](https://www.cheatgrid.com/checklists/ai-assisted-coding/agent-going-in-circles-on-a-fix): When the agent keeps trying fixes for the same error, undoes and redoes changes, or says it is fixed when it is not. *45 checks, 9 Must*
+- [Agent losing track in long sessions](https://www.cheatgrid.com/checklists/ai-assisted-coding/agent-losing-track-in-long-sessions): When a long session starts ignoring earlier instructions, redoing finished work or reversing decisions made an hour ago. *28 checks, 7 Must*
+- [Keeping private information out of AI chats](https://www.cheatgrid.com/checklists/prompt-engineering/keeping-private-information-out-of-ai-chats) (from Prompt Engineering & Everyday AI)
+- [Debugging an issue with an AI assistant](https://www.cheatgrid.com/checklists/ai-assisted-coding/debugging-an-issue-with-an-ai-assistant): A bug report, failing test or error lands and you want the assistant's help finding the cause, not just a patch. *44 checks, 9 Must*
+- [Letting an agent check its own work](https://www.cheatgrid.com/checklists/ai-assisted-coding/letting-an-agent-check-its-own-work): You are about to hand real work to an agent and want it to run, test and look at its result before it says done. *41 checks, 9 Must*
+- [Agent ignoring the project's rules](https://www.cheatgrid.com/checklists/ai-assisted-coding/agent-ignoring-the-projects-rules): The agent keeps breaking a convention you wrote down: wrong library, wrong folder, a forbidden pattern, again and again. *40 checks, 7 Must*
+- [Agent-written tests that prove nothing](https://www.cheatgrid.com/checklists/ai-assisted-coding/agent-written-tests-that-prove-nothing): Tests are green but bugs keep shipping, and you suspect the AI-written tests are hollow. *38 checks, 7 Must*
+- [Adding tests to untested code with AI](https://www.cheatgrid.com/checklists/ai-assisted-coding/adding-tests-to-untested-code-with-ai): You need to change code that has no tests and want the assistant to write them before you touch it. *38 checks, 9 Must*
+- [Setting up an AI reviewer on PRs](https://www.cheatgrid.com/checklists/ai-assisted-coding/setting-up-an-ai-reviewer-on-prs): Your team wants an AI to comment on every pull request automatically before a human looks. *35 checks, 8 Must*
+- [AI-written change broke production](https://www.cheatgrid.com/checklists/ai-assisted-coding/ai-written-change-broke-production): A change written mostly by an assistant or agent caused a production bug or outage and you are working out how it got through. *44 checks, 9 Must*
+- [Running several coding agents in parallel](https://www.cheatgrid.com/checklists/ai-assisted-coding/running-several-coding-agents-in-parallel): You want two or more agents working on separate tasks at the same time instead of waiting on one. *39 checks, 9 Must*
+- [Connecting tools and servers to an agent](https://www.cheatgrid.com/checklists/ai-assisted-coding/connecting-tools-and-servers-to-an-agent): You want your coding agent to reach the issue tracker, database, browser, docs or another service through an added tool server. *38 checks, 9 Must*
+- [Running a coding agent in CI](https://www.cheatgrid.com/checklists/ai-assisted-coding/running-a-coding-agent-in-ci): You want an agent to run unattended in the pipeline: fixing issues, answering mentions or opening pull requests on its own. *43 checks, 9 Must*
+- [Setting up reusable agent commands and hooks](https://www.cheatgrid.com/checklists/ai-assisted-coding/setting-up-reusable-agent-commands-and-hooks): You notice you repeat the same instructions or checks by hand in every agent session. *44 checks, 9 Must*
+- [Choosing a model for a coding task](https://www.cheatgrid.com/checklists/ai-assisted-coding/choosing-a-model-for-a-coding-task): Your tool offers several models and you need to pick one for the task in front of you. *26 checks, 7 Must*
+- [Rolling out AI coding to a team](https://www.cheatgrid.com/checklists/ai-assisted-coding/rolling-out-ai-coding-to-a-team): Your team is adopting an AI assistant or agent and you are the one setting it up for everyone. *45 checks, 9 Must*
+- [Checking whether AI tools pay off](https://www.cheatgrid.com/checklists/ai-assisted-coding/checking-whether-ai-tools-pay-off): A tool renewal is coming and someone needs to know whether the AI tools actually help. *36 checks, 9 Must*
+- [Handling app secrets and API keys](https://www.cheatgrid.com/checklists/web-security-essentials/handling-app-secrets-and-api-keys) (from Web & Application Security)
+- [Triaging a failed CI test run](https://www.cheatgrid.com/checklists/qa-automation-engineer/triaging-a-failed-ci-test-run) (from QA Automation Engineer)
+- [Upgrading a library with an AI agent](https://www.cheatgrid.com/checklists/ai-assisted-coding/upgrading-a-library-with-an-ai-agent): A framework or library needs a major version bump and you want an agent to make the code changes. *38 checks, 9 Must*
+- [Too many AI pull requests to review](https://www.cheatgrid.com/checklists/ai-assisted-coding/too-many-ai-pull-requests-to-review): Pull requests arrive faster than people can read them, reviews are getting shallow, and the queue keeps growing. *45 checks, 9 Must*
+- [Agent acting on instructions hidden in content](https://www.cheatgrid.com/checklists/ai-assisted-coding/agent-acting-on-instructions-hidden-in-content): An agent did something odd after reading an issue, web page, dependency or tool output, and you suspect it followed text it read. *37 checks, 9 Must*
+- [Checking AI code for license problems](https://www.cheatgrid.com/checklists/ai-assisted-coding/checking-ai-code-for-license-problems): Your team or a customer asks whether generated code could carry someone else's license. *31 checks, 6 Must*
+- [Switching to a different AI coding tool](https://www.cheatgrid.com/checklists/ai-assisted-coding/switching-to-a-different-ai-coding-tool): You or your team are moving from one coding assistant or agent to another and want nothing to quietly stop working. *43 checks, 9 Must*
+- [Keeping your coding skills sharp with AI](https://www.cheatgrid.com/checklists/ai-assisted-coding/keeping-your-coding-skills-sharp-with-ai): You notice you reach for the assistant for everything and worry you could not do the work, or judge it, without it. *33 checks, 9 Must*
+- [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git) (from Full Stack Developer)
+- [Vetting a new open source dependency](https://www.cheatgrid.com/checklists/devsecops/vetting-a-new-open-source-dependency) (from DevSecOps)
+- [Cleaning up a secret pushed to git](https://www.cheatgrid.com/checklists/devsecops/cleaning-up-a-secret-pushed-to-git) (from DevSecOps)
 
 ### API Design
 
@@ -702,10 +1656,44 @@
 - [Choosing an API style for a service](https://www.cheatgrid.com/checklists/api-design/choosing-an-api-style-for-a-service): Starting a new API and deciding between REST, GraphQL and gRPC, or reconsidering one because clients keep fighting it. *39 checks, 8 Must*
 - [Sending webhooks from your API](https://www.cheatgrid.com/checklists/api-design/sending-webhooks-from-your-api): Letting your API's users get notified when something happens on your side, instead of polling you for changes. *43 checks, 9 Must*
 - [Security review before an API goes live](https://www.cheatgrid.com/checklists/api-design/security-review-before-an-api-goes-live): The last pass before a new API or a big new endpoint is opened to real users or partners. *43 checks, 9 Must*
+- [Putting an API behind a gateway](https://www.cheatgrid.com/checklists/api-design/putting-an-api-behind-a-gateway): You are adding a gateway in front of one or more services, or moving routing, auth or limits from the services into it. *45 checks, 9 Must*
 - [Building a test suite for an API](https://www.cheatgrid.com/checklists/api-design/building-a-test-suite-for-an-api): Setting up tests for a new API, or when bugs keep reaching clients that the current tests should have caught. *44 checks, 9 Must*
+- [Requests failing with 401 or 403](https://www.cheatgrid.com/checklists/api-design/requests-failing-with-401-or-403): A client that used to work, or a new one being wired up, keeps getting 401 or 403 even though the token looks right. *42 checks, 8 Must*
+- [Making write endpoints safe to retry](https://www.cheatgrid.com/checklists/api-design/making-write-endpoints-safe-to-retry): Building a create or payment endpoint that mobile apps, queues or gateways may call again after a timeout. *32 checks, 9 Must*
+- [Handling partial updates and concurrent edits](https://www.cheatgrid.com/checklists/api-design/handling-partial-updates-and-concurrent-edits): Adding an update endpoint for records several users, devices or services can change, or after someone's edit silently vanished. *45 checks, 7 Must*
+- [Long-running operations behind an API](https://www.cheatgrid.com/checklists/api-design/long-running-operations-behind-an-api): An endpoint has to start work that outlasts a normal request, such as an export, import, report or media processing. *44 checks, 9 Must*
+- [Adding authorization checks to API endpoints](https://www.cheatgrid.com/checklists/web-security-essentials/adding-authorization-checks-to-api-endpoints) (from Web & Application Security)
+- [Rate limiting a public endpoint](https://www.cheatgrid.com/checklists/web-security-essentials/rate-limiting-a-public-endpoint) (from Web & Application Security)
 - [Issuing and validating JWTs](https://www.cheatgrid.com/checklists/web-security-essentials/issuing-and-validating-jwts) (from Web & Application Security)
 - [Writing an API reference](https://www.cheatgrid.com/checklists/technical-writer/writing-an-api-reference) (from Technical Writer)
 - [Setting up contract tests between services](https://www.cheatgrid.com/checklists/software-architect/setting-up-contract-tests-between-services) (from Software Architect)
+- [Paginating and filtering a list endpoint](https://www.cheatgrid.com/checklists/api-design/paginating-and-filtering-a-list-endpoint): You are adding an endpoint that returns a collection which will grow, and clients need to page, filter and sort it. *44 checks, 9 Must*
+- [Designing error responses for an API](https://www.cheatgrid.com/checklists/api-design/designing-error-responses-for-an-api): You are deciding what your API returns when something fails, or clients keep asking what an error means and what to do. *38 checks, 9 Must*
+- [Retiring an old API version](https://www.cheatgrid.com/checklists/api-design/retiring-an-old-api-version): An old version or endpoint costs too much to keep, and you need clients off it without breaking someone who never read the notice. *40 checks, 9 Must*
+- [Issuing and rotating API keys](https://www.cheatgrid.com/checklists/api-design/issuing-and-rotating-api-keys): You are giving developers or partners keys to call your API, or a key has leaked and you need rotation to work. *42 checks, 9 Must*
+- [Setting up OAuth for your own API](https://www.cheatgrid.com/checklists/api-design/setting-up-oauth-for-your-own-api): You are letting third-party apps or other services call your API with tokens, and need to pick flows, scopes and token rules. *45 checks, 9 Must*
+- [Receiving webhooks from another service](https://www.cheatgrid.com/checklists/api-design/receiving-webhooks-from-another-service): You are building an endpoint that another system will call when something happens on their side, like a payment or a code push. *41 checks, 9 Must*
+- [GraphQL queries slow or overloading the server](https://www.cheatgrid.com/checklists/api-design/graphql-queries-slow-or-overloading-the-server): A GraphQL endpoint is slow, the database is flooded with small queries, or one client's query is dragging the server down. *42 checks, 9 Must*
+- [Opening an internal API to outside partners](https://www.cheatgrid.com/checklists/api-design/opening-an-internal-api-to-outside-partners): An API built for your own apps is about to be used by partners or customers, and internal shortcuts become public promises. *43 checks, 9 Must*
+- [Reviewing someone else's API design](https://www.cheatgrid.com/checklists/api-design/reviewing-someone-elses-api-design): A teammate shares an API spec or pull request for a new endpoint and asks you to review it before code is built on it. *44 checks, 7 Must*
+- [Caching API responses over HTTP](https://www.cheatgrid.com/checklists/api-design/caching-api-responses-over-http): Clients or a CDN should reuse responses instead of calling again, or you are adding cache headers to cut load and latency. *38 checks, 9 Must*
+- [Webhook deliveries failing or piling up](https://www.cheatgrid.com/checklists/api-design/webhook-deliveries-failing-or-piling-up): Customers say your webhooks arrive late or not at all, or the delivery queue keeps growing. *44 checks, 9 Must*
+- [Publishing client SDKs for an API](https://www.cheatgrid.com/checklists/api-design/publishing-client-sdks-for-an-api): Developers want a library in their language instead of raw HTTP calls, and you are generating or writing one. *45 checks, 8 Must*
+- [API endpoint suddenly slow](https://www.cheatgrid.com/checklists/backend-developer/api-endpoint-suddenly-slow) (from Backend Developer)
+- [API calls failing only in the browser](https://www.cheatgrid.com/checklists/full-stack-developer/api-calls-failing-only-in-the-browser) (from Full Stack Developer)
+- [Handling untrusted input in backend code](https://www.cheatgrid.com/checklists/web-security-essentials/handling-untrusted-input-in-backend-code) (from Web & Application Security)
+- [Formatting dates, money and IDs in APIs](https://www.cheatgrid.com/checklists/api-design/formatting-dates-money-and-ids-in-apis): You are adding fields that carry a time, an amount of money, an identifier or a fixed set of values to a request or response. *43 checks, 8 Must*
+- [Clients broke after an API release](https://www.cheatgrid.com/checklists/api-design/clients-broke-after-an-api-release): Right after a deploy, a client team, partner or mobile user reports failures, and you believed the change was backward compatible. *41 checks, 9 Must*
+- [Calls failing between services over gRPC](https://www.cheatgrid.com/checklists/api-design/grpc-calls-failing-between-services): Calls between services start returning UNAVAILABLE, DEADLINE_EXCEEDED or RESOURCE_EXHAUSTED, or one server takes all the traffic while others sit idle. *44 checks, 9 Must*
+- [One client overloading or abusing your API](https://www.cheatgrid.com/checklists/api-design/one-client-overloading-or-abusing-your-api): Traffic, errors or cost jump and most of it traces back to one key, one partner, or a pattern of calls you never designed for. *39 checks, 8 Must*
+- [Composing one GraphQL API from many services](https://www.cheatgrid.com/checklists/api-design/composing-one-graphql-api-from-many-services): Several teams own parts of the data and you are adding or changing a service that contributes types to one shared graph. *36 checks, 9 Must*
+- [Streaming responses from an API](https://www.cheatgrid.com/checklists/api-design/streaming-responses-from-an-api): An endpoint needs to send results as they are produced, such as generated text, progress or live events, instead of one final response. *45 checks, 8 Must*
+- [Authenticating calls between your services](https://www.cheatgrid.com/checklists/web-security-essentials/authenticating-calls-between-your-services) (from Web & Application Security)
+- [Setting a CORS policy for an API](https://www.cheatgrid.com/checklists/web-security-essentials/setting-a-cors-policy-for-an-api) (from Web & Application Security)
+- [API responses leaking sensitive fields](https://www.cheatgrid.com/checklists/web-security-essentials/api-responses-leaking-sensitive-fields) (from Web & Application Security)
+- [Requests failing with 502 or 504](https://www.cheatgrid.com/checklists/backend-developer/requests-failing-with-502-or-504) (from Backend Developer)
+- [Running a load test before release](https://www.cheatgrid.com/checklists/qa-automation-engineer/running-a-load-test-before-release) (from QA Automation Engineer)
+- [Keeping tenant data apart](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tenant-data-apart) (from Web & Application Security)
 
 ### Building AI Agents
 
@@ -718,9 +1706,41 @@
 - [Building a tool server for agents](https://www.cheatgrid.com/checklists/ai-agents-builder/building-a-tool-server-for-agents): Exposing an internal API, database or service so any agent or AI client can call it over MCP. *43 checks, 9 Must*
 - [Building an eval suite for an agent](https://www.cheatgrid.com/checklists/ai-agents-builder/building-an-eval-suite-for-an-agent): Before shipping an agent, or when changes keep breaking things nobody notices until users complain. *43 checks, 9 Must*
 - [Tracing and monitoring agents in production](https://www.cheatgrid.com/checklists/ai-agents-builder/tracing-and-monitoring-agents-in-production): Before or right after an agent goes live, when you need to see what each run did and spot trouble across runs. *44 checks, 9 Must*
+- [Putting guardrails on an agent's actions](https://www.cheatgrid.com/checklists/ai-agents-builder/putting-guardrails-on-an-agents-actions): An agent is about to get write access, outside users or untrusted content, and you decide what it may do. *44 checks, 7 Must*
+- [Agent stuck looping or never finishing](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-stuck-looping-or-never-finishing): Runs hit the step limit, repeat the same tool call, or keep going long after the task looked done. *45 checks, 9 Must*
+- [Agent did the wrong thing](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-did-the-wrong-thing): A user, reviewer or alert reports a bad answer or a wrong action, and you need the cause and a fix. *36 checks, 8 Must*
+- [Agent too slow to respond](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-too-slow-to-respond): Users wait too long, requests time out, or runs that took seconds now take minutes. *43 checks, 8 Must*
+- [Changing an agent's system prompt](https://www.cheatgrid.com/checklists/ai-agents-builder/changing-an-agents-system-prompt): Before editing the agent's instructions, rules or examples, and again when deciding whether the new version is really better than the old. *42 checks, 9 Must*
+- [Changing the model behind an agent](https://www.cheatgrid.com/checklists/ai-agents-builder/changing-the-model-behind-an-agent): A new model is out or the current one is being retired, and the agent has to move to it. *44 checks, 9 Must*
 - [Hardening an LLM feature against prompt injection](https://www.cheatgrid.com/checklists/ai-engineer/hardening-against-prompt-injection) (from AI Engineer (LLM Applications))
 - [LLM bill climbing faster than usage](https://www.cheatgrid.com/checklists/ai-engineer/llm-bill-climbing-faster-than-usage) (from AI Engineer (LLM Applications))
 - [Getting reliable structured output from a model](https://www.cheatgrid.com/checklists/ai-engineer/getting-reliable-structured-output) (from AI Engineer (LLM Applications))
+- [Plugging existing tool servers into an agent](https://www.cheatgrid.com/checklists/ai-agents-builder/plugging-existing-tool-servers-into-an-agent): You are adding a ready-made or vendor tool server to an agent, instead of writing the tools yourself. *40 checks, 9 Must*
+- [Building a browser or computer-use agent](https://www.cheatgrid.com/checklists/ai-agents-builder/building-a-browser-or-computer-use-agent): Starting an agent that has to click through websites or desktop apps because no API covers the job. *45 checks, 9 Must*
+- [Letting an agent run code it writes](https://www.cheatgrid.com/checklists/ai-agents-builder/letting-an-agent-run-code-it-writes): Giving an agent a code execution tool for data analysis, calculations or scripting a task fixed tools cannot do. *45 checks, 9 Must*
+- [Deploying an agent as a service](https://www.cheatgrid.com/checklists/ai-agents-builder/deploying-an-agent-as-a-service): Moving an agent off a laptop or notebook so an app, a team or other agents can call it. *44 checks, 9 Must*
+- [Letting an agent act for a user](https://www.cheatgrid.com/checklists/ai-agents-builder/letting-an-agent-act-for-a-user): The agent needs to read or change things in a user's own accounts, like their mail, calendar or files. *45 checks, 9 Must*
+- [Showing an agent's work to users](https://www.cheatgrid.com/checklists/ai-agents-builder/showing-an-agents-work-to-users): Building the screen or chat where people watch an agent work, step in, approve or stop it. *45 checks, 9 Must*
+- [Running an agent unattended on triggers](https://www.cheatgrid.com/checklists/ai-agents-builder/running-an-agent-unattended-on-triggers): You set an agent to start by itself from a schedule, a webhook, a new ticket or an incoming email, with nobody watching. *39 checks, 9 Must*
+- [Launch review for a new agent](https://www.cheatgrid.com/checklists/ai-agents-builder/launch-review-for-a-new-agent): The week before an agent first faces real users or real systems, when someone has to sign off. *45 checks, 8 Must*
+- [Agent took a harmful action in production](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-took-a-harmful-action-in-production): The agent sent, deleted, bought or changed something real that it should not have, and people noticed. *43 checks, 9 Must*
+- [Agent giving different results each run](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-giving-different-results-each-run): The same input passes once and fails the next time, so tests flake and users get inconsistent answers. *42 checks, 7 Must*
+- [Scaling an agent to many users](https://www.cheatgrid.com/checklists/ai-agents-builder/scaling-an-agent-to-many-users): Usage grows past a handful of testers and the agent now runs many sessions at the same time. *44 checks, 9 Must*
+- [Handling personal data in an agent](https://www.cheatgrid.com/checklists/ai-agents-builder/handling-personal-data-in-an-agent): An agent will read customer or employee details through its tools, its memory or the conversation itself. *44 checks, 9 Must*
+- [Writing a blameless postmortem](https://www.cheatgrid.com/checklists/site-reliability-engineer/writing-a-blameless-postmortem) (from Site Reliability Engineer)
+- [Handling app secrets and API keys](https://www.cheatgrid.com/checklists/web-security-essentials/handling-app-secrets-and-api-keys) (from Web & Application Security)
+- [Calling an outside API from your service](https://www.cheatgrid.com/checklists/backend-developer/calling-an-outside-api-from-your-service) (from Backend Developer)
+- [Adding a human approval step](https://www.cheatgrid.com/checklists/ai-agents-builder/adding-a-human-approval-step): Building an agent whose risky or costly steps must pause until a person approves, edits or rejects them. *44 checks, 9 Must*
+- [Agent skipping or misusing its tools](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-skipping-or-misusing-its-tools): The agent answers from its own head instead of calling a tool, picks the wrong tool, or sends arguments that fail. *45 checks, 9 Must*
+- [Agent running out of context window](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-running-out-of-context-window): A long agent run fails with a context length error, or gets confused late in the run after many tool calls. *40 checks, 9 Must*
+- [Multi-agent team stuck or duplicating work](https://www.cheatgrid.com/checklists/ai-agents-builder/multi-agent-team-stuck-or-duplicating-work): A crew or group of agents repeats each other's work, loses details at handoffs, or keeps passing the task around. *39 checks, 8 Must*
+- [Agent remembering wrong or stale facts](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-remembering-wrong-or-stale-facts): The agent repeats an outdated fact, mixes up users, or acts on something it remembered that was never true. *44 checks, 9 Must*
+- [LLM feature quality suddenly dropped](https://www.cheatgrid.com/checklists/ai-engineer/llm-feature-quality-suddenly-dropped) (from AI Engineer (LLM Applications))
+- [LLM calls failing or timing out](https://www.cheatgrid.com/checklists/ai-engineer/llm-calls-failing-or-timing-out) (from AI Engineer (LLM Applications))
+- [Reviewing LLM traces for failure patterns](https://www.cheatgrid.com/checklists/ai-engineer/reviewing-llm-traces-for-failure-patterns) (from AI Engineer (LLM Applications))
+- [Grading outputs with an LLM judge](https://www.cheatgrid.com/checklists/ai-engineer/grading-outputs-with-an-llm-judge) (from AI Engineer (LLM Applications))
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [Making write endpoints safe to retry](https://www.cheatgrid.com/checklists/api-design/making-write-endpoints-safe-to-retry) (from API Design)
 
 ### Business Analytics: Excel to Power BI
 
@@ -731,6 +1751,7 @@
 - [Writing commentary for a monthly report](https://www.cheatgrid.com/checklists/excel-to-power-bi/writing-commentary-for-a-monthly-report): When a monthly dashboard goes to managers and needs a few lines saying what changed and why. *39 checks, 9 Must*
 - [Report refresh failing after publishing](https://www.cheatgrid.com/checklists/excel-to-power-bi/report-refresh-failing-after-publishing): When a report refreshes fine on your computer but the scheduled refresh online fails, or data quietly stops updating. *30 checks, 8 Must*
 - [Report file growing too large](https://www.cheatgrid.com/checklists/excel-to-power-bi/report-file-growing-too-large): When the report file gets large, slow to save or refresh, or nears the size the service allows. *35 checks, 8 Must*
+- [Handing over a report you built](https://www.cheatgrid.com/checklists/excel-to-power-bi/handing-over-a-report-you-built): When you change jobs, go on leave, or a report you built becomes something a whole team depends on. *35 checks, 9 Must*
 - [Designing a star schema for reporting](https://www.cheatgrid.com/checklists/business-intelligence-analyst/designing-a-star-schema-for-reporting) (from BI Analyst)
 - [Designing a KPI dashboard](https://www.cheatgrid.com/checklists/business-intelligence-analyst/designing-a-kpi-dashboard) (from BI Analyst)
 - [Report numbers not matching the source](https://www.cheatgrid.com/checklists/business-intelligence-analyst/report-numbers-not-matching-the-source) (from BI Analyst)
@@ -747,6 +1768,36 @@
 - [Setting up row-level security on a model](https://www.cheatgrid.com/checklists/business-intelligence-analyst/setting-up-row-level-security-on-a-model) (from BI Analyst)
 - [Changing a model other reports depend on](https://www.cheatgrid.com/checklists/business-intelligence-analyst/changing-a-model-other-reports-depend-on) (from BI Analyst)
 - [Building a spreadsheet others will reuse](https://www.cheatgrid.com/checklists/data-analyst/building-a-spreadsheet-others-will-reuse) (from Data Analyst)
+- [Drowning in ad hoc data requests](https://www.cheatgrid.com/checklists/data-analyst/drowning-in-ad-hoc-data-requests) (from Data Analyst)
+- [Lookup returning errors or wrong matches](https://www.cheatgrid.com/checklists/excel-to-power-bi/lookup-returning-errors-or-wrong-matches): A lookup formula shows #N/A for values you can see in the other table, or quietly brings back the wrong row. *39 checks, 9 Must*
+- [Analyzing a Power BI model in Excel](https://www.cheatgrid.com/checklists/excel-to-power-bi/analyzing-a-published-model-from-a-spreadsheet): You or a colleague want to pivot a published dataset inside a workbook instead of exporting tables or rebuilding the logic. *37 checks, 9 Must*
+- [Loading a folder of monthly files](https://www.cheatgrid.com/checklists/excel-to-power-bi/loading-a-folder-of-monthly-files): You get a new export every month and want the report to pick up each file dropped into a folder without rebuilding queries. *36 checks, 9 Must*
+- [Loading data from a formatted spreadsheet](https://www.cheatgrid.com/checklists/excel-to-power-bi/loading-data-from-a-formatted-spreadsheet): The data you need lives in a hand-made workbook with merged headers, months across columns and subtotal rows, not a clean export. *39 checks, 9 Must*
+- [Query breaking after the source changed](https://www.cheatgrid.com/checklists/excel-to-power-bi/query-breaking-after-the-source-changed): Loading or refreshing stops with a column not found or data type error after someone changed the source file or export. *38 checks, 7 Must*
+- [Building a date table for a model](https://www.cheatgrid.com/checklists/excel-to-power-bi/building-a-date-table-for-a-model): Starting a model that needs month, quarter or year views and time measures like year to date or prior year. *37 checks, 8 Must*
+- [Blank category showing up in visuals](https://www.cheatgrid.com/checklists/excel-to-power-bi/blank-category-showing-up-in-visuals): A chart or table shows a (Blank) row or bar holding part of the total, and nobody knows what sits in it. *36 checks, 7 Must*
+- [Writing a measure that changes the filters](https://www.cheatgrid.com/checklists/excel-to-power-bi/writing-a-measure-that-changes-the-filters): You need percent of total, a fixed comparison or a figure that ignores a slicer, and a simple sum no longer does it. *37 checks, 6 Must*
+- [Making a report page accessible](https://www.cheatgrid.com/checklists/excel-to-power-bi/making-a-report-page-accessible): A report is about to go out to a wide audience that may include screen reader users or colour-blind readers. *37 checks, 6 Must*
+- [Users exporting everything to spreadsheets](https://www.cheatgrid.com/checklists/excel-to-power-bi/users-exporting-everything-to-spreadsheets): Usage data or colleagues show people exporting your report's tables every week and rebuilding their own numbers in a spreadsheet. *31 checks, 7 Must*
+- [Comparing budget against actuals](https://www.cheatgrid.com/checklists/excel-to-power-bi/comparing-budget-against-actuals): Finance or a manager wants plan and actual side by side with variances, and the budget arrives in a different shape from the actuals. *37 checks, 9 Must*
+- [Measure showing wrong totals or subtotals](https://www.cheatgrid.com/checklists/business-intelligence-analyst/measure-showing-wrong-totals-or-subtotals) (from BI Analyst)
+- [Building time comparison measures](https://www.cheatgrid.com/checklists/business-intelligence-analyst/building-time-comparison-measures) (from BI Analyst)
+- [Setting KPI targets and thresholds](https://www.cheatgrid.com/checklists/business-intelligence-analyst/setting-kpi-targets-and-thresholds) (from BI Analyst)
+- [Dashboard nobody uses or acts on](https://www.cheatgrid.com/checklists/business-intelligence-analyst/dashboard-nobody-uses-or-acts-on) (from BI Analyst)
+- [Setting up a recurring report](https://www.cheatgrid.com/checklists/data-analyst/setting-up-a-recurring-report) (from Data Analyst)
+- [Sharing data that holds personal details](https://www.cheatgrid.com/checklists/data-analyst/sharing-data-that-holds-personal-details) (from Data Analyst)
+- [Specifying a new report or dashboard](https://www.cheatgrid.com/checklists/business-analysis/specifying-a-new-report-or-dashboard) (from Business Analyst Essentials)
+- [Building a pivot table report](https://www.cheatgrid.com/checklists/excel-to-power-bi/building-a-pivot-table-report): You are starting a summary of a data table in a workbook for a monthly pack, a quick breakdown, or a manager's question. *43 checks, 8 Must*
+- [Building a data model inside a workbook](https://www.cheatgrid.com/checklists/excel-to-power-bi/building-a-data-model-inside-a-workbook): Your workbook has outgrown one big sheet of lookups and you want related tables and measures without leaving the spreadsheet. *45 checks, 9 Must*
+- [Dates and numbers importing incorrectly](https://www.cheatgrid.com/checklists/excel-to-power-bi/dates-and-numbers-importing-incorrectly): Freshly loaded data shows days and months swapped, numbers stored as text, values off by a factor, or rows turned into errors. *37 checks, 8 Must*
+- [Adding a fact table to a model](https://www.cheatgrid.com/checklists/excel-to-power-bi/adding-a-fact-table-to-a-model): A working model needs a new set of numbers, like targets, headcount or web visits, shown next to the dimensions it already has. *41 checks, 7 Must*
+- [Slicer not filtering a visual](https://www.cheatgrid.com/checklists/excel-to-power-bi/slicer-not-filtering-a-visual): A reader picks a slicer value or clicks a chart and one visual keeps the same number, or shows the same value on every row. *35 checks, 8 Must*
+- [Showing the top items in a visual](https://www.cheatgrid.com/checklists/excel-to-power-bi/showing-the-top-items-in-a-visual): Someone asks for the top ten customers, products or reps on a chart or table, often with the rest grouped as Other. *37 checks, 9 Must*
+- [Setting up report navigation and drill-through](https://www.cheatgrid.com/checklists/excel-to-power-bi/setting-up-report-navigation-and-drill-through): A report has grown past one page and readers need to move between overview and detail without getting lost or losing their filters. *39 checks, 9 Must*
+- [Setting up a report theme and style](https://www.cheatgrid.com/checklists/excel-to-power-bi/setting-up-a-report-theme-and-style): Starting a new report, or tidying one that looks like several people built it, before others see it. *43 checks, 6 Must*
+- [Your numbers disagree with another team's](https://www.cheatgrid.com/checklists/data-scientist/your-numbers-disagree-with-another-teams) (from Data Scientist)
+- [Analysing a spreadsheet with AI](https://www.cheatgrid.com/checklists/prompt-engineering/analysing-a-spreadsheet-with-ai) (from Prompt Engineering & Everyday AI)
+- [Analysing survey responses](https://www.cheatgrid.com/checklists/data-analyst/analysing-survey-responses) (from Data Analyst)
 
 ### Communicating with Impact
 
@@ -761,6 +1812,18 @@
 - [Email and chat eating your day](https://www.cheatgrid.com/checklists/personal-productivity/email-and-chat-eating-your-day) (from Personal Productivity & Deep Work)
 - [Having a difficult conversation at work](https://www.cheatgrid.com/checklists/negotiation-and-influence/having-a-difficult-conversation-at-work) (from Negotiation & Influence)
 - [Saying no to a request at work](https://www.cheatgrid.com/checklists/negotiation-and-influence/saying-no-to-a-request-at-work) (from Negotiation & Influence)
+- [Getting ready for a stressful event](https://www.cheatgrid.com/checklists/mindfulness-and-stress/getting-ready-for-a-stressful-event) (from Mindfulness & Stress Mastery)
+- [Briefing senior leaders for a decision](https://www.cheatgrid.com/checklists/effective-communication/briefing-senior-leaders-for-a-decision): You have a short slot with senior leaders and need a decision, approval or their attention on something you own. *42 checks, 9 Must*
+- [Explaining a complex topic to non-experts](https://www.cheatgrid.com/checklists/effective-communication/explaining-a-complex-topic-to-non-experts): You need someone outside your field, a client, a manager or another team, to understand something technical well enough to act on it. *32 checks, 8 Must*
+- [Using a story to make a point](https://www.cheatgrid.com/checklists/effective-communication/using-a-story-to-make-a-point): You want a point to stick in a talk, pitch, update or interview, and facts alone are not landing. *40 checks, 9 Must*
+- [Disagreeing with someone more senior](https://www.cheatgrid.com/checklists/effective-communication/disagreeing-with-someone-more-senior): A manager or senior colleague is heading toward a decision you think is wrong, and you need to say so without it costing you. *34 checks, 7 Must*
+- [Responding to criticism of your work](https://www.cheatgrid.com/checklists/effective-communication/responding-to-criticism-of-your-work): Someone has just criticized your work or behavior, in a review, a meeting or a message, and you need to respond well. *40 checks, 8 Must*
+- [Message read the wrong way](https://www.cheatgrid.com/checklists/effective-communication/message-read-the-wrong-way): Someone reacted to your email or chat message as rude, cold, angry or confusing when you did not mean it that way. *38 checks, 8 Must*
+- [Coming across differently than you mean](https://www.cheatgrid.com/checklists/effective-communication/coming-across-differently-than-you-mean): Feedback says you seem cold, aggressive, nervous, arrogant or lacking presence, and that is not how you feel or intend. *45 checks, 7 Must*
+- [Breaking bad news at work](https://www.cheatgrid.com/checklists/effective-communication/breaking-bad-news-at-work): You must tell a manager, client or team something they will not like: a slip, a mistake, a cut or a refusal. *37 checks, 8 Must*
+- [Ongoing friction with a coworker](https://www.cheatgrid.com/checklists/effective-communication/ongoing-friction-with-a-coworker): Working with one colleague keeps feeling tense, with short replies, small clashes and avoidance, and though nothing has blown up it is wearing you down. *44 checks, 9 Must*
+- [Managing up to your own manager](https://www.cheatgrid.com/checklists/first-time-manager/managing-up-to-your-own-manager) (from First-Time Manager)
+- [Calming down fast when stress spikes](https://www.cheatgrid.com/checklists/mindfulness-and-stress/calming-down-fast-when-stress-spikes) (from Mindfulness & Stress Mastery)
 
 ### Computer Science Fundamentals
 
@@ -773,13 +1836,44 @@
 - [Using a lock across several machines](https://www.cheatgrid.com/checklists/computer-science-fundamentals/using-a-lock-across-several-machines): Only one worker in a cluster should do a job at a time, and you are reaching for a distributed lock or leader election. *42 checks, 7 Must*
 - [Code getting slow as data grows](https://www.cheatgrid.com/checklists/computer-science-fundamentals/code-getting-slow-as-data-grows): A function, script or job that was fine on test data now takes minutes or hours on real input. *42 checks, 9 Must*
 - [Program memory keeps growing](https://www.cheatgrid.com/checklists/computer-science-fundamentals/program-memory-keeps-growing): A process uses more memory every hour, gets killed for running out, or a dashboard shows memory climbing with no sign of leveling off. *38 checks, 9 Must*
+- [Data changing when nobody touched it](https://www.cheatgrid.com/checklists/computer-science-fundamentals/data-changing-when-nobody-touched-it): A list, object or array changes value somewhere you never wrote to it, or a change in one place shows up in another. *31 checks, 6 Must*
+- [Program hanging and never finishing](https://www.cheatgrid.com/checklists/computer-science-fundamentals/program-hanging-and-never-finishing): A program, test or job stops making progress with no error, and you have to work out what it is waiting on. *42 checks, 8 Must*
+- [Connection refused or timing out](https://www.cheatgrid.com/checklists/computer-science-fundamentals/connection-refused-or-timing-out): Your program cannot reach a server, database or another container, and you get refused, timeout or reset errors. *39 checks, 9 Must*
+- [Text showing garbled or broken characters](https://www.cheatgrid.com/checklists/computer-science-fundamentals/text-showing-garbled-characters): Accented letters, emoji or non-Latin text show up as odd symbols or question marks somewhere between input and screen. *35 checks, 8 Must*
 - [Handling concurrent updates to the same data](https://www.cheatgrid.com/checklists/sql-and-databases/handling-concurrent-updates-to-the-same-data) (from SQL & Relational Databases)
 - [Queries stuck waiting on locks](https://www.cheatgrid.com/checklists/sql-and-databases/queries-stuck-waiting-on-locks) (from SQL & Relational Databases)
 - [Designing a new database schema](https://www.cheatgrid.com/checklists/sql-and-databases/designing-a-new-database-schema) (from SQL & Relational Databases)
+- [Choosing a data store for a system](https://www.cheatgrid.com/checklists/software-architect/choosing-a-data-store-for-a-system) (from Software Architect)
 - [Keeping data consistent across services](https://www.cheatgrid.com/checklists/system-design/keeping-data-consistent-across-services) (from System Design)
 - [Making service calls fail safely](https://www.cheatgrid.com/checklists/system-design/making-service-calls-fail-safely) (from System Design)
 - [Setting up database replication and failover](https://www.cheatgrid.com/checklists/system-design/setting-up-database-replication-and-failover) (from System Design)
 - [Reads missing a write that just succeeded](https://www.cheatgrid.com/checklists/mongodb-and-nosql/reads-missing-a-write-that-just-succeeded) (from MongoDB & NoSQL Databases)
+- [Benchmarking a piece of code](https://www.cheatgrid.com/checklists/computer-science-fundamentals/benchmarking-a-piece-of-code): You want proof that a change made code faster, or need to pick between two versions, before trusting any timing number. *44 checks, 9 Must*
+- [Writing files without losing data](https://www.cheatgrid.com/checklists/computer-science-fundamentals/writing-files-without-losing-data): Your program saves files, settings or its own local data, and a crash, a full disk or a second writer must not break them. *36 checks, 8 Must*
+- [Choosing a data serialization format](https://www.cheatgrid.com/checklists/computer-science-fundamentals/choosing-a-serialization-format): Two programs need to exchange or store structured data and you must pick how it is encoded and how it can change. *42 checks, 9 Must*
+- [Generating unique IDs for records](https://www.cheatgrid.com/checklists/computer-science-fundamentals/generating-unique-ids-for-records): You are adding a new kind of record, file, event or link and need an identifier that never clashes wherever it travels. *39 checks, 7 Must*
+- [Program crashing without a useful error](https://www.cheatgrid.com/checklists/computer-science-fundamentals/program-crashing-without-a-useful-error): The program just stops: killed, segmentation fault, or an exit code, and nothing in the logs explains why. *43 checks, 8 Must*
+- [Network calls slower than they should be](https://www.cheatgrid.com/checklists/computer-science-fundamentals/network-calls-slower-than-they-should-be): Calls to another service or database take far longer than the work behind them, and the time is not spent in your code. *44 checks, 9 Must*
+- [Calculations giving slightly wrong numbers](https://www.cheatgrid.com/checklists/computer-science-fundamentals/calculations-giving-slightly-wrong-numbers): A total is off by a cent, values that look equal fail a comparison, or a counter suddenly turns negative. *43 checks, 8 Must*
+- [Times and dates coming out wrong](https://www.cheatgrid.com/checklists/computer-science-fundamentals/times-and-dates-coming-out-wrong): A timestamp is off by hours, events appear out of order, or something breaks around midnight, month end or a clock change. *42 checks, 8 Must*
+- [Working out a solution's Big O](https://www.cheatgrid.com/checklists/dsa-coding-interview/working-out-a-solutions-big-o) (from Data Structures, Algorithms & Interviews)
+- [Caching database reads](https://www.cheatgrid.com/checklists/system-design/caching-database-reads) (from System Design)
+- [Adding a message queue between services](https://www.cheatgrid.com/checklists/system-design/adding-a-message-queue-between-services) (from System Design)
+- [Making write endpoints safe to retry](https://www.cheatgrid.com/checklists/api-design/making-write-endpoints-safe-to-retry) (from API Design)
+- [Profiling a slow program](https://www.cheatgrid.com/checklists/computer-science-fundamentals/profiling-a-slow-program): A program, job or request is slower than expected and you need to find where the time really goes before changing code. *41 checks, 9 Must*
+- [Processing data too big for memory](https://www.cheatgrid.com/checklists/computer-science-fundamentals/processing-data-too-big-for-memory): A file, export or query result is larger than the machine's memory, or loading it whole has already crashed the program. *38 checks, 9 Must*
+- [App freezing while one task runs](https://www.cheatgrid.com/checklists/computer-science-fundamentals/app-freezing-while-one-task-runs): In an async or event-loop program, everything stalls (other requests, the UI, timers) while one slow operation runs. *33 checks, 7 Must*
+- [Running an external command from code](https://www.cheatgrid.com/checklists/computer-science-fundamentals/running-an-external-command-from-code): Your program needs to start another program, such as a converter, a command-line tool or a script, and use its output or exit status. *42 checks, 8 Must*
+- [Integers overflowing or wrapping around](https://www.cheatgrid.com/checklists/computer-science-fundamentals/integers-overflowing-or-wrapping-around): A counter, ID, size or sum suddenly turns negative, wraps to a small number or changes after passing through another system. *45 checks, 9 Must*
+- [Sorting and comparing records](https://www.cheatgrid.com/checklists/computer-science-fundamentals/sorting-and-comparing-records): You need records in a correct, repeatable order for a list, a report, a merge or deduplication, or you are writing your own comparison. *35 checks, 9 Must*
+- [Choosing a hash for the job](https://www.cheatgrid.com/checklists/computer-science-fundamentals/choosing-a-hash-for-the-job): You need a fingerprint of data: a map key, a cache key, a checksum, a dedup key, a bucket or shard assignment, or a token. *34 checks, 9 Must*
+- [Parsing text into structured data](https://www.cheatgrid.com/checklists/computer-science-fundamentals/parsing-text-into-structured-data): You need to turn text from a file, a command's output, a log line or a small custom format into values your code can use. *42 checks, 9 Must*
+- [Choosing consistency for replicated data](https://www.cheatgrid.com/checklists/system-design/choosing-consistency-for-replicated-data) (from System Design)
+- [Failover losing writes or splitting brain](https://www.cheatgrid.com/checklists/system-design/failover-losing-writes-or-splitting-brain) (from System Design)
+- [Wrapping work in a database transaction](https://www.cheatgrid.com/checklists/backend-developer/wrapping-work-in-a-database-transaction) (from Backend Developer)
+- [Query returning wrong or duplicate rows](https://www.cheatgrid.com/checklists/sql-and-databases/query-returning-wrong-or-duplicate-rows) (from SQL & Relational Databases)
+- [Designing a document schema](https://www.cheatgrid.com/checklists/mongodb-and-nosql/designing-a-document-schema) (from MongoDB & NoSQL Databases)
+- [Process stuck or won't die](https://www.cheatgrid.com/checklists/linux-command-line/process-stuck-or-wont-die) (from Linux & the Command Line)
 
 ### Containers: Docker to Kubernetes
 
@@ -790,14 +1884,41 @@
 - [Running a stateful app on the cluster](https://www.cheatgrid.com/checklists/docker-and-kubernetes/running-a-stateful-app-on-the-cluster): Putting a database, queue or anything that keeps data on disk into the cluster, or reviewing one already there. *45 checks, 9 Must*
 - [Exposing an app outside the cluster](https://www.cheatgrid.com/checklists/docker-and-kubernetes/exposing-an-app-outside-the-cluster): Making a service reachable from the internet or the company network: picking how traffic enters, setting up hostnames, TLS and routing. *44 checks, 9 Must*
 - [Packaging an app as a reusable chart](https://www.cheatgrid.com/checklists/docker-and-kubernetes/packaging-an-app-as-a-reusable-chart): Turning a service's manifests into a chart installed across environments, or tidying a chart that grew by copy and paste. *45 checks, 9 Must*
+- [Hardening a workload's security settings](https://www.cheatgrid.com/checklists/docker-and-kubernetes/hardening-a-workloads-security-settings): Locking down a service before it goes live, or when a scan, audit or new cluster policy rejects its pods. *45 checks, 9 Must*
+- [Setting up cluster metrics and logs](https://www.cheatgrid.com/checklists/docker-and-kubernetes/setting-up-cluster-metrics-and-logs): Bringing a cluster from no visibility to metrics, dashboards and logs, or reworking a monitoring stack that misses problems. *45 checks, 9 Must*
+- [Pod stuck pending or not starting](https://www.cheatgrid.com/checklists/docker-and-kubernetes/pod-stuck-pending-or-not-starting): A pod sits in Pending, ContainerCreating or ImagePullBackOff and never reaches running after a deploy or a scale-up. *44 checks, 9 Must*
+- [Traffic not reaching a pod](https://www.cheatgrid.com/checklists/docker-and-kubernetes/traffic-not-reaching-a-pod): Requests to a service time out, get refused or return 502 or 503, though the pods look healthy. *44 checks, 9 Must*
+- [App slow or throttled in the cluster](https://www.cheatgrid.com/checklists/docker-and-kubernetes/app-slow-or-throttled-in-the-cluster): Latency is worse in the cluster than on a laptop or old servers, or spikes come and go with no clear cause. *45 checks, 7 Must*
 - [Upgrading a production cluster](https://www.cheatgrid.com/checklists/platform-engineer/upgrading-a-production-cluster) (from Platform Engineer)
 - [Laying out GitOps repos and environments](https://www.cheatgrid.com/checklists/platform-engineer/laying-out-gitops-repos-and-environments) (from Platform Engineer)
 - [Delivering secrets to workloads from a vault](https://www.cheatgrid.com/checklists/platform-engineer/delivering-secrets-to-workloads-from-a-vault) (from Platform Engineer)
 - [Rolling out a new cluster policy](https://www.cheatgrid.com/checklists/platform-engineer/rolling-out-a-new-cluster-policy) (from Platform Engineer)
+- [Patching a vulnerability across every image](https://www.cheatgrid.com/checklists/platform-engineer/patching-a-vulnerability-across-every-image) (from Platform Engineer)
 - [Deploying an API without downtime](https://www.cheatgrid.com/checklists/backend-developer/deploying-an-api-without-downtime) (from Backend Developer)
 - [Setting up alerts that page on-call](https://www.cheatgrid.com/checklists/site-reliability-engineer/setting-up-alerts-that-page-on-call) (from Site Reliability Engineer)
+- [Metrics and log volume exploding](https://www.cheatgrid.com/checklists/site-reliability-engineer/metrics-and-log-volume-exploding) (from Site Reliability Engineer)
 - [Container keeps crashing or restarting](https://www.cheatgrid.com/checklists/devops-engineer/container-keeps-crashing-or-restarting) (from DevOps Engineer)
 - [Deploying an app to a cluster](https://www.cheatgrid.com/checklists/devops-engineer/deploying-an-app-to-a-cluster) (from DevOps Engineer)
+- [Setting up health checks for a workload](https://www.cheatgrid.com/checklists/docker-and-kubernetes/setting-up-health-checks-for-a-workload): When a new workload goes onto the cluster, or requests drop during deploys and restarts point at missing or wrong health checks. *33 checks, 9 Must*
+- [Autoscaling a workload](https://www.cheatgrid.com/checklists/docker-and-kubernetes/autoscaling-a-workload): When traffic swings through the day or a launch is coming, and a fixed replica count either wastes money or falls over. *43 checks, 9 Must*
+- [Restricting traffic between pods](https://www.cheatgrid.com/checklists/docker-and-kubernetes/restricting-traffic-between-pods): When a security review asks which workloads can talk to each other, or a new service or namespace joins a shared cluster. *35 checks, 9 Must*
+- [Granting people and apps cluster access](https://www.cheatgrid.com/checklists/docker-and-kubernetes/granting-people-and-apps-cluster-access): When a new teammate, pipeline or workload needs to read or change things on the cluster, or an access review asks who can. *40 checks, 9 Must*
+- [Running scheduled jobs on the cluster](https://www.cheatgrid.com/checklists/docker-and-kubernetes/running-scheduled-jobs-on-the-cluster): When a script, migration or nightly task has to run on the cluster once or on a schedule instead of as a service. *39 checks, 9 Must*
+- [Chart upgrade failing or stuck](https://www.cheatgrid.com/checklists/docker-and-kubernetes/chart-upgrade-failing-or-stuck): When a release upgrade errors, hangs, or reports success while the running app did not change. *45 checks, 6 Must*
+- [Pods getting evicted from nodes](https://www.cheatgrid.com/checklists/docker-and-kubernetes/pods-getting-evicted-from-nodes): When pods show as evicted, vanish during busy hours, or nodes report memory or disk pressure. *41 checks, 6 Must*
+- [Image builds slow or images bloated](https://www.cheatgrid.com/checklists/docker-and-kubernetes/image-builds-slow-or-images-bloated): When CI image builds take too long, every build reinstalls dependencies, or pulling a big image slows deploys. *38 checks, 9 Must*
+- [Rolling back a bad release](https://www.cheatgrid.com/checklists/devops-engineer/rolling-back-a-bad-release) (from DevOps Engineer)
+- [Choosing a base image for services](https://www.cheatgrid.com/checklists/devsecops/choosing-a-base-image-for-services) (from DevSecOps)
+- [Signing container images in the pipeline](https://www.cheatgrid.com/checklists/devsecops/signing-container-images-in-the-pipeline) (from DevSecOps)
+- [Moving a Compose app to Kubernetes](https://www.cheatgrid.com/checklists/docker-and-kubernetes/moving-a-compose-app-to-kubernetes): An app that runs fine with Compose on a laptop or one server now has to run on a cluster. *41 checks, 9 Must*
+- [Container cannot reach another container](https://www.cheatgrid.com/checklists/docker-and-kubernetes/container-cannot-reach-another-container): Two containers on one machine, or an app and its database, refuse to connect even though both are running. *35 checks, 9 Must*
+- [Making a container shut down cleanly](https://www.cheatgrid.com/checklists/docker-and-kubernetes/making-a-container-shut-down-cleanly): A deploy or scale-down drops requests or loses queued work, or a container always takes the full timeout to stop. *37 checks, 9 Must*
+- [Permission denied inside a container](https://www.cheatgrid.com/checklists/docker-and-kubernetes/permission-denied-inside-a-container): An app that worked as root fails with permission denied on a volume or temp folder after a user or security change. *37 checks, 6 Must*
+- [Building images for several CPU architectures](https://www.cheatgrid.com/checklists/docker-and-kubernetes/building-images-for-several-cpu-architectures): The team mixes ARM laptops with x86 servers, or moves nodes to ARM, and every image must run on both. *32 checks, 9 Must*
+- [GitOps app stuck out of sync](https://www.cheatgrid.com/checklists/platform-engineer/gitops-app-stuck-out-of-sync) (from Platform Engineer)
+- [Deployment rejected by an admission policy](https://www.cheatgrid.com/checklists/devsecops/deployment-rejected-by-an-admission-policy) (from DevSecOps)
+- [Setting up a managed Kubernetes cluster](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-a-managed-kubernetes-cluster) (from Cloud Engineer)
+- [Rotating a secret without downtime](https://www.cheatgrid.com/checklists/devsecops/rotating-a-secret-without-downtime) (from DevSecOps)
 
 ### Data Structures, Algorithms & Interviews
 
@@ -811,6 +1932,21 @@
 - [Getting through a live coding interview](https://www.cheatgrid.com/checklists/dsa-coding-interview/getting-through-a-live-coding-interview): Before and during a timed coding round with an interviewer watching, on a whiteboard, shared editor or video call. *39 checks, 9 Must*
 - [Choosing a data structure for a job](https://www.cheatgrid.com/checklists/computer-science-fundamentals/choosing-a-data-structure-for-a-job) (from Computer Science Fundamentals)
 - [Traversing a graph of connected items](https://www.cheatgrid.com/checklists/computer-science-fundamentals/traversing-a-graph-of-connected-items) (from Computer Science Fundamentals)
+- [Writing a recursive or backtracking solution](https://www.cheatgrid.com/checklists/dsa-coding-interview/writing-a-recursive-or-backtracking-solution): Starting a solution that calls itself: tree walks, subsets, permutations, combination sums, or splitting the input in halves. *37 checks, 8 Must*
+- [Solving a binary tree problem](https://www.cheatgrid.com/checklists/dsa-coding-interview/solving-a-binary-tree-problem): Facing a problem on a binary tree or binary search tree: depths, paths, views, validation, building or serializing a tree. *38 checks, 9 Must*
+- [Writing a binary search](https://www.cheatgrid.com/checklists/dsa-coding-interview/writing-a-binary-search): The input is sorted, or the answer is a number you can test with yes or no, and you reach for halving. *30 checks, 7 Must*
+- [Finding shortest paths in a graph](https://www.cheatgrid.com/checklists/dsa-coding-interview/finding-shortest-paths-in-a-graph): A problem asks for the fewest steps, cheapest route or minimum time between points on a grid, network or puzzle state. *39 checks, 9 Must*
+- [Solving a problem with a heap](https://www.cheatgrid.com/checklists/dsa-coding-interview/solving-a-problem-with-a-heap): A problem asks for the k largest, a running median, merging sorted lists, or always handling the cheapest or earliest item next. *40 checks, 8 Must*
+- [Solving a sliding window or substring problem](https://www.cheatgrid.com/checklists/dsa-coding-interview/solving-a-sliding-window-or-substring-problem): A problem asks for the longest, shortest or number of substrings or subarrays meeting a rule, like distinct letters or a target sum. *32 checks, 8 Must*
+- [Testing your solution before calling it done](https://www.cheatgrid.com/checklists/dsa-coding-interview/testing-your-solution-before-calling-it-done): The code is written and the example passes, just before you submit or tell the interviewer you are finished. *45 checks, 7 Must*
+- [Preparing for a job interview](https://www.cheatgrid.com/checklists/job-search-career-change/preparing-for-a-job-interview) (from Land Your Next Job)
+- [Getting interviews but never the offer](https://www.cheatgrid.com/checklists/job-search-career-change/getting-interviews-but-never-the-offer) (from Land Your Next Job)
+- [Solving a problem with union-find](https://www.cheatgrid.com/checklists/dsa-coding-interview/solving-a-problem-with-union-find): When a problem asks whether items are connected, how many groups there are, or which edge closes a cycle, as links arrive one by one. *42 checks, 8 Must*
+- [Solving a bit manipulation problem](https://www.cheatgrid.com/checklists/dsa-coding-interview/solving-a-bit-manipulation-problem): When a problem mentions XOR, powers of two, a single odd-one-out number, subsets as masks, or demands constant extra space on integers. *37 checks, 7 Must*
+- [Solving a linked list problem](https://www.cheatgrid.com/checklists/dsa-coding-interview/solving-a-linked-list-problem): When a problem hands you the head of a linked list and asks you to reverse, merge, split, reorder or find something in it. *41 checks, 7 Must*
+- [Ordering tasks with dependencies](https://www.cheatgrid.com/checklists/dsa-coding-interview/ordering-tasks-with-dependencies): When a problem lists prerequisites or build order rules and asks for a valid order, or whether one exists. *30 checks, 8 Must*
+- [Planning your coding interview practice](https://www.cheatgrid.com/checklists/dsa-coding-interview/planning-your-coding-interview-practice): When you start preparing for coding interviews, or a few weeks in when practice feels busy but new problems still do not come faster. *35 checks, 9 Must*
+- [Walking through a system design interview](https://www.cheatgrid.com/checklists/system-design/walking-through-a-system-design-interview) (from System Design)
 
 ### DevSecOps
 
@@ -823,10 +1959,38 @@
 - [Setting up runtime threat detection for containers](https://www.cheatgrid.com/checklists/devsecops/setting-up-runtime-threat-detection-for-containers): When a cluster needs alerts for shells, odd processes or file changes inside running containers, or the existing rules are drowning people. *45 checks, 9 Must*
 - [Checking exposure to a newly disclosed vulnerability](https://www.cheatgrid.com/checklists/devsecops/checking-exposure-to-a-newly-disclosed-vulnerability): When a critical CVE or a compromised package hits the news and leadership asks, within hours, whether you run it and where. *33 checks, 8 Must*
 - [Choosing a base image for services](https://www.cheatgrid.com/checklists/devsecops/choosing-a-base-image-for-services): When starting a new service image, standardising images across teams, or when one base image keeps causing most scan findings. *45 checks, 9 Must*
+- [Dependency update pull requests piling up](https://www.cheatgrid.com/checklists/devsecops/dependency-update-pull-requests-piling-up): When automated update pull requests outnumber what the team reviews, sit open for weeks, or get merged without anyone reading them. *45 checks, 9 Must*
+- [Preparing pipeline evidence for an audit](https://www.cheatgrid.com/checklists/devsecops/preparing-pipeline-evidence-for-an-audit): When an auditor, customer questionnaire or certification review asks you to prove how code reaches production and who approved it. *43 checks, 9 Must*
+- [Cloud access key leaked or exposed](https://www.cheatgrid.com/checklists/cybersecurity-analyst/cloud-access-key-leaked-or-exposed) (from Cybersecurity Analyst)
 - [Running a security incident end to end](https://www.cheatgrid.com/checklists/cybersecurity-analyst/running-a-security-incident-end-to-end) (from Cybersecurity Analyst)
 - [Securing a CI/CD pipeline](https://www.cheatgrid.com/checklists/devops-engineer/securing-a-ci-cd-pipeline) (from DevOps Engineer)
+- [Patching a vulnerability across every image](https://www.cheatgrid.com/checklists/platform-engineer/patching-a-vulnerability-across-every-image) (from Platform Engineer)
 - [Rolling out a new cluster policy](https://www.cheatgrid.com/checklists/platform-engineer/rolling-out-a-new-cluster-policy) (from Platform Engineer)
 - [Delivering secrets to workloads from a vault](https://www.cheatgrid.com/checklists/platform-engineer/delivering-secrets-to-workloads-from-a-vault) (from Platform Engineer)
+- [Prioritizing vulnerability scan findings](https://www.cheatgrid.com/checklists/cybersecurity-analyst/prioritizing-vulnerability-scan-findings) (from Cybersecurity Analyst)
+- [Enforcing image signatures at admission](https://www.cheatgrid.com/checklists/devsecops/enforcing-image-signatures-at-admission): You already sign images in the pipeline and now want the cluster to refuse anything unsigned or signed by the wrong identity. *45 checks, 9 Must*
+- [Deployment rejected by an admission policy](https://www.cheatgrid.com/checklists/devsecops/deployment-rejected-by-an-admission-policy): A deploy fails with an admission webhook denial, or pods never appear even though the deployment object was accepted. *34 checks, 9 Must*
+- [Scanners reporting different vulnerabilities](https://www.cheatgrid.com/checklists/devsecops/scanners-reporting-different-vulnerabilities): Two scanners, or the same scanner on two days, give different findings for one image, and you need to know which to trust. *40 checks, 9 Must*
+- [Vetting a new open source dependency](https://www.cheatgrid.com/checklists/devsecops/vetting-a-new-open-source-dependency): A team wants to add a library or tool, and the request lands with you for a supply chain check. *44 checks, 8 Must*
+- [Rolling out static analysis on existing code](https://www.cheatgrid.com/checklists/devsecops/rolling-out-static-analysis-on-existing-code): A team asks for code scanning on a repository with years of history, and the first scan returns thousands of findings. *43 checks, 8 Must*
+- [Rotating a secret without downtime](https://www.cheatgrid.com/checklists/devsecops/rotating-a-secret-without-downtime): A credential is due for rotation, someone who held it leaves, or a scanner flags it as old, and services still depend on it. *32 checks, 9 Must*
+- [Giving pipelines short-lived cloud credentials](https://www.cheatgrid.com/checklists/devsecops/giving-pipelines-short-lived-cloud-credentials): You want to remove stored cloud keys from CI and have jobs trade their own identity token for short-lived access. *40 checks, 9 Must*
+- [Granting a vulnerability exception](https://www.cheatgrid.com/checklists/devsecops/granting-an-exception-to-a-security-gate): A team asks to ship past a vulnerability finding it cannot fix in time, and someone must decide and record the exception. *41 checks, 7 Must*
+- [Cleaning up a secret pushed to git](https://www.cheatgrid.com/checklists/devsecops/cleaning-up-a-secret-pushed-to-git): Secret scanning, a reviewer or a push protection alert shows a password or token sitting in a commit. *42 checks, 8 Must*
+- [Handling secrets in infrastructure code](https://www.cheatgrid.com/checklists/terraform-and-iac/handling-secrets-in-infrastructure-code) (from Infrastructure as Code with Terraform)
+- [Triaging a security alert](https://www.cheatgrid.com/checklists/cybersecurity-analyst/triaging-a-security-alert) (from Cybersecurity Analyst)
+- [Adding build provenance to releases](https://www.cheatgrid.com/checklists/devsecops/adding-build-provenance-to-releases): When a release must prove where and how each artifact was built, for a customer, an audit, or a provenance check at deploy time. *38 checks, 9 Must*
+- [Bringing in third-party images and charts](https://www.cheatgrid.com/checklists/devsecops/bringing-in-third-party-images-and-charts): When a team wants to deploy a vendor or open source container image or chart that your own pipeline did not build. *45 checks, 9 Must*
+- [Responding to a compromised upstream package](https://www.cheatgrid.com/checklists/devsecops/responding-to-a-compromised-upstream-package): When a dependency, base image or CI action you use is reported as hijacked or shipping malicious code. *45 checks, 9 Must*
+- [Suspected compromised container in production](https://www.cheatgrid.com/checklists/devsecops/suspected-compromised-container-in-production): When runtime detection or a report suggests a running container was broken into and someone must act before it restarts. *41 checks, 9 Must*
+- [Running a recurring vulnerability review](https://www.cheatgrid.com/checklists/devsecops/running-a-recurring-vulnerability-review): When the monthly or quarterly review of open vulnerabilities, fix deadlines and exceptions comes round and owners must report progress. *42 checks, 9 Must*
+- [Rolling security gates out across many repos](https://www.cheatgrid.com/checklists/devsecops/rolling-security-gates-out-across-many-repos): When checks proven on one pipeline must reach dozens or hundreds of repositories owned by different teams. *45 checks, 8 Must*
+- [Mapping compliance controls to the pipeline](https://www.cheatgrid.com/checklists/devsecops/mapping-compliance-controls-to-the-pipeline): When a team adopts a compliance framework or a new customer requirement and must show which pipeline steps meet which controls. *44 checks, 9 Must*
+- [Writing a policy check for plans](https://www.cheatgrid.com/checklists/terraform-and-iac/writing-a-policy-check-for-plans) (from Infrastructure as Code with Terraform)
+- [Handling a cluster policy exception request](https://www.cheatgrid.com/checklists/platform-engineer/handling-a-cluster-policy-exception-request) (from Platform Engineer)
+- [Confirming a vulnerability is fixed](https://www.cheatgrid.com/checklists/cybersecurity-analyst/confirming-a-vulnerability-is-fixed) (from Cybersecurity Analyst)
+- [Restricting traffic between pods](https://www.cheatgrid.com/checklists/docker-and-kubernetes/restricting-traffic-between-pods) (from Containers: Docker to Kubernetes)
+- [Setting up a code quality gate](https://www.cheatgrid.com/checklists/devops-engineer/setting-up-a-code-quality-gate) (from DevOps Engineer)
 
 ### Generative AI & LLM Engineering
 
@@ -847,6 +2011,29 @@
 - [LLM app giving wrong or made-up answers](https://www.cheatgrid.com/checklists/ai-engineer/llm-app-giving-wrong-answers) (from AI Engineer (LLM Applications))
 - [LLM bill climbing faster than usage](https://www.cheatgrid.com/checklists/ai-engineer/llm-bill-climbing-faster-than-usage) (from AI Engineer (LLM Applications))
 - [Getting an LLM feature ready for launch](https://www.cheatgrid.com/checklists/ai-engineer/getting-an-llm-feature-ready-for-launch) (from AI Engineer (LLM Applications))
+- [Training too slow or out of memory](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-too-slow-or-out-of-memory) (from Machine Learning Engineer)
+- [Training loss not going down](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-loss-not-going-down) (from Machine Learning Engineer)
+- [Rolling out a new model version](https://www.cheatgrid.com/checklists/mlops-engineer/rolling-out-a-new-model-version) (from MLOps Engineer)
+- [Recording runs so experiments can be rerun](https://www.cheatgrid.com/checklists/machine-learning-engineer/making-training-runs-reproducible) (from Machine Learning Engineer)
+- [Running training jobs on shared GPUs](https://www.cheatgrid.com/checklists/mlops-engineer/running-training-jobs-on-shared-gpus) (from MLOps Engineer)
+- [Setting up a hyperparameter search](https://www.cheatgrid.com/checklists/machine-learning-engineer/setting-up-a-hyperparameter-search) (from Machine Learning Engineer)
+- [Choosing a base model to build on](https://www.cheatgrid.com/checklists/generative-ai-for-developers/choosing-a-base-model-to-build-on): You are starting a new fine-tune, local deployment or product feature and need to pick which open-weight model family and size to start from. *33 checks, 6 Must*
+- [Estimating compute for a training run](https://www.cheatgrid.com/checklists/generative-ai-for-developers/estimating-compute-for-a-training-run): Before booking GPUs for a fine-tune or pretraining run, when someone asks how many cards, how long and how much it will cost. *44 checks, 7 Must*
+- [Fine-tuned model worse than the base](https://www.cheatgrid.com/checklists/generative-ai-for-developers/fine-tuned-model-worse-than-the-base): Training loss went down, but the fine-tuned model answers worse than the base, forgot things it knew, or only works on training-like inputs. *41 checks, 9 Must*
+- [Distilling a model into a smaller one](https://www.cheatgrid.com/checklists/generative-ai-for-developers/distilling-a-large-model-into-a-smaller-one): A big model does the job well but costs too much or runs too slow, and you want a small model trained to copy it. *44 checks, 9 Must*
+- [Model scoring below its published benchmarks](https://www.cheatgrid.com/checklists/generative-ai-for-developers/model-scoring-below-its-published-benchmarks): You run a public benchmark on a model and get clearly lower numbers than its model card or paper reports. *45 checks, 9 Must*
+- [Planning GPU capacity for an LLM endpoint](https://www.cheatgrid.com/checklists/generative-ai-for-developers/planning-gpu-capacity-for-an-llm-endpoint): Before launch or a traffic jump, working out how many GPUs a model endpoint needs to meet its latency targets. *45 checks, 9 Must*
+- [LLM server running out of GPU memory](https://www.cheatgrid.com/checklists/generative-ai-for-developers/llm-server-running-out-of-gpu-memory): The inference server crashes, rejects requests or restarts with out-of-memory errors under load or on long prompts. *40 checks, 9 Must*
+- [Model output repeating or garbled](https://www.cheatgrid.com/checklists/generative-ai-for-developers/model-output-repeating-or-garbled): An open-weight model you run loops on the same phrase, never stops, prints stray tokens or produces garbage text. *44 checks, 8 Must*
+- [Upgrading the ML framework or GPU stack](https://www.cheatgrid.com/checklists/mlops-engineer/upgrading-the-ml-framework-or-gpu-stack) (from MLOps Engineer)
+- [Writing a model card](https://www.cheatgrid.com/checklists/machine-learning-engineer/documenting-a-model-for-handoff) (from Machine Learning Engineer)
+- [Training a model with reinforcement learning](https://www.cheatgrid.com/checklists/generative-ai-for-developers/training-a-model-with-reinforcement-learning): When preference pairs stop helping and you want the model to improve on tasks a program or reward model can score, like math or code. *45 checks, 9 Must*
+- [Serving many adapters on one base](https://www.cheatgrid.com/checklists/generative-ai-for-developers/serving-many-adapters-on-one-base): When several teams or customers each have their own adapter and you want one GPU fleet to serve them all. *43 checks, 9 Must*
+- [Model quality dropping on long inputs](https://www.cheatgrid.com/checklists/generative-ai-for-developers/model-quality-dropping-on-long-inputs): When answers get worse as prompts grow, facts in the middle of a long input get ignored, or quality falls past some length. *41 checks, 9 Must*
+- [Grading outputs with an LLM judge](https://www.cheatgrid.com/checklists/ai-engineer/grading-outputs-with-an-llm-judge) (from AI Engineer (LLM Applications))
+- [Choosing and changing an embedding model](https://www.cheatgrid.com/checklists/ai-engineer/choosing-and-changing-an-embedding-model) (from AI Engineer (LLM Applications))
+- [Model good offline, bad in production](https://www.cheatgrid.com/checklists/mlops-engineer/model-good-offline-bad-in-production) (from MLOps Engineer)
+- [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
 
 ### Infrastructure as Code with Terraform
 
@@ -859,6 +2046,29 @@
 - [Reviewing a plan before apply](https://www.cheatgrid.com/checklists/terraform-and-iac/reviewing-a-plan-before-apply): Before approving an infrastructure pull request or confirming an apply, especially one that reaches production. *42 checks, 9 Must*
 - [Plan wants to destroy and recreate](https://www.cheatgrid.com/checklists/terraform-and-iac/plan-wants-to-destroy-and-recreate): A plan shows a resource will be replaced or deleted after a refactor, rename, upgrade or a small attribute edit. *45 checks, 8 Must*
 - [Bringing hand-built infrastructure under code](https://www.cheatgrid.com/checklists/devops-engineer/bringing-hand-built-infrastructure-under-code) (from DevOps Engineer)
+- [Writing a policy check for plans](https://www.cheatgrid.com/checklists/terraform-and-iac/writing-a-policy-check-for-plans): When a rule (no public buckets, required tags, allowed regions) must block bad plans automatically in the pipeline instead of relying on reviewers. *42 checks, 9 Must*
+- [Building a machine image for deployments](https://www.cheatgrid.com/checklists/terraform-and-iac/building-a-machine-image-for-deployments): When servers need a prebuilt image instead of setup at boot, or an existing image needs a patched, repeatable rebuild. *45 checks, 8 Must*
+- [Changing a module other teams use](https://www.cheatgrid.com/checklists/terraform-and-iac/changing-a-module-other-teams-use): Before releasing a module change that callers in other repos or teams will pull in, especially renames, new required inputs or changed defaults. *36 checks, 8 Must*
+- [Upgrading the tool and provider versions](https://www.cheatgrid.com/checklists/terraform-and-iac/upgrading-the-tool-and-provider-versions): When a provider or the core binary is several releases behind, a needed feature wants a newer version, or deprecation warnings start appearing. *32 checks, 9 Must*
+- [Apply failed partway through](https://www.cheatgrid.com/checklists/terraform-and-iac/apply-failed-partway-through): When an apply stops with errors after some resources were already created, changed or deleted, and the next run must not make it worse. *35 checks, 9 Must*
+- [State file broken, lost or overwritten](https://www.cheatgrid.com/checklists/terraform-and-iac/state-file-broken-lost-or-overwritten): When plans suddenly want to create everything, fail reading state, or someone overwrote or deleted the state file. *41 checks, 8 Must*
+- [Splitting a large state into smaller ones](https://www.cheatgrid.com/checklists/terraform-and-iac/splitting-a-large-state-into-smaller-ones): When one state holds so much that plans crawl, every change risks everything, or two teams keep blocking each other on the lock. *45 checks, 9 Must*
+- [Sharing values between separate stacks](https://www.cheatgrid.com/checklists/terraform-and-iac/sharing-values-between-separate-stacks): When one stack needs IDs or addresses created by another (network, cluster, DNS) and copying them by hand stops scaling. *31 checks, 9 Must*
+- [Giving pipelines short-lived cloud credentials](https://www.cheatgrid.com/checklists/devsecops/giving-pipelines-short-lived-cloud-credentials) (from DevSecOps)
+- [Rotating a secret without downtime](https://www.cheatgrid.com/checklists/devsecops/rotating-a-secret-without-downtime) (from DevSecOps)
+- [Cleaning up a secret pushed to git](https://www.cheatgrid.com/checklists/devsecops/cleaning-up-a-secret-pushed-to-git) (from DevSecOps)
+- [Picking a community module to use](https://www.cheatgrid.com/checklists/terraform-and-iac/picking-a-community-module-to-use): You found a public module that seems to do what you need and are deciding whether to build on it. *39 checks, 8 Must*
+- [Configuring servers after they are provisioned](https://www.cheatgrid.com/checklists/terraform-and-iac/configuring-servers-after-they-are-provisioned): The code has created the machines, and now packages, config files and services have to land on them, at first boot and on later changes. *42 checks, 9 Must*
+- [State lock stuck and blocking runs](https://www.cheatgrid.com/checklists/terraform-and-iac/state-lock-stuck-and-blocking-runs): A plan or apply fails saying the state is locked by another run, and nobody knows whether that run is still alive. *36 checks, 9 Must*
+- [Plan failing before it shows changes](https://www.cheatgrid.com/checklists/terraform-and-iac/plan-failing-before-it-shows-changes): A plan stops with an error instead of a diff, locally or in the pipeline, and you need to find which layer broke. *43 checks, 6 Must*
+- [Checking what a change will cost](https://www.cheatgrid.com/checklists/terraform-and-iac/checking-what-a-change-will-cost): A plan adds or resizes resources, and someone needs to know what it does to the monthly bill before it applies. *34 checks, 9 Must*
+- [Plan and apply running too slowly](https://www.cheatgrid.com/checklists/terraform-and-iac/plan-and-apply-running-too-slowly): Plans that used to take a minute now take many, block the pipeline, or time out before showing changes. *44 checks, 8 Must*
+- [Tearing down a stack or environment](https://www.cheatgrid.com/checklists/terraform-and-iac/tearing-down-a-stack-or-environment): A test environment, a retired service or an old stack has to go, and you need it gone without taking anything else with it. *39 checks, 9 Must*
+- [Setting naming and tagging rules](https://www.cheatgrid.com/checklists/terraform-and-iac/setting-naming-and-tagging-rules-across-stacks): Resources across stacks have inconsistent names and tags, and someone asks you to set rules that every new stack follows. *45 checks, 9 Must*
+- [Taking over infrastructure you didn't build](https://www.cheatgrid.com/checklists/devops-engineer/taking-over-infrastructure-you-didnt-build) (from DevOps Engineer)
+- [Securing a CI/CD pipeline](https://www.cheatgrid.com/checklists/devops-engineer/securing-a-ci-cd-pipeline) (from DevOps Engineer)
+- [Granting a vulnerability exception](https://www.cheatgrid.com/checklists/devsecops/granting-an-exception-to-a-security-gate) (from DevSecOps)
+- [Granting least-privilege cloud access](https://www.cheatgrid.com/checklists/cloud-engineer/granting-least-privilege-cloud-access) (from Cloud Engineer)
 
 ### Linux & the Command Line
 
@@ -870,8 +2080,28 @@
 - [Running a program as a systemd service](https://www.cheatgrid.com/checklists/linux-command-line/running-a-program-as-a-systemd-service): A program or script must start at boot and restart when it dies, or the unit you wrote just failed to start. *45 checks, 8 Must*
 - [Adding or growing disk space](https://www.cheatgrid.com/checklists/linux-command-line/adding-or-growing-disk-space): A filesystem is filling up or a new volume arrived, and you need more room without losing data or the next boot. *42 checks, 9 Must*
 - [Setting up firewall rules on a server](https://www.cheatgrid.com/checklists/linux-command-line/setting-up-firewall-rules-on-a-server): A server is about to face a network, or you need to open, close or limit a port on one already running. *42 checks, 9 Must*
+- [Hardening a new Linux server](https://www.cheatgrid.com/checklists/linux-command-line/hardening-a-new-linux-server): A freshly installed server is about to go online or into production, and you are locking it down before anyone depends on it. *45 checks, 9 Must*
+- [Server suddenly slow or unresponsive](https://www.cheatgrid.com/checklists/linux-command-line/server-suddenly-slow-or-unresponsive): Commands lag, a service times out or the load average is far above normal and you need to find what is eating the machine. *43 checks, 8 Must*
+- [SSH login refused or key rejected](https://www.cheatgrid.com/checklists/linux-command-line/ssh-login-refused-or-key-rejected): ssh asks for a password it should not, says Permission denied (publickey), or the connection is refused or hangs. *34 checks, 8 Must*
+- [Server not booting after a change](https://www.cheatgrid.com/checklists/linux-command-line/server-not-booting-after-a-change): After an update, a disk change or a kernel change the server does not come back, or lands in emergency mode. *45 checks, 9 Must*
 - [Server running out of disk space](https://www.cheatgrid.com/checklists/devops-engineer/server-running-out-of-disk-space) (from DevOps Engineer)
+- [Connection refused or timing out](https://www.cheatgrid.com/checklists/computer-science-fundamentals/connection-refused-or-timing-out) (from Computer Science Fundamentals)
 - [DNS names not resolving](https://www.cheatgrid.com/checklists/network-engineer/dns-names-not-resolving) (from Network Engineer)
+- [Before running a destructive command](https://www.cheatgrid.com/checklists/linux-command-line/before-running-a-destructive-command): You are about to delete, overwrite, wipe or recursively change files or disks, often with a variable or wildcard in the path. *39 checks, 8 Must*
+- [Setting up a folder a group shares](https://www.cheatgrid.com/checklists/linux-command-line/setting-up-a-folder-a-group-shares): Several users or services need to read and write the same folder, and new files keep ending up unusable to the others. *43 checks, 9 Must*
+- [Editing config on a live server](https://www.cheatgrid.com/checklists/linux-command-line/editing-config-on-a-live-server): You are about to change a service or system config file, such as SSH, sudo or a web server, on a server people use. *35 checks, 9 Must*
+- [Service will not start](https://www.cheatgrid.com/checklists/linux-command-line/service-will-not-start): A systemd service fails to start, starts and dies at once, or keeps restarting, and status alone does not say why. *45 checks, 9 Must*
+- [Changing a server's network settings](https://www.cheatgrid.com/checklists/linux-command-line/changing-a-servers-network-settings): You need a static address, a new gateway, DNS servers, a second interface or a route on a server, often while logged in remotely. *37 checks, 9 Must*
+- [Copying files between machines](https://www.cheatgrid.com/checklists/linux-command-line/copying-files-between-machines): You need to move a folder, a site or a pile of data from one machine to another, once or as a regular sync. *40 checks, 8 Must*
+- [Running a service with SELinux or AppArmor](https://www.cheatgrid.com/checklists/linux-command-line/running-a-service-under-mandatory-access-control): You install or move a service, change its port or data folder, and the mandatory access control layer starts blocking it. *36 checks, 8 Must*
+- [Moving a service to a new server](https://www.cheatgrid.com/checklists/linux-command-line/moving-a-service-to-a-new-server): A service has to move to a new machine because of old hardware, a new distro release or a hosting change. *44 checks, 9 Must*
+- [Certificate expired and broke the service](https://www.cheatgrid.com/checklists/site-reliability-engineer/certificate-expired-and-broke-the-service) (from Site Reliability Engineer)
+- [Suspicious activity on a Linux server](https://www.cheatgrid.com/checklists/cybersecurity-analyst/suspicious-activity-on-a-linux-server) (from Cybersecurity Analyst)
+- [Permission denied on a file or folder](https://www.cheatgrid.com/checklists/linux-command-line/permission-denied-on-a-file-or-folder): A command, script or service says permission denied on a path, even though the file's own permissions look right. *38 checks, 7 Must*
+- [Changing text across many files](https://www.cheatgrid.com/checklists/linux-command-line/changing-text-across-many-files): You need to rename a setting, path or value in many files at once from the command line. *35 checks, 9 Must*
+- [Shell setup on a new machine](https://www.cheatgrid.com/checklists/linux-command-line/setting-up-your-shell-on-a-new-machine): You get a new laptop, server or account and want your prompt, aliases, history and tools working the way you work. *45 checks, 9 Must*
+- [Setting up backups for a server](https://www.cheatgrid.com/checklists/linux-command-line/setting-up-backups-for-a-server): A server holds data or config you cannot afford to lose, and nothing copies it anywhere yet. *33 checks, 8 Must*
+- [Writing a script others will run](https://www.cheatgrid.com/checklists/devops-engineer/writing-a-script-others-will-run) (from DevOps Engineer)
 
 ### Machine Learning Foundations
 
@@ -886,9 +2116,31 @@
 - [Cleaning a messy dataset](https://www.cheatgrid.com/checklists/data-scientist/cleaning-a-messy-dataset) (from Data Scientist)
 - [Summarizing a new dataset](https://www.cheatgrid.com/checklists/statistics-for-data/summarizing-a-new-dataset) (from Statistics for Data Work)
 - [Fitting and checking a regression model](https://www.cheatgrid.com/checklists/statistics-for-data/fitting-and-checking-a-regression-model) (from Statistics for Data Work)
+- [Making an analysis reproducible](https://www.cheatgrid.com/checklists/data-scientist/making-an-analysis-reproducible) (from Data Scientist)
 - [Setting up a hyperparameter search](https://www.cheatgrid.com/checklists/machine-learning-engineer/setting-up-a-hyperparameter-search) (from Machine Learning Engineer)
 - [Training loss not going down](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-loss-not-going-down) (from Machine Learning Engineer)
 - [Training a first model on new data](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-a-first-model-on-new-data) (from Machine Learning Engineer)
+- [Comparing candidate models fairly](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/comparing-candidate-models-fairly): You have two or more models and need to say which one is really better before picking one. *33 checks, 9 Must*
+- [Detecting anomalies in a dataset](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/detecting-anomalies-in-a-dataset): You need to flag unusual records, like odd transactions or sensor readings, usually with few or no labeled examples of what bad looks like. *39 checks, 8 Must*
+- [Reducing a dataset's number of features](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/reducing-a-datasets-number-of-features): Your table has hundreds of columns, training is slow or noisy, and you want fewer inputs by selecting some or compressing them. *35 checks, 9 Must*
+- [Building features from time-ordered data](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/building-features-from-time-ordered-data): Your rows are events over time, like purchases or readings, and you want features such as recent counts, trends or lags. *37 checks, 9 Must*
+- [Fine-tuning a pretrained neural network](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/fine-tuning-a-pretrained-neural-network): You have a small set of labeled images, text or audio and want to adapt an existing pretrained network instead of training from scratch. *32 checks, 8 Must*
+- [Model barely beating a simple baseline](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/model-barely-beating-a-simple-baseline): After all the work, your model scores about the same as predicting the average, the most common class, or last period's value. *40 checks, 8 Must*
+- [Training too slow or out of memory](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-too-slow-or-out-of-memory) (from Machine Learning Engineer)
+- [Building an analysis dataset from raw tables](https://www.cheatgrid.com/checklists/data-scientist/building-an-analysis-dataset-from-raw-tables) (from Data Scientist)
+- [Encoding categorical features for a model](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/encoding-categorical-features): Your table has text categories like city, product or plan and you must turn them into numbers a model can use. *32 checks, 5 Must*
+- [Digging into a model's mistakes](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/digging-into-a-models-mistakes): Your model has a score and you want to know where and why it is wrong before deciding what to improve next. *43 checks, 8 Must*
+- [Running an AutoML experiment](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/running-an-automl-experiment): You hand a prepared dataset to an automated model search to get a strong model or a quick benchmark without tuning everything by hand. *41 checks, 9 Must*
+- [Training a neural network from scratch](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/training-a-neural-network-from-scratch): You are building and training your own network on tables, images or sequences, with no pretrained model to start from. *44 checks, 9 Must*
+- [Training a model on a small dataset](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/training-a-model-on-a-small-dataset): You have only a few hundred labeled rows, or fewer, and still need a model whose score you can trust. *40 checks, 9 Must*
+- [Predicting a skewed numeric target](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/predicting-a-skewed-numeric-target): You are predicting an amount like spend, claims or duration where most values are small and a few are huge. *35 checks, 9 Must*
+- [Building features for a model](https://www.cheatgrid.com/checklists/data-scientist/building-features-for-a-model) (from Data Scientist)
+- [Modeling a rare outcome](https://www.cheatgrid.com/checklists/data-scientist/modeling-a-rare-outcome) (from Data Scientist)
+- [Turning model scores into decisions](https://www.cheatgrid.com/checklists/data-scientist/turning-model-scores-into-decisions) (from Data Scientist)
+- [Getting labels for a supervised model](https://www.cheatgrid.com/checklists/data-scientist/getting-labels-for-a-supervised-model) (from Data Scientist)
+- [Handling missing data in an analysis](https://www.cheatgrid.com/checklists/statistics-for-data/handling-missing-data-in-an-analysis) (from Statistics for Data Work)
+- [Deciding what to do with outliers](https://www.cheatgrid.com/checklists/statistics-for-data/deciding-what-to-do-with-outliers) (from Statistics for Data Work)
+- [Modeling a yes or no outcome](https://www.cheatgrid.com/checklists/statistics-for-data/modeling-a-yes-or-no-outcome) (from Statistics for Data Work)
 
 ### MongoDB & NoSQL Databases
 
@@ -901,11 +2153,42 @@
 - [Reads missing a write that just succeeded](https://www.cheatgrid.com/checklists/mongodb-and-nosql/reads-missing-a-write-that-just-succeeded): A user saves something and the next page shows the old value, or acknowledged writes go missing after a failover. *36 checks, 9 Must*
 - [Secondary falling behind the primary](https://www.cheatgrid.com/checklists/mongodb-and-nosql/secondary-falling-behind-the-primary): Replication lag alerts fire, reads from secondaries show old data, or a member drops into recovery. *44 checks, 8 Must*
 - [Key-value store running out of memory](https://www.cheatgrid.com/checklists/mongodb-and-nosql/key-value-store-running-out-of-memory): Memory alerts fire on the cache or key-value server, writes start failing, or keys you expected to stay vanish. *44 checks, 9 Must*
+- [Choosing a data store for a system](https://www.cheatgrid.com/checklists/software-architect/choosing-a-data-store-for-a-system) (from Software Architect)
 - [Caching database reads](https://www.cheatgrid.com/checklists/system-design/caching-database-reads) (from System Design)
+- [Cache serving stale or wrong data](https://www.cheatgrid.com/checklists/system-design/cache-serving-stale-or-wrong-data) (from System Design)
 - [Setting up database replication and failover](https://www.cheatgrid.com/checklists/system-design/setting-up-database-replication-and-failover) (from System Design)
+- [Running out of database connections](https://www.cheatgrid.com/checklists/sql-and-databases/running-out-of-database-connections) (from SQL & Relational Databases)
 - [Running a one-off data fix in production](https://www.cheatgrid.com/checklists/sql-and-databases/running-a-one-off-data-fix-in-production) (from SQL & Relational Databases)
 - [Handling concurrent updates to the same data](https://www.cheatgrid.com/checklists/sql-and-databases/handling-concurrent-updates-to-the-same-data) (from SQL & Relational Databases)
 - [Changing a live database schema](https://www.cheatgrid.com/checklists/backend-developer/changing-a-live-database-schema) (from Backend Developer)
+- [Designing a document schema](https://www.cheatgrid.com/checklists/mongodb-and-nosql/designing-a-document-schema): Starting a new feature or collection on a document store and deciding what each document holds before any code is written. *39 checks, 8 Must*
+- [Laying out data for many tenants](https://www.cheatgrid.com/checklists/mongodb-and-nosql/laying-out-data-for-many-tenants): Designing how a product serving many customers keeps each customer's data in a shared NoSQL store. *43 checks, 9 Must*
+- [Locking down a NoSQL database deployment](https://www.cheatgrid.com/checklists/mongodb-and-nosql/locking-down-a-nosql-database-deployment): Before a new cluster takes real data, or when a security review asks how the database is protected. *45 checks, 9 Must*
+- [Designing keys for a key-value store](https://www.cheatgrid.com/checklists/mongodb-and-nosql/designing-keys-for-a-key-value-store): Starting to keep a new kind of data in a key-value store, as a cache, session store, counter, queue or leaderboard. *44 checks, 9 Must*
+- [Modeling data as a graph](https://www.cheatgrid.com/checklists/mongodb-and-nosql/modeling-data-as-a-graph): Starting a feature built on relationships, like recommendations, permissions, fraud links or a knowledge graph, in a graph database. *45 checks, 9 Must*
+- [Reacting to data changes in real time](https://www.cheatgrid.com/checklists/mongodb-and-nosql/reacting-to-data-changes-in-real-time): An app or service needs to act on inserts and updates as they happen: notifications, cache refresh, search sync or audit trails. *38 checks, 7 Must*
+- [Sizing a NoSQL cluster for a workload](https://www.cheatgrid.com/checklists/mongodb-and-nosql/sizing-a-nosql-cluster-for-a-workload): Choosing node sizes and counts for a new cluster, or reviewing whether the current one is too big, too small or too costly. *45 checks, 9 Must*
+- [Writes failing or timing out](https://www.cheatgrid.com/checklists/mongodb-and-nosql/writes-failing-or-timing-out): The app logs write errors or timeouts against the database, during a deploy, a failover, maintenance or a traffic spike. *44 checks, 9 Must*
+- [One shard or partition running hot](https://www.cheatgrid.com/checklists/mongodb-and-nosql/one-shard-or-partition-running-hot): Monitoring shows one shard, partition or node doing far more work than the others, with throttling or slowness while the rest sit idle. *43 checks, 7 Must*
+- [Wide-column queries timing out](https://www.cheatgrid.com/checklists/mongodb-and-nosql/wide-column-queries-timing-out): Reads on a wide-column table start timing out or failing, often on some partitions only, after weeks of working fine. *45 checks, 8 Must*
+- [Cache hit rate falling, reads hitting disk](https://www.cheatgrid.com/checklists/mongodb-and-nosql/cache-hit-rate-falling-reads-hitting-disk): Read latency rises across many queries at once, and metrics show the database cache missing more and disk reads climbing. *40 checks, 7 Must*
+- [Adding vector search to a database](https://www.cheatgrid.com/checklists/sql-and-databases/adding-vector-search-to-a-database) (from SQL & Relational Databases)
+- [Data deleted or overwritten by mistake](https://www.cheatgrid.com/checklists/sql-and-databases/data-deleted-or-overwritten-by-mistake) (from SQL & Relational Databases)
+- [Setting up database monitoring and alerts](https://www.cheatgrid.com/checklists/sql-and-databases/setting-up-database-monitoring-and-alerts) (from SQL & Relational Databases)
+- [Upgrading a database major version](https://www.cheatgrid.com/checklists/sql-and-databases/upgrading-a-database-major-version) (from SQL & Relational Databases)
+- [Using a lock across several machines](https://www.cheatgrid.com/checklists/computer-science-fundamentals/using-a-lock-across-several-machines) (from Computer Science Fundamentals)
+- [Keeping data consistent across services](https://www.cheatgrid.com/checklists/system-design/keeping-data-consistent-across-services) (from System Design)
+- [Expiring old data automatically](https://www.cheatgrid.com/checklists/mongodb-and-nosql/expiring-old-data-automatically): Adding sessions, logs, events or cached results that should disappear after a while, or cleaning up a store that never deletes anything. *45 checks, 9 Must*
+- [Bulk loading data into a NoSQL store](https://www.cheatgrid.com/checklists/mongodb-and-nosql/bulk-loading-data-into-a-nosql-store): Importing a large dataset, seeding a new cluster or replaying an export into a document, key-value or wide-column store. *45 checks, 9 Must*
+- [Changing document shape on live data](https://www.cheatgrid.com/checklists/mongodb-and-nosql/changing-document-shape-on-live-data): Renaming a field, changing its type, splitting documents or adding a required field to a collection that already holds data and serves traffic. *44 checks, 9 Must*
+- [Whole database slow under normal load](https://www.cheatgrid.com/checklists/mongodb-and-nosql/whole-database-slow-under-normal-load): Latency climbs across many queries at once, CPU or disk stays pinned, or replicas fall behind, with no matching jump in traffic. *44 checks, 7 Must*
+- [Documents growing too large](https://www.cheatgrid.com/checklists/mongodb-and-nosql/documents-growing-too-large): Updates to some documents slow down, or writes start failing because a document hit the size limit. *45 checks, 7 Must*
+- [NoSQL database bill climbing](https://www.cheatgrid.com/checklists/mongodb-and-nosql/nosql-database-bill-climbing): The monthly bill for a managed document, key-value or wide-column service jumps, or grows faster than traffic and data. *44 checks, 9 Must*
+- [Choosing consistency for replicated data](https://www.cheatgrid.com/checklists/system-design/choosing-consistency-for-replicated-data) (from System Design)
+- [Failover losing writes or splitting brain](https://www.cheatgrid.com/checklists/system-design/failover-losing-writes-or-splitting-brain) (from System Design)
+- [Scaling a database past one server](https://www.cheatgrid.com/checklists/system-design/scaling-a-database-past-one-server) (from System Design)
+- [Paginating and filtering a list endpoint](https://www.cheatgrid.com/checklists/api-design/paginating-and-filtering-a-list-endpoint) (from API Design)
+- [Generating unique IDs for records](https://www.cheatgrid.com/checklists/computer-science-fundamentals/generating-unique-ids-for-records) (from Computer Science Fundamentals)
 
 ### Negotiation & Influence
 
@@ -918,10 +2201,29 @@
 - [Negotiating a vendor contract](https://www.cheatgrid.com/checklists/negotiation-and-influence/negotiating-a-vendor-contract): When you are about to buy or renew software, services or supplies and the vendor has sent a quote or contract. *42 checks, 9 Must*
 - [Negotiation stuck at a deadlock](https://www.cheatgrid.com/checklists/negotiation-and-influence/negotiation-stuck-at-a-deadlock): When both sides have repeated their positions, nobody is moving, and the deal or agreement is close to falling apart. *38 checks, 8 Must*
 - [Writing your performance self-review](https://www.cheatgrid.com/checklists/negotiation-and-influence/writing-your-performance-self-review): When the review cycle opens and you have to write up your own year or half-year for your manager. *39 checks, 9 Must*
+- [Asking for flexible or remote work](https://www.cheatgrid.com/checklists/negotiation-and-influence/asking-for-flexible-or-remote-work): When you want different hours, location or days in the office and need your manager or company to agree. *45 checks, 9 Must*
+- [Customer asking for a discount](https://www.cheatgrid.com/checklists/negotiation-and-influence/customer-asking-for-a-discount): When a buyer asks for a lower price, says a competitor is cheaper, or makes the discount a condition for signing. *35 checks, 9 Must*
 - [Mapping stakeholders for a new initiative](https://www.cheatgrid.com/checklists/business-analysis/mapping-stakeholders-for-a-new-initiative) (from Business Analyst Essentials)
 - [Writing a business case](https://www.cheatgrid.com/checklists/business-analysis/writing-a-business-case) (from Business Analyst Essentials)
 - [Conversation turning heated or hostile](https://www.cheatgrid.com/checklists/effective-communication/conversation-turning-heated-or-hostile) (from Communicating with Impact)
 - [Not being heard in meetings](https://www.cheatgrid.com/checklists/effective-communication/not-being-heard-in-meetings) (from Communicating with Impact)
+- [Getting buy-in without formal authority](https://www.cheatgrid.com/checklists/negotiation-and-influence/getting-buy-in-without-formal-authority): You have an idea or change that needs peers or other teams to agree, and none of them report to you. *40 checks, 8 Must*
+- [Winning over a skeptical stakeholder](https://www.cheatgrid.com/checklists/negotiation-and-influence/winning-over-a-skeptical-stakeholder): A stakeholder keeps raising objections, delays sign-off or argues against your proposal, and you need them on board to move. *44 checks, 9 Must*
+- [Answering the other side's first offer](https://www.cheatgrid.com/checklists/negotiation-and-influence/answering-the-other-sides-first-offer): The other side has just named a price, salary or set of terms, often lower or harsher than you hoped, and you have to reply. *30 checks, 9 Must*
+- [Deciding whether to walk away](https://www.cheatgrid.com/checklists/negotiation-and-influence/deciding-whether-to-walk-away): A negotiation has dragged on or the terms keep getting worse, and you have to choose between accepting, pushing on or leaving. *43 checks, 7 Must*
+- [Closing a deal and confirming the terms](https://www.cheatgrid.com/checklists/negotiation-and-influence/closing-a-deal-and-confirming-the-terms): You and the other side have just reached agreement, and now it has to be written down, signed off and actually carried out. *35 checks, 7 Must*
+- [Building trust with a new stakeholder](https://www.cheatgrid.com/checklists/negotiation-and-influence/building-trust-with-a-new-stakeholder): A new boss, partner team lead, client or decision maker becomes important to your work, and you are starting from zero. *39 checks, 9 Must*
+- [Making your work visible to leadership](https://www.cheatgrid.com/checklists/negotiation-and-influence/making-your-work-visible-to-leadership): You do good work, but the leaders who decide your pay and promotion do not see it. *32 checks, 8 Must*
+- [Negotiating your workload with your manager](https://www.cheatgrid.com/checklists/negotiation-and-influence/negotiating-your-workload-with-your-manager): You have more work than fits your week, and you need your manager to agree what drops, moves or gets help. *36 checks, 8 Must*
+- [Other team not prioritizing your request](https://www.cheatgrid.com/checklists/negotiation-and-influence/other-team-not-prioritizing-your-request): You need work from a team you have no say over, and your request keeps sitting in their queue while your deadline gets closer. *35 checks, 8 Must*
+- [Decision stalled, nobody saying yes or no](https://www.cheatgrid.com/checklists/negotiation-and-influence/decision-stalled-nobody-saying-yes-or-no): A proposal, deal or request is waiting on someone's decision, they have gone quiet or keep postponing, and time is running out. *37 checks, 8 Must*
+- [Rebuilding trust after letting someone down](https://www.cheatgrid.com/checklists/negotiation-and-influence/rebuilding-trust-after-letting-someone-down): You missed a commitment, made a visible mistake or broke a confidence, and someone you work with now trusts you less. *41 checks, 9 Must*
+- [Other side not keeping an agreement](https://www.cheatgrid.com/checklists/negotiation-and-influence/other-side-not-keeping-an-agreement): Someone agreed to a deadline, price or commitment and is now missing it, quietly changing it or acting as if it never happened. *40 checks, 9 Must*
+- [Client asking for more than agreed](https://www.cheatgrid.com/checklists/negotiation-and-influence/client-asking-for-more-than-agreed): A client or internal customer keeps adding requests, changes or extras beyond what was agreed, and expects them at no extra cost. *42 checks, 8 Must*
+- [Negotiating over email or chat](https://www.cheatgrid.com/checklists/negotiation-and-influence/negotiating-over-email-or-chat): A negotiation is happening in writing, by email or chat, and you need to make or answer an offer without a call. *39 checks, 9 Must*
+- [Managing up to your own manager](https://www.cheatgrid.com/checklists/first-time-manager/managing-up-to-your-own-manager) (from First-Time Manager)
+- [Answering the salary expectations question](https://www.cheatgrid.com/checklists/job-search-career-change/answering-the-salary-expectations-question) (from Land Your Next Job)
+- [Deciding whether to accept an offer](https://www.cheatgrid.com/checklists/job-search-career-change/deciding-whether-to-accept-an-offer) (from Land Your Next Job)
 
 ### Personal Productivity & Deep Work
 
@@ -934,12 +2236,30 @@
 - [Email and chat eating your day](https://www.cheatgrid.com/checklists/personal-productivity/email-and-chat-eating-your-day): Days end with messages answered all day and none of the real work done. *44 checks, 7 Must*
 - [Putting off a big task](https://www.cheatgrid.com/checklists/personal-productivity/putting-off-a-big-task): A task has sat on your list for days or weeks and you keep doing anything else. *30 checks, 9 Must*
 - [Handing off a task to someone](https://www.cheatgrid.com/checklists/personal-productivity/handing-off-a-task-to-someone): You have work someone else could do, or should learn, and you want it done without redoing it. *44 checks, 9 Must*
+- [Keeping notes you can find later](https://www.cheatgrid.com/checklists/personal-productivity/keeping-notes-you-can-find-later): Starting a new project, meeting series or reading pile, or realising you can't find what you wrote last month. *40 checks, 9 Must*
+- [Calendar too full of meetings](https://www.cheatgrid.com/checklists/personal-productivity/calendar-too-full-of-meetings): Your week is mostly meetings and the work they create gets done after hours. *40 checks, 8 Must*
+- [Work spilling into evenings and weekends](https://www.cheatgrid.com/checklists/personal-productivity/work-spilling-into-evenings-and-weekends): You keep finishing work at night or on weekends and feel you can never switch off. *40 checks, 9 Must*
 - [Avoiding a small task for weeks](https://www.cheatgrid.com/checklists/habits-and-focus/avoiding-a-small-task-for-weeks) (from Build Better Habits & Focus)
 - [Checking your phone without meaning to](https://www.cheatgrid.com/checklists/habits-and-focus/checking-your-phone-without-meaning-to) (from Build Better Habits & Focus)
 - [Saying no to a request at work](https://www.cheatgrid.com/checklists/negotiation-and-influence/saying-no-to-a-request-at-work) (from Negotiation & Influence)
 - [Writing an important email or message](https://www.cheatgrid.com/checklists/effective-communication/writing-an-important-email-or-message) (from Communicating with Impact)
 - [Facilitating a group meeting](https://www.cheatgrid.com/checklists/effective-communication/facilitating-a-group-meeting) (from Communicating with Impact)
 - [Delegating work you used to do](https://www.cheatgrid.com/checklists/engineering-manager/delegating-work-you-used-to-do) (from Engineering Manager)
+- [Breaking a big project into next actions](https://www.cheatgrid.com/checklists/personal-productivity/breaking-a-big-project-into-next-actions): When a new project lands on you, or an old one sits on your list as one vague line you never start. *41 checks, 9 Must*
+- [Working in timed focus sessions](https://www.cheatgrid.com/checklists/personal-productivity/working-in-timed-focus-sessions): When you want to try working in Pomodoro-style timed sessions, or your sessions keep breaking or feel pointless. *39 checks, 8 Must*
+- [Running out of energy during the workday](https://www.cheatgrid.com/checklists/personal-productivity/running-out-of-energy-during-the-workday): When you hit a wall by mid-afternoon most days, or feel drained before the hard work has even started. *36 checks, 8 Must*
+- [Juggling several projects at once](https://www.cheatgrid.com/checklists/personal-productivity/juggling-several-projects-at-once): When you own three or more projects at the same time and keep feeling behind on all of them. *32 checks, 9 Must*
+- [Always underestimating how long tasks take](https://www.cheatgrid.com/checklists/personal-productivity/always-underestimating-how-long-tasks-take): When your plans for the day or week keep running over and the deadlines you set yourself keep slipping. *28 checks, 7 Must*
+- [Urgent request blowing up your plan](https://www.cheatgrid.com/checklists/personal-productivity/urgent-request-blowing-up-your-plan): When something urgent lands mid-day or mid-week and the work you planned has to move. *33 checks, 8 Must*
+- [Task list too long to trust](https://www.cheatgrid.com/checklists/personal-productivity/task-list-too-long-to-trust): When your list has grown so long you avoid opening it, or you keep working from memory instead. *33 checks, 9 Must*
+- [Chasing work you are waiting on](https://www.cheatgrid.com/checklists/personal-productivity/chasing-work-you-are-waiting-on): When you are stuck because a reply, approval or piece of work from someone else has not come and you lost track of it. *41 checks, 8 Must*
+- [Read-later pile that never shrinks](https://www.cheatgrid.com/checklists/personal-productivity/read-later-pile-that-never-shrinks): When saved articles, newsletters, reports and bookmarks pile up faster than you read them and you feel behind. *32 checks, 8 Must*
+- [Getting ready to take time off](https://www.cheatgrid.com/checklists/personal-productivity/getting-ready-to-take-time-off): In the week or two before a holiday or leave, when you want to go without things breaking or piling up. *40 checks, 8 Must*
+- [Mind drifting during focused work](https://www.cheatgrid.com/checklists/personal-productivity/mind-drifting-during-focused-work): When you have a protected block but keep drifting off, rereading the same page, or reaching for something easier. *34 checks, 7 Must*
+- [Setting up your workday at home](https://www.cheatgrid.com/checklists/personal-productivity/setting-up-your-workday-at-home): When you start working remotely, or notice your home days run long, drift, or blur into the rest of life. *44 checks, 9 Must*
+- [Setting up a daily routine](https://www.cheatgrid.com/checklists/habits-and-focus/setting-up-a-daily-routine) (from Build Better Habits & Focus)
+- [Asking for flexible or remote work](https://www.cheatgrid.com/checklists/negotiation-and-influence/asking-for-flexible-or-remote-work) (from Negotiation & Influence)
+- [Getting into flow more often](https://www.cheatgrid.com/checklists/applied-positive-psychology/getting-into-flow-more-often) (from Applied Positive Psychology & Wellbeing)
 
 ### Project Management Fundamentals
 
@@ -951,10 +2271,35 @@
 - [Writing a project status report](https://www.cheatgrid.com/checklists/project-management-fundamentals/writing-a-project-status-report): Your weekly or monthly report is due and you need to say honestly where the project stands. *43 checks, 9 Must*
 - [Reporting progress with earned value](https://www.cheatgrid.com/checklists/project-management-fundamentals/reporting-progress-with-earned-value): You need to show with numbers, not gut feel, whether the project is ahead or behind on cost and schedule. *42 checks, 8 Must*
 - [Preparing for a stage-gate review](https://www.cheatgrid.com/checklists/project-management-fundamentals/preparing-for-a-stage-gate-review): A phase is ending and you must bring evidence to a board that decides go, hold, change or stop. *35 checks, 8 Must*
+- [Closing a project](https://www.cheatgrid.com/checklists/project-management-fundamentals/closing-a-project): Deliverables are done or the project is stopped, and you need to hand over, release people and close it formally. *42 checks, 9 Must*
+- [Managing dependencies across related projects](https://www.cheatgrid.com/checklists/project-management-fundamentals/managing-dependencies-across-related-projects): Several projects feed one larger goal and a delay or change in one could break another. *41 checks, 9 Must*
+- [Choosing a delivery approach for a project](https://www.cheatgrid.com/checklists/project-management-fundamentals/choosing-a-delivery-approach-for-a-project): Starting a new project and deciding whether to run it plan-driven, agile or a blend of both. *33 checks, 8 Must*
+- [Handling a change request](https://www.cheatgrid.com/checklists/project-management-fundamentals/handling-a-change-request): Someone asks to add, drop or change something after the scope baseline is agreed. *40 checks, 9 Must*
+- [Building a project budget](https://www.cheatgrid.com/checklists/project-management-fundamentals/building-a-project-budget): You need a cost baseline to get funding approved and to measure spending against once work starts. *36 checks, 8 Must*
+- [Estimating project work](https://www.cheatgrid.com/checklists/project-management-fundamentals/estimating-project-work): You or the team must size work packages before the schedule and budget can be built. *32 checks, 8 Must*
+- [Project slipping on schedule or budget](https://www.cheatgrid.com/checklists/project-management-fundamentals/project-slipping-on-schedule-or-budget): The forecast shows a late finish or an overspend and you must find the cause and decide what to do. *40 checks, 9 Must*
 - [Writing a business case](https://www.cheatgrid.com/checklists/business-analysis/writing-a-business-case) (from Business Analyst Essentials)
 - [Mapping stakeholders for a new initiative](https://www.cheatgrid.com/checklists/business-analysis/mapping-stakeholders-for-a-new-initiative) (from Business Analyst Essentials)
+- [Setting up a RACI for a process](https://www.cheatgrid.com/checklists/business-analysis/setting-up-a-raci-for-a-process) (from Business Analyst Essentials)
 - [Getting requirements signed off](https://www.cheatgrid.com/checklists/business-analysis/getting-requirements-signed-off) (from Business Analyst Essentials)
+- [Requirements keep changing mid-project](https://www.cheatgrid.com/checklists/business-analysis/requirements-keep-changing-mid-project) (from Business Analyst Essentials)
 - [Stakeholder demanding an unrealistic deadline](https://www.cheatgrid.com/checklists/engineering-manager/stakeholder-demanding-an-unrealistic-deadline) (from Engineering Manager)
+- [Running a regular project risk review](https://www.cheatgrid.com/checklists/project-management-fundamentals/running-a-regular-project-risk-review): When the weekly or monthly risk review comes round and the register needs to reflect what has changed since last time. *35 checks, 8 Must*
+- [Planning project communications](https://www.cheatgrid.com/checklists/project-management-fundamentals/planning-project-communications): When a project is starting or its stakeholders change and you need to settle who hears what, how often and from whom. *44 checks, 9 Must*
+- [Forecasting project cost to complete](https://www.cheatgrid.com/checklists/project-management-fundamentals/forecasting-project-cost-to-complete): When the monthly finance checkpoint comes round and you must say what the project will really cost by the end, not just what it spent. *38 checks, 7 Must*
+- [Tracking benefits after a project delivers](https://www.cheatgrid.com/checklists/project-management-fundamentals/tracking-benefits-after-a-project-delivers): When a project is approved or nearing handover and someone must show, months later, that the promised savings or gains really arrived. *43 checks, 9 Must*
+- [Fitting agile teams into a phased plan](https://www.cheatgrid.com/checklists/project-management-fundamentals/fitting-agile-teams-into-a-phased-plan): When some teams work in sprints while the sponsor, budget and gates still expect fixed milestones, dates and phase reports. *39 checks, 8 Must*
+- [Running a project steering committee meeting](https://www.cheatgrid.com/checklists/project-management-fundamentals/running-a-project-steering-committee-meeting): When the regular steering committee is coming up and you need its members to make the decisions the project is waiting on. *43 checks, 8 Must*
+- [Compressing a project schedule](https://www.cheatgrid.com/checklists/project-management-fundamentals/compressing-a-project-schedule): When the end date must move earlier or a slip must be recovered and you are weighing crashing, fast-tracking or cutting scope. *45 checks, 8 Must*
+- [Rebaselining a project plan](https://www.cheatgrid.com/checklists/project-management-fundamentals/rebaselining-a-project-plan): When the approved dates or budget no longer mean anything and you need a new baseline the sponsor will approve. *45 checks, 9 Must*
+- [Status green but project in trouble](https://www.cheatgrid.com/checklists/project-management-fundamentals/status-green-but-project-in-trouble): When reports say on track but the team, small misses between tasks or your own gut say otherwise. *45 checks, 7 Must*
+- [Sponsor gone quiet on the project](https://www.cheatgrid.com/checklists/project-management-fundamentals/sponsor-gone-quiet-on-the-project): When the sponsor misses meetings, slow-walks decisions or stops answering, and the project starts stalling on choices only they can make. *43 checks, 8 Must*
+- [Escalating a project issue](https://www.cheatgrid.com/checklists/project-management-fundamentals/escalating-a-project-issue): When a problem on the project is beyond your authority to fix, or past its agreed limit, and needs someone above you. *37 checks, 9 Must*
+- [Kicking off a project](https://www.cheatgrid.com/checklists/project-management-fundamentals/kicking-off-a-project): When the project is approved and you are about to bring the team, sponsor and key stakeholders together for the first time. *34 checks, 8 Must*
+- [Planning a go-live cutover](https://www.cheatgrid.com/checklists/project-management-fundamentals/planning-a-go-live-cutover): When a system or process change is weeks from going live and you need the step-by-step switchover, decision points and fallback agreed. *45 checks, 9 Must*
+- [Planning user acceptance testing](https://www.cheatgrid.com/checklists/business-analysis/planning-user-acceptance-testing) (from Business Analyst Essentials)
+- [Planning adoption of a business change](https://www.cheatgrid.com/checklists/business-analysis/planning-adoption-of-a-business-change) (from Business Analyst Essentials)
+- [Facilitating a group meeting](https://www.cheatgrid.com/checklists/effective-communication/facilitating-a-group-meeting) (from Communicating with Impact)
 
 ### Prompt Engineering & Everyday AI
 
@@ -966,6 +2311,22 @@
 - [Researching a question with AI search](https://www.cheatgrid.com/checklists/prompt-engineering/researching-a-question-with-ai-search): You need current or sourced information on a topic and want an AI to search the web and cite sources, not answer from memory. *37 checks, 7 Must*
 - [Checking an AI answer before trusting it](https://www.cheatgrid.com/checklists/prompt-engineering/checking-an-ai-answer-before-trusting-it): An AI gave you an answer you are about to act on, send or repeat, and you need to know which parts are actually true. *27 checks, 5 Must*
 - [Asking AI about a document or image](https://www.cheatgrid.com/checklists/prompt-engineering/asking-ai-about-a-document-or-image): You have a PDF, spreadsheet, screenshot or photo and want an AI to read, summarize, compare or pull details out of it. *29 checks, 8 Must*
+- [Writing a prompt for an AI image](https://www.cheatgrid.com/checklists/prompt-engineering/writing-a-prompt-for-an-ai-image): You need a picture for a slide, post, card or idea and want an image generator to produce it without endless retries. *45 checks, 9 Must*
+- [Choosing an AI tool for a task](https://www.cheatgrid.com/checklists/prompt-engineering/choosing-an-ai-tool-for-a-task): You have a job (research, a draft, an image, data) and are unsure which assistant, mode or model fits it. *31 checks, 8 Must*
+- [Keeping private information out of AI chats](https://www.cheatgrid.com/checklists/prompt-engineering/keeping-private-information-out-of-ai-chats): You are about to paste something about your work, clients, health, money or other people into an AI chat or upload. *27 checks, 9 Must*
+- [AI ignoring part of your prompt](https://www.cheatgrid.com/checklists/prompt-engineering/ai-ignoring-part-of-your-prompt): The answer keeps skipping or breaking one of your instructions, even though the prompt says it plainly, and rewording has not helped. *37 checks, 7 Must*
+- [Drafting writing with AI](https://www.cheatgrid.com/checklists/prompt-engineering/drafting-writing-with-ai): You need an email, report, post or cover letter and want AI to write a first draft you will send under your own name. *29 checks, 7 Must*
+- [Fixing an AI answer that missed](https://www.cheatgrid.com/checklists/prompt-engineering/fixing-an-ai-answer-that-missed): The first answer is close but off in tone, depth or focus, and you are deciding whether to reply, edit or start again. *30 checks, 7 Must*
+- [Long AI chat losing the thread](https://www.cheatgrid.com/checklists/prompt-engineering/long-ai-chat-losing-the-thread): Deep into a long conversation the AI forgets earlier decisions, repeats itself, contradicts itself or slips back to an old draft. *32 checks, 9 Must*
+- [AI making up facts or sources](https://www.cheatgrid.com/checklists/prompt-engineering/ai-making-up-facts-or-sources): You keep catching invented quotes, studies, links, figures or product features and want to stop asking in ways that invite them. *27 checks, 7 Must*
+- [AI agreeing with whatever you say](https://www.cheatgrid.com/checklists/prompt-engineering/ai-agreeing-with-whatever-you-say): The AI praises your plan, changes its answer the moment you push back, or never finds fault in work you asked it to critique. *32 checks, 8 Must*
+- [Analysing a spreadsheet with AI](https://www.cheatgrid.com/checklists/prompt-engineering/analysing-a-spreadsheet-with-ai): You upload a spreadsheet or CSV and ask AI for totals, trends, charts or a summary you plan to share or act on. *43 checks, 9 Must*
+- [AI image not matching your prompt](https://www.cheatgrid.com/checklists/prompt-engineering/ai-image-not-matching-your-prompt): The generated image keeps getting the text, the count of things, the layout or one key detail wrong however you reword it. *38 checks, 7 Must*
+- [Letting AI act in your accounts](https://www.cheatgrid.com/checklists/prompt-engineering/letting-ai-act-in-your-accounts): You are about to connect AI to email, calendar, files or a browser, or let an agent send, book or buy for you. *33 checks, 9 Must*
+- [AI answers too long or padded](https://www.cheatgrid.com/checklists/prompt-engineering/ai-answers-too-long-or-padded): Every reply comes back as headings, bullet lists, caveats and a summary when you wanted a few plain sentences. *42 checks, 7 Must*
+- [AI getting numbers or math wrong](https://www.cheatgrid.com/checklists/prompt-engineering/ai-getting-numbers-or-math-wrong): A total, percentage, word count or conversion from the AI turns out wrong, or you are about to rely on one. *27 checks, 9 Must*
+- [AI giving different answers each time](https://www.cheatgrid.com/checklists/prompt-engineering/ai-giving-different-answers-each-time): You ask the same thing twice, or reuse a saved prompt, and get a different answer, a different verdict or worse quality than before. *39 checks, 8 Must*
+- [Running into AI message limits](https://www.cheatgrid.com/checklists/prompt-engineering/running-into-ai-message-limits): The tool tells you that you have hit your limit partway through a task, sooner than you expected. *31 checks, 9 Must*
 
 ### React
 
@@ -977,14 +2338,59 @@
 - [Choosing how a page renders](https://www.cheatgrid.com/checklists/react-developer/choosing-how-a-page-renders): Starting a new page in a server-rendered app and deciding what runs on the server, what in the browser, and what gets cached. *40 checks, 9 Must*
 - [Testing a component or hook](https://www.cheatgrid.com/checklists/react-developer/testing-a-component-or-hook): You finished or changed a component, hook or form and need tests that catch real breakage without failing on every refactor. *38 checks, 7 Must*
 - [Checking a UI change before merge](https://www.cheatgrid.com/checklists/react-developer/checking-a-ui-change-before-merge): You think a component or screen change is done and are about to open the pull request, or you are reviewing a teammate's. *38 checks, 7 Must*
+- [Getting a web app ready for launch](https://www.cheatgrid.com/checklists/react-developer/getting-a-web-app-ready-for-launch): A React or Next.js app, or a big feature in one, is about to go live to real users for the first time. *44 checks, 9 Must*
+- [Showing user-supplied content safely](https://www.cheatgrid.com/checklists/react-developer/showing-user-supplied-content-safely): A screen will render text, links, rich text, markdown or files that users or outside systems supplied, such as comments, profiles or messages. *36 checks, 9 Must*
+- [Effect running too often or looping](https://www.cheatgrid.com/checklists/react-developer/effect-running-too-often-or-looping): An effect fires on every render, calls the API in a loop, runs twice in development, or works with old values. *32 checks, 9 Must*
+- [Interface lagging on typing or scrolling](https://www.cheatgrid.com/checklists/react-developer/interface-lagging-on-typing-or-scrolling): Typing in an input, scrolling a list or opening a panel stutters and the profiler shows components rendering far more than expected. *43 checks, 7 Must*
+- [Page slow to load](https://www.cheatgrid.com/checklists/react-developer/page-slow-to-load): A page takes too long to show content, scores badly on a speed report, or people say the first visit feels sluggish. *44 checks, 8 Must*
+- [Hydration mismatch errors](https://www.cheatgrid.com/checklists/react-developer/hydration-mismatch-errors): The console or error tracker says the server HTML did not match what the browser rendered, or content flickers on load. *33 checks, 7 Must*
+- [Works locally, broken after deploy](https://www.cheatgrid.com/checklists/react-developer/works-locally-broken-after-deploy): The app runs fine on your machine but the hosted build fails, or shows blank pages, missing data or server errors. *41 checks, 9 Must*
+- [Upgrading a framework or runtime](https://www.cheatgrid.com/checklists/backend-developer/upgrading-a-framework-or-runtime) (from Backend Developer)
 - [Handling app secrets and API keys](https://www.cheatgrid.com/checklists/web-security-essentials/handling-app-secrets-and-api-keys) (from Web & Application Security)
 - [Setting up login sessions and cookies](https://www.cheatgrid.com/checklists/web-security-essentials/setting-up-login-sessions-and-cookies) (from Web & Application Security)
 - [Building a reusable UI component](https://www.cheatgrid.com/checklists/frontend-developer/building-a-reusable-ui-component) (from Frontend Developer)
+- [Building an accessible custom widget](https://www.cheatgrid.com/checklists/frontend-developer/building-an-accessible-custom-widget) (from Frontend Developer)
+- [Content jumping around while page loads](https://www.cheatgrid.com/checklists/frontend-developer/content-jumping-while-page-loads) (from Frontend Developer)
 - [Upgrading frontend dependencies](https://www.cheatgrid.com/checklists/frontend-developer/upgrading-frontend-dependencies) (from Frontend Developer)
 - [Setting up a new frontend project](https://www.cheatgrid.com/checklists/frontend-developer/setting-up-a-new-frontend-project) (from Frontend Developer)
 - [Building UI before the API is ready](https://www.cheatgrid.com/checklists/frontend-developer/building-ui-before-the-api-is-ready) (from Frontend Developer)
+- [Adding a package or third-party script](https://www.cheatgrid.com/checklists/frontend-developer/adding-a-package-or-third-party-script) (from Frontend Developer)
 - [Adding sign-in to a frontend app](https://www.cheatgrid.com/checklists/frontend-developer/adding-sign-in-to-a-frontend-app) (from Frontend Developer)
+- [Page showing old data after a save](https://www.cheatgrid.com/checklists/full-stack-developer/page-showing-old-data-after-a-save) (from Full Stack Developer)
 - [API calls failing only in the browser](https://www.cheatgrid.com/checklists/full-stack-developer/api-calls-failing-only-in-the-browser) (from Full Stack Developer)
+- [Handling loading and error states](https://www.cheatgrid.com/checklists/react-developer/handling-loading-and-error-states): Wiring a screen that waits on data or code, and deciding what users see while it loads, fails or comes back empty. *44 checks, 9 Must*
+- [Writing a custom hook](https://www.cheatgrid.com/checklists/react-developer/writing-a-custom-hook): The same state and effect logic shows up in a second component. *37 checks, 8 Must*
+- [Saving user changes to the server](https://www.cheatgrid.com/checklists/react-developer/saving-user-changes-to-the-server): Wiring a button or form submit that creates, edits or deletes data, through a client API call or a server action. *45 checks, 9 Must*
+- [Splitting work between server and client](https://www.cheatgrid.com/checklists/react-developer/splitting-work-between-server-and-client): Building a new page or feature in a server-rendering React app and deciding which parts run in the browser. *30 checks, 9 Must*
+- [Component tests failing or flaky](https://www.cheatgrid.com/checklists/react-developer/component-tests-failing-or-flaky): A component or hook test fails for a reason besides the code, passes alone but fails in the full run, or warns about act. *44 checks, 9 Must*
+- [Writing stories for a component](https://www.cheatgrid.com/checklists/react-developer/writing-stories-for-a-component): A component joins the shared library and its states need to be viewable and reproducible in isolation. *33 checks, 9 Must*
+- [Migrating a legacy global store](https://www.cheatgrid.com/checklists/react-developer/migrating-a-legacy-global-store): Inheriting an old global store with hand-written actions and reducers that every change has to go through. *41 checks, 9 Must*
+- [Adding themes and dark mode](https://www.cheatgrid.com/checklists/react-developer/adding-themes-and-dark-mode): Adding dark mode, a brand theme or user-chosen colours to an app, often on top of a copied-in component library. *37 checks, 8 Must*
+- [Sharing code between web and native apps](https://www.cheatgrid.com/checklists/react-developer/sharing-code-between-web-and-native-apps): A React web app gets a React Native companion, or the mobile app needs the same logic as the site. *35 checks, 7 Must*
+- [Setting up error tracking in the browser](https://www.cheatgrid.com/checklists/react-developer/setting-up-error-tracking-in-the-browser): Users report bugs nobody on the team can reproduce, and the app keeps no record of browser errors. *45 checks, 9 Must*
+- [Moving a client-only app onto a framework](https://www.cheatgrid.com/checklists/react-developer/moving-a-client-only-app-onto-a-framework): An old single-page app built on a retired starter needs to move to a full framework with routing and server rendering. *45 checks, 9 Must*
+- [Translating an app into other languages](https://www.cheatgrid.com/checklists/react-developer/translating-an-app-into-other-languages): The product starts selling in another country, or a first non-English customer needs the interface in their language. *45 checks, 9 Must*
+- [Splitting up an oversized component](https://www.cheatgrid.com/checklists/react-developer/splitting-up-an-oversized-component): A component has grown to hundreds of lines with many states and effects, and every change breaks something. *39 checks, 8 Must*
+- [Page waiting on too many API calls](https://www.cheatgrid.com/checklists/full-stack-developer/page-waiting-on-too-many-api-calls) (from Full Stack Developer)
+- [Getting a page found in search](https://www.cheatgrid.com/checklists/frontend-developer/getting-a-page-found-in-search) (from Frontend Developer)
+- [Auditing a built page for accessibility](https://www.cheatgrid.com/checklists/frontend-developer/auditing-a-built-page-for-accessibility) (from Frontend Developer)
+- [Bug only some users can see](https://www.cheatgrid.com/checklists/frontend-developer/bug-only-some-users-can-see) (from Frontend Developer)
+- [Layout breaking at some screen sizes](https://www.cheatgrid.com/checklists/frontend-developer/layout-breaking-at-some-screen-sizes) (from Frontend Developer)
+- [Checking a page across browsers](https://www.cheatgrid.com/checklists/frontend-developer/checking-a-page-across-browsers) (from Frontend Developer)
+- [Typing data that comes from an API](https://www.cheatgrid.com/checklists/frontend-developer/typing-data-that-comes-from-an-api) (from Frontend Developer)
+- [Keeping filters and pagination in the URL](https://www.cheatgrid.com/checklists/frontend-developer/keeping-filters-and-pagination-in-the-url) (from Frontend Developer)
+- [Showing a large list or data table](https://www.cheatgrid.com/checklists/frontend-developer/showing-a-large-list-or-data-table) (from Frontend Developer)
+- [Production build failing but dev works](https://www.cheatgrid.com/checklists/frontend-developer/production-build-failing-but-dev-works) (from Frontend Developer)
+- [Users seeing an old version after release](https://www.cheatgrid.com/checklists/frontend-developer/users-seeing-an-old-version-after-release) (from Frontend Developer)
+- [Page slowing down the longer it's open](https://www.cheatgrid.com/checklists/frontend-developer/page-slowing-down-the-longer-its-open) (from Frontend Developer)
+- [Setting up environment config for a frontend](https://www.cheatgrid.com/checklists/frontend-developer/setting-up-environment-config-for-a-frontend) (from Frontend Developer)
+- [Showing live updates in the UI](https://www.cheatgrid.com/checklists/frontend-developer/showing-live-updates-in-the-ui) (from Frontend Developer)
+- [Core Web Vitals failing for real users](https://www.cheatgrid.com/checklists/frontend-developer/core-web-vitals-failing-for-real-users) (from Frontend Developer)
+- [Structuring CSS for a growing app](https://www.cheatgrid.com/checklists/frontend-developer/structuring-css-for-a-growing-app) (from Frontend Developer)
+- [Sharing types between frontend and backend](https://www.cheatgrid.com/checklists/full-stack-developer/sharing-types-between-frontend-and-backend) (from Full Stack Developer)
+- [Releasing a feature behind a flag](https://www.cheatgrid.com/checklists/full-stack-developer/releasing-a-feature-behind-a-flag) (from Full Stack Developer)
+- [Keeping tokens safe in a browser app](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tokens-safe-in-a-browser-app) (from Web & Application Security)
+- [Automating an end-to-end user flow](https://www.cheatgrid.com/checklists/qa-automation-engineer/automating-an-end-to-end-user-flow) (from QA Automation Engineer)
 
 ### SQL & Relational Databases
 
@@ -996,8 +2402,36 @@
 - [Queries stuck waiting on locks](https://www.cheatgrid.com/checklists/sql-and-databases/queries-stuck-waiting-on-locks): Writes hang, requests time out together, or logs show deadlock errors, while CPU and disk on the database look quiet. *37 checks, 9 Must*
 - [Getting a database ready for production](https://www.cheatgrid.com/checklists/sql-and-databases/getting-a-database-ready-for-production): Before a new database takes real traffic, or when a database that grew up as a side project starts to matter. *45 checks, 8 Must*
 - [Running a one-off data fix in production](https://www.cheatgrid.com/checklists/sql-and-databases/running-a-one-off-data-fix-in-production): About to run an UPDATE or DELETE by hand against production to fix bad data or close a support ticket. *38 checks, 6 Must*
+- [Running out of database connections](https://www.cheatgrid.com/checklists/sql-and-databases/running-out-of-database-connections): Errors say too many clients or the pool timed out, often right after a traffic spike, a deploy or scaling out. *45 checks, 9 Must*
 - [Setting up database replication and failover](https://www.cheatgrid.com/checklists/system-design/setting-up-database-replication-and-failover) (from System Design)
 - [Changing a live database schema](https://www.cheatgrid.com/checklists/backend-developer/changing-a-live-database-schema) (from Backend Developer)
+- [Setting up database roles and permissions](https://www.cheatgrid.com/checklists/sql-and-databases/setting-up-database-roles-and-permissions): A new app, service, analyst or teammate needs database access, or you are tightening who can do what before go-live. *44 checks, 9 Must*
+- [Upgrading a database major version](https://www.cheatgrid.com/checklists/sql-and-databases/upgrading-a-database-major-version): Your database version is nearing end of support, your provider is forcing an upgrade, or you need a newer version's feature. *45 checks, 9 Must*
+- [Adding vector search to a database](https://www.cheatgrid.com/checklists/sql-and-databases/adding-vector-search-to-a-database): You are storing embeddings next to your relational data so the app can find similar items, documents or answers. *44 checks, 9 Must*
+- [Connecting an app to a serverless database](https://www.cheatgrid.com/checklists/sql-and-databases/connecting-an-app-to-a-serverless-database): You are putting an app on a serverless Postgres service, or connecting serverless functions or edge code to a database. *31 checks, 9 Must*
+- [Setting up database monitoring and alerts](https://www.cheatgrid.com/checklists/sql-and-databases/setting-up-database-monitoring-and-alerts): A database is going live or has just surprised you, and you choose what to watch and what should page someone. *40 checks, 9 Must*
+- [Partitioning a large table](https://www.cheatgrid.com/checklists/sql-and-databases/partitioning-a-large-table): A table has grown so large that deleting old data, cleanup or index maintenance hurts, and you consider splitting it by date or key. *39 checks, 9 Must*
+- [Read replica lagging behind the primary](https://www.cheatgrid.com/checklists/sql-and-databases/read-replica-lagging-behind-the-primary): Users see old data right after saving, or monitoring shows a replica falling seconds or minutes behind the primary. *39 checks, 8 Must*
+- [Data deleted or overwritten by mistake](https://www.cheatgrid.com/checklists/sql-and-databases/data-deleted-or-overwritten-by-mistake): A bad update, delete, migration or script has changed or removed production rows and you need them back. *44 checks, 9 Must*
+- [Database disk usage growing fast](https://www.cheatgrid.com/checklists/sql-and-databases/database-disk-usage-growing-fast): Disk alerts fire, or database storage keeps climbing much faster than the data you think you store. *44 checks, 8 Must*
+- [Loading a large dataset into a table](https://www.cheatgrid.com/checklists/sql-and-databases/loading-a-large-dataset-into-a-table): You need to import millions of rows from a file, another system or a backfill into a database table. *43 checks, 9 Must*
+- [Setting up backups and disaster recovery](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-backups-and-disaster-recovery) (from Cloud Engineer)
+- [Setting up a managed cloud database](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-a-managed-cloud-database) (from Cloud Engineer)
+- [Wrapping work in a database transaction](https://www.cheatgrid.com/checklists/backend-developer/wrapping-work-in-a-database-transaction) (from Backend Developer)
+- [Caching database reads](https://www.cheatgrid.com/checklists/system-design/caching-database-reads) (from System Design)
+- [Generating unique IDs for records](https://www.cheatgrid.com/checklists/computer-science-fundamentals/generating-unique-ids-for-records) (from Computer Science Fundamentals)
+- [Capturing changes from a production database](https://www.cheatgrid.com/checklists/data-engineer/capturing-changes-from-a-production-database) (from Data Engineer)
+- [Setting up schema migrations for a project](https://www.cheatgrid.com/checklists/sql-and-databases/setting-up-schema-migrations-for-a-project): Starting a new project or service, or taking over one where schema changes are run by hand and environments have drifted apart. *43 checks, 9 Must*
+- [Storing JSON in a relational table](https://www.cheatgrid.com/checklists/sql-and-databases/storing-json-in-a-relational-table): Tempted to add a JSON column for flexible attributes, settings or another system's payload instead of designing more columns or tables. *39 checks, 7 Must*
+- [Purging old rows from a large table](https://www.cheatgrid.com/checklists/sql-and-databases/purging-old-rows-from-a-large-table): A log, event or history table keeps growing and old rows must be removed or moved on a schedule, or a retention rule says so. *39 checks, 9 Must*
+- [Reviewing SQL changes in a pull request](https://www.cheatgrid.com/checklists/sql-and-databases/reviewing-sql-changes-in-a-pull-request): A teammate's pull request adds or changes queries, raw SQL or ORM data access and you are reviewing it, or checking your own first. *44 checks, 9 Must*
+- [Database CPU pegged at full load](https://www.cheatgrid.com/checklists/sql-and-databases/database-cpu-pegged-at-full-load): An alert or dashboard shows database CPU near full for minutes or hours and every query on it slows, not just one. *43 checks, 7 Must*
+- [Database migrations failing or out of sync](https://www.cheatgrid.com/checklists/full-stack-developer/database-migrations-failing-or-out-of-sync) (from Full Stack Developer)
+- [Scaling a database past one server](https://www.cheatgrid.com/checklists/system-design/scaling-a-database-past-one-server) (from System Design)
+- [Failover losing writes or splitting brain](https://www.cheatgrid.com/checklists/system-design/failover-losing-writes-or-splitting-brain) (from System Design)
+- [Times and dates coming out wrong](https://www.cheatgrid.com/checklists/computer-science-fundamentals/times-and-dates-coming-out-wrong) (from Computer Science Fundamentals)
+- [Keeping tenant data apart](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tenant-data-apart) (from Web & Application Security)
+- [Getting to know an unfamiliar database](https://www.cheatgrid.com/checklists/data-analyst/getting-to-know-an-unfamiliar-database) (from Data Analyst)
 
 ### Statistics for Data Work
 
@@ -1010,7 +2444,34 @@
 - [Reviewing someone else's analysis or chart](https://www.cheatgrid.com/checklists/statistics-for-data/reviewing-someone-elses-analysis-or-chart): A colleague, vendor or report puts a number or chart in front of you and you must decide whether to trust it. *45 checks, 9 Must*
 - [Explaining why a metric moved](https://www.cheatgrid.com/checklists/statistics-for-data/explaining-why-a-metric-moved): A dashboard or report number jumped or dropped, and someone asks you why before the next meeting or decision. *38 checks, 9 Must*
 - [Reading out an A/B test result](https://www.cheatgrid.com/checklists/data-scientist/reading-out-an-ab-test-result) (from Data Scientist)
+- [Analysing survey responses](https://www.cheatgrid.com/checklists/data-analyst/analysing-survey-responses) (from Data Analyst)
 - [Checking your analysis before you share it](https://www.cheatgrid.com/checklists/data-analyst/checking-your-analysis-before-you-share-it) (from Data Analyst)
+- [Handling missing data in an analysis](https://www.cheatgrid.com/checklists/statistics-for-data/handling-missing-data-in-an-analysis): You are about to analyse a dataset and some fields are blank, coded as placeholders, or missing for whole groups of rows. *43 checks, 8 Must*
+- [Picking a distribution for your data](https://www.cheatgrid.com/checklists/statistics-for-data/picking-a-distribution-for-your-data): You need to model a quantity, simulate it or pick a test, and must decide what shape its values really follow. *39 checks, 9 Must*
+- [Working out what a positive flag means](https://www.cheatgrid.com/checklists/statistics-for-data/working-out-what-a-positive-flag-means): A test, alert or screening rule says yes and you need the real chance the case is actually positive. *34 checks, 7 Must*
+- [Setting up a Bayesian analysis](https://www.cheatgrid.com/checklists/statistics-for-data/setting-up-a-bayesian-analysis): You are building a Bayesian model and need to choose its priors and check it before reporting the posterior. *42 checks, 9 Must*
+- [Analysing repeated or grouped measurements](https://www.cheatgrid.com/checklists/statistics-for-data/analysing-repeated-or-grouped-measurements): Your rows are not independent: the same people measured several times, students within schools, or orders within customers. *43 checks, 7 Must*
+- [Planning a sample and its size](https://www.cheatgrid.com/checklists/statistics-for-data/planning-a-sample-and-its-size): You must estimate something from part of a population (records to audit, people to survey, items to inspect) and decide how many and which. *39 checks, 9 Must*
+- [Running many tests on one dataset](https://www.cheatgrid.com/checklists/statistics-for-data/running-many-tests-on-one-dataset): You are comparing many metrics, segments or groups at once and need to know which differences are real. *36 checks, 8 Must*
+- [Deciding what to do with outliers](https://www.cheatgrid.com/checklists/statistics-for-data/deciding-what-to-do-with-outliers): A few values sit far from the rest and you must decide whether they are errors, real but rare, or the actual story. *42 checks, 7 Must*
+- [Modeling a yes or no outcome](https://www.cheatgrid.com/checklists/statistics-for-data/modeling-a-yes-or-no-outcome): Your outcome is yes or no (bought, churned, passed) and you need to estimate what drives it or compare groups after adjusting. *33 checks, 8 Must*
+- [Analysing time until an event](https://www.cheatgrid.com/checklists/statistics-for-data/analysing-time-until-an-event): You are measuring how long until something happens (a customer leaves, a machine fails, a ticket closes) and some cases have not happened yet. *45 checks, 9 Must*
+- [Finding that did not hold up again](https://www.cheatgrid.com/checklists/statistics-for-data/finding-that-did-not-hold-up-again): A result that looked solid shrank or vanished when it was rerun, rolled out, or checked on new data. *44 checks, 8 Must*
+- [Explaining uncertainty to decision makers](https://www.cheatgrid.com/checklists/statistics-for-data/explaining-uncertainty-to-decision-makers): You must present an estimate, forecast or test result to people who will act on it and want one number. *42 checks, 9 Must*
+- [Your numbers disagree with another team's](https://www.cheatgrid.com/checklists/data-scientist/your-numbers-disagree-with-another-teams) (from Data Scientist)
+- [Comparing results across time periods](https://www.cheatgrid.com/checklists/data-analyst/comparing-results-across-time-periods) (from Data Analyst)
+- [Presenting findings to decision makers](https://www.cheatgrid.com/checklists/data-scientist/presenting-findings-to-decision-makers) (from Data Scientist)
+- [Designing a customer survey](https://www.cheatgrid.com/checklists/product-manager/designing-a-customer-survey) (from Product Manager)
+- [Checking whether two measures are related](https://www.cheatgrid.com/checklists/statistics-for-data/checking-whether-two-measures-are-related): When someone asks whether two numbers go together, like spend and satisfaction, before anyone models or acts on it. *40 checks, 8 Must*
+- [Checking if an effect differs by subgroup](https://www.cheatgrid.com/checklists/statistics-for-data/checking-if-an-effect-differs-by-group): When someone asks if a result works better for new users, one region or an age group, or before you plan a split. *37 checks, 7 Must*
+- [Test result came back not significant](https://www.cheatgrid.com/checklists/statistics-for-data/test-result-came-back-not-significant): When a test or experiment you expected to show an effect comes back with a p-value above the cutoff. *32 checks, 8 Must*
+- [Modeling counts of events](https://www.cheatgrid.com/checklists/statistics-for-data/modeling-counts-of-events): When the thing you predict or compare is a count, like tickets per day, defects per batch or visits per patient. *37 checks, 8 Must*
+- [Finding segments with cluster analysis](https://www.cheatgrid.com/checklists/statistics-for-data/finding-natural-groups-in-your-data): When someone asks you to segment customers, patients or products into types, or you suspect the data holds distinct groups. *36 checks, 9 Must*
+- [Overall result flipping within every group](https://www.cheatgrid.com/checklists/statistics-for-data/overall-result-flipping-within-every-group): When a total shows one direction but every segment shows the opposite, or totals and breakdowns tell different stories. *25 checks, 8 Must*
+- [Choosing the right chart for your data](https://www.cheatgrid.com/checklists/data-analyst/choosing-the-right-chart-for-your-data) (from Data Analyst)
+- [Scoping an analysis request](https://www.cheatgrid.com/checklists/data-scientist/scoping-an-analysis-request) (from Data Scientist)
+- [Making an analysis reproducible](https://www.cheatgrid.com/checklists/data-scientist/making-an-analysis-reproducible) (from Data Scientist)
+- [Cleaning a raw data export](https://www.cheatgrid.com/checklists/data-analyst/cleaning-a-raw-data-export) (from Data Analyst)
 
 ### System Design
 
@@ -1022,8 +2483,51 @@
 - [Keeping data consistent across services](https://www.cheatgrid.com/checklists/system-design/keeping-data-consistent-across-services): When one user action must update data owned by two or more services, like an order, a payment and stock. *42 checks, 9 Must*
 - [Drawing service boundaries](https://www.cheatgrid.com/checklists/system-design/drawing-service-boundaries): When designing a system as several services, or deciding what a new service should own. *35 checks, 8 Must*
 - [Making service calls fail safely](https://www.cheatgrid.com/checklists/system-design/making-service-calls-fail-safely): When adding a call to another service or a third party, or after one slow dependency dragged everything down. *42 checks, 8 Must*
+- [Reviewing a design for failure points](https://www.cheatgrid.com/checklists/system-design/reviewing-a-design-for-failure-points): Before a design review or launch, or after adding a dependency, when asking what happens if each part slows down or dies. *38 checks, 9 Must*
+- [Cache serving stale or wrong data](https://www.cheatgrid.com/checklists/system-design/cache-serving-stale-or-wrong-data): When users see old values after an update, or two pages disagree about the same data. *45 checks, 9 Must*
+- [Latency climbing as traffic grows](https://www.cheatgrid.com/checklists/system-design/latency-climbing-as-traffic-grows): When response times rise with load, the slowest requests spike at peak, or a load test slows well before its target. *44 checks, 8 Must*
+- [Queue backlog keeps growing](https://www.cheatgrid.com/checklists/system-design/queue-backlog-keeps-growing): When messages pile up faster than consumers drain them, or jobs finish hours later than they should. *38 checks, 8 Must*
+- [Rate limiting a public endpoint](https://www.cheatgrid.com/checklists/web-security-essentials/rate-limiting-a-public-endpoint) (from Web & Application Security)
+- [Choosing a data store for a system](https://www.cheatgrid.com/checklists/software-architect/choosing-a-data-store-for-a-system) (from Software Architect)
 - [Choosing a shard or partition key](https://www.cheatgrid.com/checklists/mongodb-and-nosql/choosing-a-shard-or-partition-key) (from MongoDB & NoSQL Databases)
+- [Making write endpoints safe to retry](https://www.cheatgrid.com/checklists/api-design/making-write-endpoints-safe-to-retry) (from API Design)
+- [Putting an API behind a gateway](https://www.cheatgrid.com/checklists/api-design/putting-an-api-behind-a-gateway) (from API Design)
 - [Using a lock across several machines](https://www.cheatgrid.com/checklists/computer-science-fundamentals/using-a-lock-across-several-machines) (from Computer Science Fundamentals)
+- [Walking through a system design interview](https://www.cheatgrid.com/checklists/system-design/walking-through-a-system-design-interview): Before a mock or real interview, or when a practice answer keeps stalling halfway through the hour. *45 checks, 9 Must*
+- [Serving content through a CDN](https://www.cheatgrid.com/checklists/system-design/serving-content-through-a-cdn): When a new site or media feature goes live, or origin load and bandwidth bills climb with traffic from far away users. *45 checks, 8 Must*
+- [Choosing consistency for replicated data](https://www.cheatgrid.com/checklists/system-design/choosing-consistency-for-replicated-data): When a feature reads data that lives on several replicas or regions, and someone asks what users see during lag or a partition. *37 checks, 9 Must*
+- [Scaling a database past one server](https://www.cheatgrid.com/checklists/system-design/scaling-a-database-past-one-server): When the primary database nears its limits on CPU, storage or connections and a bigger machine is no longer enough or affordable. *45 checks, 9 Must*
+- [Designing an event-driven workflow](https://www.cheatgrid.com/checklists/system-design/designing-an-event-driven-workflow): When a business flow spans several services and you consider having them react to published events instead of calling each other. *37 checks, 7 Must*
+- [Letting services find each other](https://www.cheatgrid.com/checklists/system-design/letting-services-find-each-other): When services move from fixed addresses to many instances that come and go with deploys and autoscaling. *35 checks, 9 Must*
+- [Protecting a service from overload](https://www.cheatgrid.com/checklists/system-design/protecting-a-service-from-overload): When designing a service that must stay up through traffic spikes, or after one spike turned slowness into a full outage. *45 checks, 9 Must*
+- [Running a service in several regions](https://www.cheatgrid.com/checklists/system-design/running-a-service-in-several-regions): When users far away need lower latency, or the business asks to survive a whole region going down. *44 checks, 9 Must*
+- [Failover losing writes or splitting brain](https://www.cheatgrid.com/checklists/system-design/failover-losing-writes-or-splitting-brain): After a database failover, recent writes are missing, or two nodes both acted as primary for a while. *44 checks, 9 Must*
+- [Pushing real-time updates to clients](https://www.cheatgrid.com/checklists/system-design/pushing-real-time-updates-to-clients): When building chat, live notifications, presence or dashboards that must update without users refreshing the page. *45 checks, 9 Must*
+- [Storing and serving large media files](https://www.cheatgrid.com/checklists/system-design/storing-and-serving-large-media-files): When a design holds user photos, videos or documents, from an upload feature to a video platform interview question. *44 checks, 9 Must*
+- [Generating unique IDs for records](https://www.cheatgrid.com/checklists/computer-science-fundamentals/generating-unique-ids-for-records) (from Computer Science Fundamentals)
+- [Reads missing a write that just succeeded](https://www.cheatgrid.com/checklists/mongodb-and-nosql/reads-missing-a-write-that-just-succeeded) (from MongoDB & NoSQL Databases)
+- [Read replica lagging behind the primary](https://www.cheatgrid.com/checklists/sql-and-databases/read-replica-lagging-behind-the-primary) (from SQL & Relational Databases)
+- [Cascading failure across services](https://www.cheatgrid.com/checklists/site-reliability-engineer/cascading-failure-across-services) (from Site Reliability Engineer)
+- [Separating read and write models](https://www.cheatgrid.com/checklists/software-architect/separating-read-and-write-models) (from Software Architect)
+- [Preparing for a big traffic event](https://www.cheatgrid.com/checklists/site-reliability-engineer/preparing-for-a-big-traffic-event) (from Site Reliability Engineer)
+- [Caching API responses over HTTP](https://www.cheatgrid.com/checklists/api-design/caching-api-responses-over-http) (from API Design)
+- [Scaling a service out to many servers](https://www.cheatgrid.com/checklists/system-design/scaling-a-service-out-to-many-servers): Your service runs as one copy and you are about to run several behind a load balancer. *40 checks, 9 Must*
+- [Shifting traffic with DNS](https://www.cheatgrid.com/checklists/system-design/shifting-traffic-with-dns): You plan to move users to a new server, region or provider, or to use DNS for failover or routing by location. *45 checks, 9 Must*
+- [One key getting most of the traffic](https://www.cheatgrid.com/checklists/system-design/one-key-getting-most-of-the-traffic): A single cache key, record or account takes so much traffic that one node is overloaded while the rest sit idle. *36 checks, 8 Must*
+- [Counting things at high write volume](https://www.cheatgrid.com/checklists/system-design/counting-things-at-high-write-volume): You need views, likes, votes, leaderboards or usage totals for something written far more often than one row can take. *43 checks, 8 Must*
+- [Two data stores drifting out of sync](https://www.cheatgrid.com/checklists/system-design/two-data-stores-drifting-out-of-sync): Search results, a read model or another service show data that no longer matches the main database, and it does not heal on its own. *44 checks, 9 Must*
+- [Changing a message format consumers rely on](https://www.cheatgrid.com/checklists/system-design/changing-a-message-format-consumers-rely-on): You need to add, rename or remove a field in an event or message that other services already consume. *39 checks, 9 Must*
+- [Events arriving twice or out of order](https://www.cheatgrid.com/checklists/system-design/events-arriving-twice-or-out-of-order): A consumer double counts, applies an old update over a newer one, or acts on a record that does not exist yet. *44 checks, 8 Must*
+- [Designing a feed that fans out](https://www.cheatgrid.com/checklists/system-design/designing-a-feed-that-fans-out): You are designing something where one write must show up for many readers: a timeline, activity feed, inbox or notification list. *43 checks, 9 Must*
+- [Defending a design under pushback](https://www.cheatgrid.com/checklists/system-design/defending-a-design-under-pushback): An interviewer or design reviewer challenges a choice you made, such as your consistency model, database or cache, and you answer on the spot. *36 checks, 9 Must*
+- [Weighing what a design will cost](https://www.cheatgrid.com/checklists/system-design/weighing-what-a-design-will-cost): You have a working design and need to know which parts drive the bill, before building or when choosing between two options. *45 checks, 9 Must*
+- [Pinning down quality attribute requirements](https://www.cheatgrid.com/checklists/software-architect/pinning-down-quality-attribute-requirements) (from Software Architect)
+- [Defining SLOs for a service](https://www.cheatgrid.com/checklists/site-reliability-engineer/defining-slos-for-a-service) (from Site Reliability Engineer)
+- [Setting up tracing across services](https://www.cheatgrid.com/checklists/site-reliability-engineer/setting-up-tracing-across-services) (from Site Reliability Engineer)
+- [Capturing changes from a production database](https://www.cheatgrid.com/checklists/data-engineer/capturing-changes-from-a-production-database) (from Data Engineer)
+- [Running out of database connections](https://www.cheatgrid.com/checklists/sql-and-databases/running-out-of-database-connections) (from SQL & Relational Databases)
+- [Setting up autoscaling for a workload](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-autoscaling-for-a-workload) (from Cloud Engineer)
+- [Designing event topics for a stream](https://www.cheatgrid.com/checklists/data-engineer/designing-event-topics-for-a-stream) (from Data Engineer)
 
 ### Web & Application Security
 
@@ -1035,10 +2539,52 @@
 - [Setting up login sessions and cookies](https://www.cheatgrid.com/checklists/web-security-essentials/setting-up-login-sessions-and-cookies): When users sign in to a web app and you decide how they stay signed in, sign out and time out. *45 checks, 9 Must*
 - [Adding sign-in with an OAuth provider](https://www.cheatgrid.com/checklists/web-security-essentials/adding-sign-in-with-an-oauth-provider): You are adding Sign in with Google, GitHub or a company identity provider, or wiring OAuth into a mobile or single-page app. *43 checks, 9 Must*
 - [Issuing and validating JWTs](https://www.cheatgrid.com/checklists/web-security-essentials/issuing-and-validating-jwts): When an API starts accepting bearer tokens, or you choose JWTs for sessions, service-to-service calls or a mobile app. *41 checks, 9 Must*
+- [Adding authorization checks to API endpoints](https://www.cheatgrid.com/checklists/web-security-essentials/adding-authorization-checks-to-api-endpoints): When writing an endpoint that reads or changes data owned by a user, team or tenant, or reviewing one that does. *37 checks, 9 Must*
+- [Rate limiting a public endpoint](https://www.cheatgrid.com/checklists/web-security-essentials/rate-limiting-a-public-endpoint): When an endpoint like login, sign-up, password reset, search or sending messages is about to go public, or is being hammered. *36 checks, 8 Must*
+- [Adding passkey sign-in to an app](https://www.cheatgrid.com/checklists/web-security-essentials/adding-passkey-sign-in-to-an-app): You are adding passkeys or security keys as a login option, or moving some users off passwords. *45 checks, 9 Must*
+- [Getting a feature through security review](https://www.cheatgrid.com/checklists/web-security-essentials/getting-a-feature-through-security-review): Before shipping a change to login, data access or what is exposed, or when a reviewer asks for a security sign-off. *44 checks, 9 Must*
+- [Fixing a reported security vulnerability](https://www.cheatgrid.com/checklists/web-security-essentials/fixing-a-reported-security-vulnerability): When a scanner, penetration tester, bug bounty hunter or user reports a security hole in code you own. *34 checks, 8 Must*
 - [Security review before an API goes live](https://www.cheatgrid.com/checklists/api-design/security-review-before-an-api-goes-live) (from API Design)
+- [Requests failing with 401 or 403](https://www.cheatgrid.com/checklists/api-design/requests-failing-with-401-or-403) (from API Design)
+- [Showing user-supplied content safely](https://www.cheatgrid.com/checklists/react-developer/showing-user-supplied-content-safely) (from React)
 - [Adding security checks to a CI pipeline](https://www.cheatgrid.com/checklists/devsecops/adding-security-checks-to-a-ci-pipeline) (from DevSecOps)
 - [Checking exposure to a newly disclosed vulnerability](https://www.cheatgrid.com/checklists/devsecops/checking-exposure-to-a-newly-disclosed-vulnerability) (from DevSecOps)
 - [Vulnerability findings blocking a release](https://www.cheatgrid.com/checklists/devsecops/vulnerability-findings-blocking-a-release) (from DevSecOps)
+- [Encrypting sensitive data in your app](https://www.cheatgrid.com/checklists/web-security-essentials/encrypting-sensitive-data-in-your-app): A feature will store data that hurts if leaked, like ID numbers, health notes or bank details, and disk encryption alone feels thin. *44 checks, 9 Must*
+- [Authenticating calls between your services](https://www.cheatgrid.com/checklists/web-security-essentials/authenticating-calls-between-your-services): One of your services needs to call another, or a scheduled job needs to call your API, and nothing checks who is calling yet. *40 checks, 8 Must*
+- [Adding multi-factor authentication to sign-in](https://www.cheatgrid.com/checklists/web-security-essentials/adding-multi-factor-authentication-to-sign-in): Accounts in your app need a second factor, because customers ask for it, an audit requires it, or takeovers have started. *45 checks, 9 Must*
+- [Keeping tenant data apart](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tenant-data-apart): You are building or extending an app where several customer organisations share one database and one codebase. *44 checks, 9 Must*
+- [Building a password reset flow](https://www.cheatgrid.com/checklists/web-security-essentials/building-a-password-reset-flow): You are adding forgot password to an app, or a review flagged the reset flow you already have. *43 checks, 9 Must*
+- [Building sign-up and email verification](https://www.cheatgrid.com/checklists/web-security-essentials/building-sign-up-and-email-verification): You are building or reworking account creation: the sign-up form, the confirmation email and what an unverified account may do. *43 checks, 8 Must*
+- [Protecting forms from cross-site request forgery](https://www.cheatgrid.com/checklists/web-security-essentials/protecting-forms-from-cross-site-request-forgery): A cookie-based app is adding forms or endpoints that change data, or a review flagged missing request forgery protection. *34 checks, 8 Must*
+- [Keeping tokens safe in a browser app](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tokens-safe-in-a-browser-app): A single-page app needs access tokens for an API and you must decide where they live and how they refresh. *40 checks, 9 Must*
+- [Setting a CORS policy for an API](https://www.cheatgrid.com/checklists/web-security-essentials/setting-a-cors-policy-for-an-api): A browser app on another origin needs to call your API, or someone proposes allowing every origin to make an error go away. *37 checks, 9 Must*
+- [Setting browser security headers](https://www.cheatgrid.com/checklists/web-security-essentials/setting-browser-security-headers): A web app is about to launch, or a scan or review flagged missing headers like a content security policy or framing rules. *42 checks, 9 Must*
+- [Writing security tests for a feature](https://www.cheatgrid.com/checklists/web-security-essentials/writing-security-tests-for-a-feature): A feature with permissions, sensitive data or user input is nearly done and you want tests that prove the attacker cases fail. *44 checks, 9 Must*
+- [API responses leaking sensitive fields](https://www.cheatgrid.com/checklists/web-security-essentials/api-responses-leaking-sensitive-fields): Someone notices an API response carrying fields the screen never shows: emails, internal flags, hashes, other users' details. *35 checks, 8 Must*
+- [Bots hammering login or sign-up forms](https://www.cheatgrid.com/checklists/web-security-essentials/bots-hammering-login-or-sign-up-forms): Logins fail by the thousand from many IPs, or fake accounts pour in, and per-IP limits are not stopping it. *40 checks, 7 Must*
+- [Reviewing code changes for security bugs](https://www.cheatgrid.com/checklists/web-security-essentials/reviewing-code-changes-for-security-bugs): A teammate's pull request touches input handling, login, permissions, queries or file access, and you are the reviewer. *45 checks, 8 Must*
+- [Vetting a new open source dependency](https://www.cheatgrid.com/checklists/devsecops/vetting-a-new-open-source-dependency) (from DevSecOps)
+- [Cleaning up a secret pushed to git](https://www.cheatgrid.com/checklists/devsecops/cleaning-up-a-secret-pushed-to-git) (from DevSecOps)
+- [Security check on AI-generated code](https://www.cheatgrid.com/checklists/ai-assisted-coding/security-check-on-ai-generated-code) (from AI-Assisted Coding)
+- [Accepting file uploads in an API](https://www.cheatgrid.com/checklists/backend-developer/accepting-file-uploads-in-an-api) (from Backend Developer)
+- [Receiving webhooks from another service](https://www.cheatgrid.com/checklists/api-design/receiving-webhooks-from-another-service) (from API Design)
+- [Issuing and rotating API keys](https://www.cheatgrid.com/checklists/api-design/issuing-and-rotating-api-keys) (from API Design)
+- [API calls failing only in the browser](https://www.cheatgrid.com/checklists/full-stack-developer/api-calls-failing-only-in-the-browser) (from Full Stack Developer)
+- [Logging security events in your app](https://www.cheatgrid.com/checklists/web-security-essentials/logging-security-events-in-your-app): When building sign-in, permission or payment features, or after an incident showed that nobody could tell what had happened. *38 checks, 8 Must*
+- [Serving private files to the right users](https://www.cheatgrid.com/checklists/web-security-essentials/serving-private-files-to-the-right-users): When users need to download their own invoices, uploads, exports or attachments, and nobody else should be able to. *45 checks, 7 Must*
+- [Signing a user out everywhere](https://www.cheatgrid.com/checklists/web-security-essentials/signing-a-user-out-everywhere): When a user changes their password, is removed from an organization, loses a role, or asks to sign out of all devices. *35 checks, 7 Must*
+- [Certificate errors when calling another service](https://www.cheatgrid.com/checklists/web-security-essentials/certificate-errors-when-calling-another-service): When your code's HTTPS call to an API, database or internal service fails with a certificate verify or handshake error. *39 checks, 8 Must*
+- [Customer accounts being taken over](https://www.cheatgrid.com/checklists/web-security-essentials/customer-accounts-being-taken-over): When users report sign-ins, changes or purchases they did not make, or support sees a run of hijacked accounts. *41 checks, 9 Must*
+- [OAuth sign-in failing at the callback](https://www.cheatgrid.com/checklists/web-security-essentials/oauth-sign-in-failing-at-the-callback): When sign-in with Google, GitHub or another provider bounces back with an error, loops, or works locally but not in production. *42 checks, 8 Must*
+- [Locking down an admin panel](https://www.cheatgrid.com/checklists/web-security-essentials/locking-down-an-admin-panel): When building or exposing a back-office area where staff can change users, money or settings. *45 checks, 9 Must*
+- [Letting support staff act as a user](https://www.cheatgrid.com/checklists/web-security-essentials/letting-support-staff-act-as-a-user): When support asks to see or do exactly what a customer sees, to debug a problem on their account. *44 checks, 9 Must*
+- [Content Security Policy blocking your own scripts](https://www.cheatgrid.com/checklists/web-security-essentials/content-security-policy-blocking-your-scripts): When the console fills with 'refused to load' or 'refused to execute' errors after a new script or feature goes in. *38 checks, 8 Must*
+- [Setting up OAuth for your own API](https://www.cheatgrid.com/checklists/api-design/setting-up-oauth-for-your-own-api) (from API Design)
+- [Users seeing someone else's data](https://www.cheatgrid.com/checklists/full-stack-developer/users-seeing-someone-elses-data) (from Full Stack Developer)
+- [Users getting logged out unexpectedly](https://www.cheatgrid.com/checklists/full-stack-developer/users-getting-logged-out-unexpectedly) (from Full Stack Developer)
+- [Rotating a secret without downtime](https://www.cheatgrid.com/checklists/devsecops/rotating-a-secret-without-downtime) (from DevSecOps)
+- [Certificate expired and broke the service](https://www.cheatgrid.com/checklists/site-reliability-engineer/certificate-expired-and-broke-the-service) (from Site Reliability Engineer)
 
 ## 🌱 Life
 
@@ -1051,9 +2597,27 @@
 - [Feeling lonely or disconnected](https://www.cheatgrid.com/checklists/applied-positive-psychology/feeling-lonely-or-disconnected): When you feel alone even with people around, after a move or life change, or friendships have quietly faded. *33 checks, 6 Must*
 - [Finding and using your strengths](https://www.cheatgrid.com/checklists/applied-positive-psychology/finding-and-using-your-strengths): After taking a strengths test, or when you feel stuck and want to build on what you are good at instead of fixing flaws. *34 checks, 5 Must*
 - [Setting goals that raise wellbeing](https://www.cheatgrid.com/checklists/applied-positive-psychology/setting-goals-that-raise-wellbeing): When setting yearly, monthly or life goals and you want them to make you happier, not just busier. *43 checks, 8 Must*
+- [Getting into flow more often](https://www.cheatgrid.com/checklists/applied-positive-psychology/getting-into-flow-more-often): When you want more hours where time disappears in work or a hobby, instead of days that feel scattered or dull. *31 checks, 8 Must*
 - [Being hard on yourself after a setback](https://www.cheatgrid.com/checklists/applied-positive-psychology/being-hard-on-yourself-after-a-setback): When a mistake, rejection or failure leaves you replaying it and talking to yourself in a way you never would to a friend. *34 checks, 7 Must*
 - [Work feels flat or meaningless](https://www.cheatgrid.com/checklists/applied-positive-psychology/work-feels-flat-or-meaningless): When your job is fine on paper but you feel nothing doing it, and you wonder if you need a new one. *43 checks, 8 Must*
+- [Dwelling on the bad, missing the good](https://www.cheatgrid.com/checklists/applied-positive-psychology/dwelling-on-the-bad-missing-the-good): When one bad comment ruins a good day, or you notice you mostly remember what went wrong. *33 checks, 7 Must*
+- [Trying hard to be happy backfiring](https://www.cheatgrid.com/checklists/applied-positive-psychology/trying-to-be-happy-backfiring): When you are working hard at being happier and somehow feel worse, more anxious or more let down. *32 checks, 6 Must*
 - [Starting a daily meditation practice](https://www.cheatgrid.com/checklists/mindfulness-and-stress/starting-a-daily-meditation-practice) (from Mindfulness & Stress Mastery)
+- [Restarting a habit after a lapse](https://www.cheatgrid.com/checklists/habits-and-focus/restarting-a-habit-after-a-lapse) (from Build Better Habits & Focus)
+- [Strengthening a close relationship](https://www.cheatgrid.com/checklists/applied-positive-psychology/strengthening-a-close-relationship): When a partner, friend or family tie matters a lot but has gone routine, and you want it warmer and closer on purpose. *45 checks, 9 Must*
+- [Spending money to feel happier](https://www.cheatgrid.com/checklists/applied-positive-psychology/spending-money-to-feel-happier): When deciding what to do with spare money, a bonus or a treat budget, and you want it to buy real happiness, not just stuff. *29 checks, 7 Must*
+- [The new thing stopped feeling good](https://www.cheatgrid.com/checklists/applied-positive-psychology/the-new-thing-stopped-feeling-good): A raise, a new home, a relationship or a goal you reached felt great at first, and now it feels ordinary or even empty. *30 checks, 6 Must*
+- [Comparing yourself to others](https://www.cheatgrid.com/checklists/applied-positive-psychology/comparing-yourself-to-others): After scrolling, a reunion or a friend's news, you feel behind, envious or not good enough, and it keeps happening. *39 checks, 8 Must*
+- [Supporting someone through a hard time](https://www.cheatgrid.com/checklists/applied-positive-psychology/supporting-someone-through-a-hard-time): When a friend, partner or relative is grieving, ill, laid off or struggling, and you want to help without making it worse or wearing out. *43 checks, 8 Must*
+- [Losing hope on a long goal](https://www.cheatgrid.com/checklists/applied-positive-psychology/losing-hope-on-a-long-goal): Weeks or months into something that matters, progress has stalled, motivation is gone, and you are close to quitting or quietly drifting away. *41 checks, 9 Must*
+- [Letting go of a grudge](https://www.cheatgrid.com/checklists/applied-positive-psychology/letting-go-of-a-grudge): Someone hurt or wronged you, it still replays in your head weeks later, and you want it to stop running your mood. *41 checks, 9 Must*
+- [Always feeling short on time](https://www.cheatgrid.com/checklists/applied-positive-psychology/always-feeling-short-on-time): Every day feels rushed, free time goes nowhere, and you keep putting off the people and things you enjoy until things calm down. *43 checks, 9 Must*
+- [Weighing a big choice for happiness](https://www.cheatgrid.com/checklists/applied-positive-psychology/weighing-a-big-choice-for-happiness): Before a move, a job change or a relationship step, when part of the reason is that it should make you happier. *39 checks, 8 Must*
+- [Wanting more meaning in life](https://www.cheatgrid.com/checklists/applied-positive-psychology/wanting-more-meaning-in-life): Life is fine on paper, but days feel like going through the motions and you wonder what any of it is for. *37 checks, 6 Must*
+- [Mood stuck low for weeks](https://www.cheatgrid.com/checklists/applied-positive-psychology/mood-stuck-low-for-weeks): For a couple of weeks or more, things you usually enjoy feel flat, energy is low, and the usual practices do not seem to help. *41 checks, 7 Must*
+- [Stressed all the time, can't switch off](https://www.cheatgrid.com/checklists/mindfulness-and-stress/stressed-all-the-time-cant-switch-off) (from Mindfulness & Stress Mastery)
+- [Getting through an overwhelming emotional moment](https://www.cheatgrid.com/checklists/mindfulness-and-stress/getting-through-an-overwhelming-emotional-moment) (from Mindfulness & Stress Mastery)
+- [Starting a new habit](https://www.cheatgrid.com/checklists/habits-and-focus/starting-a-new-habit) (from Build Better Habits & Focus)
 
 ### Build Better Habits & Focus
 
@@ -1066,10 +2630,27 @@
 - [Caving to urges you meant to resist](https://www.cheatgrid.com/checklists/habits-and-focus/giving-in-to-urges-you-meant-to-resist): You keep caving to a craving, purchase or scroll you meant to skip, usually at the same kind of moment, and regret it after. *36 checks, 8 Must*
 - [Avoiding a small task for weeks](https://www.cheatgrid.com/checklists/habits-and-focus/avoiding-a-small-task-for-weeks): A call, email or form that would take minutes has sat undone for weeks, and just thinking about it makes you uneasy. *26 checks, 6 Must*
 - [Checking your phone without meaning to](https://www.cheatgrid.com/checklists/habits-and-focus/checking-your-phone-without-meaning-to): You pick up your phone dozens of times a day without deciding to, and lose time or focus you wanted for something else. *40 checks, 7 Must*
+- [Setting up accountability for a habit](https://www.cheatgrid.com/checklists/habits-and-focus/setting-up-accountability-for-a-habit): You keep a habit better when someone else is watching, and want to set that up for a habit that keeps slipping. *40 checks, 8 Must*
+- [Setting up a daily routine](https://www.cheatgrid.com/checklists/habits-and-focus/setting-up-a-daily-routine): Your days run on whatever comes up first, and you want a set routine for mornings, evenings or the whole day. *42 checks, 8 Must*
+- [Tracking your habits](https://www.cheatgrid.com/checklists/habits-and-focus/tracking-your-habits): You want to see whether your habits are really happening, and need a way to log them that you will keep up. *35 checks, 9 Must*
+- [Restarting a habit after a lapse](https://www.cheatgrid.com/checklists/habits-and-focus/restarting-a-habit-after-a-lapse): You missed days or weeks of a habit you cared about, and starting again now feels harder than starting fresh. *30 checks, 9 Must*
+- [Habits slipping after a life change](https://www.cheatgrid.com/checklists/habits-and-focus/habits-slipping-after-a-life-change): A new job, a move, a breakup or a new baby has knocked out habits that used to run on their own. *34 checks, 8 Must*
+- [Keeping habits going while travelling](https://www.cheatgrid.com/checklists/habits-and-focus/keeping-habits-going-while-travelling): A trip, holiday or long visit is coming up, and you want your habits to survive it instead of restarting from zero after. *44 checks, 9 Must*
 - [Putting off a big task](https://www.cheatgrid.com/checklists/personal-productivity/putting-off-a-big-task) (from Personal Productivity & Deep Work)
 - [Doing a digital declutter](https://www.cheatgrid.com/checklists/personal-productivity/doing-a-digital-declutter) (from Personal Productivity & Deep Work)
 - [Being hard on yourself after a setback](https://www.cheatgrid.com/checklists/applied-positive-psychology/being-hard-on-yourself-after-a-setback) (from Applied Positive Psychology & Wellbeing)
 - [Protecting time for deep work](https://www.cheatgrid.com/checklists/personal-productivity/protecting-time-for-deep-work) (from Personal Productivity & Deep Work)
+- [Turning a goal into daily habits](https://www.cheatgrid.com/checklists/habits-and-focus/turning-a-goal-into-daily-habits): You have a goal like getting fit, learning a language or writing a book and need to decide what you actually do each day. *27 checks, 7 Must*
+- [Losing steam on a habit](https://www.cheatgrid.com/checklists/habits-and-focus/losing-steam-on-a-habit): A few weeks in, the habit still happens but feels like a chore and you catch yourself bargaining to skip it. *30 checks, 7 Must*
+- [Trying to change everything at once](https://www.cheatgrid.com/checklists/habits-and-focus/trying-to-change-everything-at-once): You started five new habits on Monday, it is Thursday, and the whole plan is already falling apart. *30 checks, 6 Must*
+- [Doing a dopamine detox](https://www.cheatgrid.com/checklists/habits-and-focus/doing-a-dopamine-detox): Everything slow feels boring, you keep reaching for quick hits, and you decide to take a day or a week away from them. *42 checks, 9 Must*
+- [Can't focus on one thing for long](https://www.cheatgrid.com/checklists/habits-and-focus/cant-focus-on-one-thing-for-long): You sit down to work, read or study and drift to other tabs, your phone or the fridge within minutes. *33 checks, 7 Must*
+- [Reviewing your habits each month](https://www.cheatgrid.com/checklists/habits-and-focus/reviewing-your-habits-each-month): End of the month, or your system feels off, and you sit down to decide which habits to keep, grow, change or drop. *35 checks, 7 Must*
+- [Staying up late scrolling](https://www.cheatgrid.com/checklists/habits-and-focus/staying-up-late-scrolling): Past midnight again, tired, still on your phone because late night feels like the only time that is yours. *33 checks, 8 Must*
+- [Old habits returning under stress](https://www.cheatgrid.com/checklists/habits-and-focus/old-habits-returning-under-stress): A hard week at work or home and you are back to stress snacking, smoking or scrolling, habits you thought were gone. *44 checks, 8 Must*
+- [Hitting snooze every morning](https://www.cheatgrid.com/checklists/habits-and-focus/hitting-snooze-every-morning): The alarm went off again and again, the morning starts rushed, and the routine you planned the night before never happens. *32 checks, 8 Must*
+- [Losing hope on a long goal](https://www.cheatgrid.com/checklists/applied-positive-psychology/losing-hope-on-a-long-goal) (from Applied Positive Psychology & Wellbeing)
+- [Sleeping badly and waking up tired](https://www.cheatgrid.com/checklists/fitness-and-longevity/sleeping-badly-and-waking-up-tired) (from Everyday Fitness & Longevity)
 
 ### Caring for Aging Parents
 
@@ -1080,6 +2661,18 @@
 - [Preparing for a parent's doctor visit](https://www.cheatgrid.com/checklists/caring-for-aging-parents/preparing-for-a-parents-doctor-visit): A few days before you take your parent to a checkup, a specialist, or a visit about something new that worries you. *45 checks, 6 Must*
 - [Burning out as a caregiver](https://www.cheatgrid.com/checklists/caring-for-aging-parents/burning-out-as-a-caregiver): You are exhausted, short-tempered, sleeping badly or dreading the next call, and caring is starting to cost your health, job or marriage. *39 checks, 8 Must*
 - [Setting up a family care plan](https://www.cheatgrid.com/checklists/caring-for-aging-parents/setting-up-a-family-care-plan): Siblings or relatives are about to share caring for a parent, or the current setup is falling on one person and needs a reset. *41 checks, 9 Must*
+- [Raising care worries with a parent](https://www.cheatgrid.com/checklists/caring-for-aging-parents/raising-care-worries-with-a-parent): You have noticed slips, like missed bills or a dent in the car, and need to bring it up without your parent shutting down. *42 checks, 9 Must*
+- [Reviewing a parent's health coverage](https://www.cheatgrid.com/checklists/caring-for-aging-parents/reviewing-a-parents-health-coverage): Open enrollment season arrives, a plan letter shows changes, or a new medicine or doctor turns out not to be covered. *45 checks, 9 Must*
+- [Hiring in-home care help](https://www.cheatgrid.com/checklists/caring-for-aging-parents/hiring-in-home-care-help): Your parent needs regular help with bathing, meals or errands, or you need a few hours off, and you are bringing someone in. *44 checks, 9 Must*
+- [Caring for a parent from far away](https://www.cheatgrid.com/checklists/caring-for-aging-parents/caring-for-a-parent-from-far-away): You live hours away, the phone calls are getting worrying, and you need eyes and hands near your parent. *40 checks, 8 Must*
+- [Getting a parent home from the hospital](https://www.cheatgrid.com/checklists/caring-for-aging-parents/getting-a-parent-home-from-the-hospital): Your parent is in the hospital and staff start talking about discharge, often with a day or less of notice. *42 checks, 9 Must*
+- [Choosing a care home for a parent](https://www.cheatgrid.com/checklists/caring-for-aging-parents/choosing-a-care-home-for-a-parent): Home is no longer safe or the care needed is beyond what family and aides can give, and you are touring places. *43 checks, 9 Must*
+- [Taking over a parent's day-to-day finances](https://www.cheatgrid.com/checklists/caring-for-aging-parents/taking-over-a-parents-day-to-day-finances): Bills are going unpaid, odd charges appear, or your parent asks you to start handling the money. *45 checks, 9 Must*
+- [Parent keeps falling](https://www.cheatgrid.com/checklists/caring-for-aging-parents/parent-keeps-falling): Your parent has fallen once or more, or is unsteady and grabbing furniture, and you want to know why before the next one. *36 checks, 9 Must*
+- [Managing a parent's medications](https://www.cheatgrid.com/checklists/caring-for-aging-parents/managing-a-parents-medications): Your parent takes several pills from several doctors, a dose was missed or doubled, or a new prescription arrives. *44 checks, 9 Must*
+- [Siblings not sharing the care](https://www.cheatgrid.com/checklists/caring-for-aging-parents/siblings-not-sharing-the-care): One child does most of the care while the others stay away, argue over decisions or second-guess the money. *42 checks, 9 Must*
+- [Asking for flexible or remote work](https://www.cheatgrid.com/checklists/negotiation-and-influence/asking-for-flexible-or-remote-work) (from Negotiation & Influence)
+- [Calming down fast when stress spikes](https://www.cheatgrid.com/checklists/mindfulness-and-stress/calming-down-fast-when-stress-spikes) (from Mindfulness & Stress Mastery)
 
 ### Everyday Fitness & Longevity
 
@@ -1090,7 +2683,19 @@
 - [Sleeping badly and waking up tired](https://www.cheatgrid.com/checklists/fitness-and-longevity/sleeping-badly-and-waking-up-tired): When you wake up unrefreshed for days or weeks, struggle to fall asleep, or keep waking in the night. *36 checks, 8 Must*
 - [Trying intermittent fasting](https://www.cheatgrid.com/checklists/fitness-and-longevity/trying-intermittent-fasting): When you want to try a daily eating window or longer fasts and set it up without hurting training or sleep. *44 checks, 9 Must*
 - [Planning your weekly training mix](https://www.cheatgrid.com/checklists/fitness-and-longevity/planning-your-weekly-training-mix): When you sit down to fit strength, easy cardio, intervals and rest into a real week around work and family. *28 checks, 8 Must*
+- [Tracking your longevity numbers](https://www.cheatgrid.com/checklists/fitness-and-longevity/tracking-your-longevity-numbers): When you start a longevity routine or come up to a checkup and want to know which numbers to measure and track. *41 checks, 8 Must*
+- [Pain or a tweak after training](https://www.cheatgrid.com/checklists/fitness-and-longevity/pain-or-a-tweak-after-training): When a joint, tendon or muscle hurts after a session and you are unsure whether to train, rest or see someone. *36 checks, 9 Must*
 - [Starting a new habit](https://www.cheatgrid.com/checklists/habits-and-focus/starting-a-new-habit) (from Build Better Habits & Focus)
+- [Keeping habits going while travelling](https://www.cheatgrid.com/checklists/habits-and-focus/keeping-habits-going-while-travelling) (from Build Better Habits & Focus)
+- [Adding interval training to your week](https://www.cheatgrid.com/checklists/fitness-and-longevity/adding-interval-training-to-your-week): When your base of walking or easy cardio feels solid and you want harder sessions for fitness without getting hurt or burned out. *38 checks, 9 Must*
+- [Building a mobility routine](https://www.cheatgrid.com/checklists/fitness-and-longevity/building-a-mobility-routine): When you feel stiff getting up, a squat or overhead position feels blocked, or you want a short daily routine that keeps joints moving. *33 checks, 6 Must*
+- [Starting cold showers or cold plunges](https://www.cheatgrid.com/checklists/fitness-and-longevity/starting-cold-showers-or-cold-plunges): When you want to try cold showers, ice baths or cold water dips and start without risking your heart or your training gains. *34 checks, 9 Must*
+- [Trying a new supplement or longevity protocol](https://www.cheatgrid.com/checklists/fitness-and-longevity/trying-a-new-supplement-or-longevity-protocol): When a podcast, friend or article sells a supplement, test or longevity routine and you want to judge it before spending money or time. *44 checks, 9 Must*
+- [Making daily walks count as training](https://www.cheatgrid.com/checklists/fitness-and-longevity/making-daily-walks-count-as-training): When walking is your main exercise or your base, and you want it to build fitness rather than just add steps. *33 checks, 8 Must*
+- [Training while sick or just recovering](https://www.cheatgrid.com/checklists/fitness-and-longevity/training-while-sick-or-just-recovering): When you wake with a cold, stomach bug or fever and a session planned, or feel better and wonder when to restart. *35 checks, 9 Must*
+- [Progress stalled despite steady training](https://www.cheatgrid.com/checklists/fitness-and-longevity/progress-stalled-despite-steady-training): When your lifts, pace or body shape have stopped improving for several weeks even though you keep showing up. *34 checks, 8 Must*
+- [Habits slipping after a life change](https://www.cheatgrid.com/checklists/habits-and-focus/habits-slipping-after-a-life-change) (from Build Better Habits & Focus)
+- [Setting up accountability for a habit](https://www.cheatgrid.com/checklists/habits-and-focus/setting-up-accountability-for-a-habit) (from Build Better Habits & Focus)
 
 ### Mindfulness & Stress Mastery
 
@@ -1104,6 +2709,22 @@
 - [Being hard on yourself after a setback](https://www.cheatgrid.com/checklists/applied-positive-psychology/being-hard-on-yourself-after-a-setback) (from Applied Positive Psychology & Wellbeing)
 - [Sleeping badly and waking up tired](https://www.cheatgrid.com/checklists/fitness-and-longevity/sleeping-badly-and-waking-up-tired) (from Everyday Fitness & Longevity)
 - [Conversation turning heated or hostile](https://www.cheatgrid.com/checklists/effective-communication/conversation-turning-heated-or-hostile) (from Communicating with Impact)
+- [Restarting a habit after a lapse](https://www.cheatgrid.com/checklists/habits-and-focus/restarting-a-habit-after-a-lapse) (from Build Better Habits & Focus)
+- [Starting a breathwork practice](https://www.cheatgrid.com/checklists/mindfulness-and-stress/starting-a-breathwork-practice): You want a regular breathing practice, not just a quick calm-down trick, and need to pick techniques and do them safely. *33 checks, 8 Must*
+- [Choosing a meditation style that fits](https://www.cheatgrid.com/checklists/mindfulness-and-stress/choosing-a-meditation-style-that-fits): You have tried one kind of meditation, it is not clicking, and you want to know which other style suits your goal and temperament. *35 checks, 8 Must*
+- [Starting a mindful movement practice](https://www.cheatgrid.com/checklists/mindfulness-and-stress/starting-a-mindful-movement-practice): You want to add yoga or other mindful movement to your practice and need to choose a style, a pace and your limits. *45 checks, 9 Must*
+- [Using NSDR or yoga nidra to recharge](https://www.cheatgrid.com/checklists/mindfulness-and-stress/using-nsdr-or-yoga-nidra-to-recharge): You want a short lying-down practice to recover during the day or wind down at night, and are trying NSDR or yoga nidra. *39 checks, 7 Must*
+- [Mind racing every time you meditate](https://www.cheatgrid.com/checklists/mindfulness-and-stress/mind-racing-every-time-you-meditate): Every sit your mind races off into plans and replays, and you are barely with the breath at all. *35 checks, 7 Must*
+- [Feeling shut down, numb or frozen](https://www.cheatgrid.com/checklists/mindfulness-and-stress/feeling-shut-down-numb-or-frozen): You feel flat, foggy, cut off or unable to get moving after stress, not wound up but switched off, and calming techniques make it worse. *41 checks, 7 Must*
+- [Saying something hard to someone close](https://www.cheatgrid.com/checklists/mindfulness-and-stress/saying-something-hard-to-someone-close): You need to raise a hurt, a need or a boundary with a partner, friend or family member and want to say it without blame. *42 checks, 8 Must*
+- [Adapting your mindfulness practice around pain](https://www.cheatgrid.com/checklists/mindfulness-and-stress/living-with-ongoing-pain-or-illness): You live with long-term pain or illness and want mindfulness to change how you relate to it, as the original MBSR clinic intended. *41 checks, 9 Must*
+- [Getting through a high-stress stretch](https://www.cheatgrid.com/checklists/mindfulness-and-stress/getting-through-a-high-stress-stretch): A hard few weeks or months is coming or underway, like exams, a big project, a move or a sick relative. *38 checks, 8 Must*
+- [Heading toward burnout](https://www.cheatgrid.com/checklists/mindfulness-and-stress/heading-toward-burnout): You have felt worn out, cynical and less effective for weeks, and rest days no longer bring you back. *38 checks, 9 Must*
+- [Drowsy or dozing off while meditating](https://www.cheatgrid.com/checklists/mindfulness-and-stress/drowsy-or-dozing-off-while-meditating): You keep nodding off, going foggy or losing whole minutes during meditation, especially body scans or lying-down practice. *38 checks, 7 Must*
+- [Practice feeling stale or not helping](https://www.cheatgrid.com/checklists/mindfulness-and-stress/practice-feeling-stale-or-not-helping): You have practised for months or years and it feels flat, routine or pointless, or you cannot tell whether it does anything anymore. *37 checks, 7 Must*
+- [Checking your phone without meaning to](https://www.cheatgrid.com/checklists/habits-and-focus/checking-your-phone-without-meaning-to) (from Build Better Habits & Focus)
+- [Old habits returning under stress](https://www.cheatgrid.com/checklists/habits-and-focus/old-habits-returning-under-stress) (from Build Better Habits & Focus)
+- [Mood stuck low for weeks](https://www.cheatgrid.com/checklists/applied-positive-psychology/mood-stuck-low-for-weeks) (from Applied Positive Psychology & Wellbeing)
 
 ### New Parent: Pregnancy to First Year
 
@@ -1115,9 +2736,30 @@
 - [Breastfeeding hurting or supply worries](https://www.cheatgrid.com/checklists/new-parent-first-year/breastfeeding-hurting-or-supply-worries): When feeds hurt, the baby never seems satisfied, or you worry you are not making enough milk, often in the early weeks. *43 checks, 9 Must*
 - [Baby crying and won't settle](https://www.cheatgrid.com/checklists/new-parent-first-year/baby-crying-and-wont-settle): When the baby has been crying for a long time, nothing you try works, and you are not sure if something is wrong. *42 checks, 8 Must*
 - [Sleep training a baby](https://www.cheatgrid.com/checklists/new-parent-first-year/sleep-training-a-baby): When months of broken nights are wearing you down and you are deciding whether, when and how to teach the baby to fall asleep alone. *41 checks, 9 Must*
+- [Starting solid foods](https://www.cheatgrid.com/checklists/new-parent-first-year/starting-solid-foods): When the baby is showing signs of readiness and you are planning first foods, whether purees, finger foods or a mix. *45 checks, 9 Must*
+- [Bottle feeding formula or pumped milk](https://www.cheatgrid.com/checklists/new-parent-first-year/bottle-feeding-formula-or-pumped-milk): When you start bottles, from the first day or to add formula, use pumped milk or hand feeds over to another carer. *45 checks, 9 Must*
+- [Baby has a fever or seems unwell](https://www.cheatgrid.com/checklists/new-parent-first-year/baby-has-a-fever-or-seems-unwell): When the baby has a temperature, is off feeds, vomiting or breathing oddly, and you must choose between home, a call or emergency care. *37 checks, 9 Must*
 - [Childproofing the home for a toddler](https://www.cheatgrid.com/checklists/toddler-years/childproofing-the-home) (from The Toddler Years (1 to 5))
 - [Worried about a missed milestone](https://www.cheatgrid.com/checklists/toddler-years/worried-about-a-missed-milestone) (from The Toddler Years (1 to 5))
 - [Choosing a daycare or preschool](https://www.cheatgrid.com/checklists/toddler-years/choosing-daycare-or-preschool) (from The Toddler Years (1 to 5))
+- [Starting daycare or preschool](https://www.cheatgrid.com/checklists/toddler-years/starting-daycare-or-preschool) (from The Toddler Years (1 to 5))
+- [Minor injuries and scares at home](https://www.cheatgrid.com/checklists/toddler-years/minor-injuries-and-scares-at-home) (from The Toddler Years (1 to 5))
+- [Planning prenatal care and tests](https://www.cheatgrid.com/checklists/new-parent-first-year/planning-prenatal-care-and-tests): Just got a positive test, or booking the first appointment, and wondering which tests and scans to say yes to. *35 checks, 7 Must*
+- [Worrying symptom during pregnancy](https://www.cheatgrid.com/checklists/new-parent-first-year/worrying-symptom-during-pregnancy): Something feels off while pregnant, a pain, bleeding, fewer movements, and you're deciding whether to call now or wait. *37 checks, 9 Must*
+- [Installing and using a car seat](https://www.cheatgrid.com/checklists/new-parent-first-year/installing-and-using-a-car-seat): Before the drive home from the hospital, when buying a new seat or car, or when the baby looks too big for the seat. *43 checks, 9 Must*
+- [Not feeling bonded with your baby](https://www.cheatgrid.com/checklists/new-parent-first-year/not-feeling-bonded-with-your-baby): Weeks in, you feel numb, distant or like you're caring for a stranger, and worry something is wrong with you or the bond. *31 checks, 5 Must*
+- [Going back to work after baby](https://www.cheatgrid.com/checklists/new-parent-first-year/going-back-to-work-after-baby): Leave ends in a few weeks, and childcare, feeding and your own schedule all have to work by the first day back. *34 checks, 8 Must*
+- [Baby suddenly waking more at night](https://www.cheatgrid.com/checklists/new-parent-first-year/baby-suddenly-waking-more-at-night): A baby who slept in longer stretches starts waking often again, and nights fall apart for days or weeks. *36 checks, 8 Must*
+- [Baby fighting naps or napping short](https://www.cheatgrid.com/checklists/new-parent-first-year/baby-fighting-naps-or-napping-short): Naps last half an hour or turn into a battle, and the day falls apart into an overtired evening. *40 checks, 8 Must*
+- [Sharing the baby load with your partner](https://www.cheatgrid.com/checklists/new-parent-first-year/sharing-the-baby-load-with-your-partner): Nights and chores feel lopsided and resentment is building, or you want a plan before the baby arrives. *36 checks, 8 Must*
+- [Weaning from breastfeeding or bottles](https://www.cheatgrid.com/checklists/new-parent-first-year/weaning-from-breastfeeding-or-bottles): Around the first birthday or a return to work, when you want to drop feeds, move to a cup or stop breastfeeding. *37 checks, 7 Must*
+- [Baby's poop or diapers look wrong](https://www.cheatgrid.com/checklists/new-parent-first-year/babys-poop-or-diapers-look-wrong): A diaper is a strange color, too hard or too runny, or there are fewer wet ones than usual. *41 checks, 9 Must*
+- [Preparing for a well-baby checkup](https://www.cheatgrid.com/checklists/new-parent-first-year/preparing-for-a-well-baby-checkup): A routine baby checkup or vaccine visit is a few days away and you want to use the short appointment well. *39 checks, 8 Must*
+- [Baby spitting up or fussy after feeds](https://www.cheatgrid.com/checklists/new-parent-first-year/baby-spitting-up-or-fussy-after-feeds): Baby brings up milk often, arches or cries during or after feeds, and you wonder if it's normal or reflux. *43 checks, 8 Must*
+- [Checking if something is safe in pregnancy](https://www.cheatgrid.com/checklists/new-parent-first-year/checking-if-something-is-safe-in-pregnancy): Holding a food, a medicine, a cleaning product or a plan like a sauna or a flight, and wondering if it's fine while pregnant. *45 checks, 8 Must*
+- [Baby rash or skin problem](https://www.cheatgrid.com/checklists/new-parent-first-year/baby-rash-or-skin-problem): A spot, rash, dry patch or crust shows up and you want to know if it's harmless or needs a doctor. *41 checks, 9 Must*
+- [Teething and caring for first teeth](https://www.cheatgrid.com/checklists/new-parent-first-year/teething-and-caring-for-first-teeth): Drooling, chewing and fussing start, or the first tooth appears, and you need to soothe it and start brushing. *34 checks, 6 Must*
+- [Asking for flexible or remote work](https://www.cheatgrid.com/checklists/negotiation-and-influence/asking-for-flexible-or-remote-work) (from Negotiation & Influence)
 
 ### Personal Finance Foundations
 
@@ -1130,6 +2772,25 @@
 - [Saving for a home or big goal](https://www.cheatgrid.com/checklists/personal-finance-foundations/saving-for-a-home-or-big-goal): When you set a target like a down payment, wedding, car or sabbatical a few years out and need a plan to reach it. *37 checks, 9 Must*
 - [Covering a big unexpected expense](https://www.cheatgrid.com/checklists/personal-finance-foundations/covering-a-big-unexpected-expense): When a car repair, medical bill, vet visit or home fix lands and the cash to pay it is not clearly there. *29 checks, 9 Must*
 - [Deciding where your next dollar goes](https://www.cheatgrid.com/checklists/personal-finance-foundations/deciding-where-your-next-dollar-goes): When money is left after bills, a raise or bonus lands, or you cannot tell whether to save, invest or pay debt. *27 checks, 9 Must*
+- [Running your yearly money review](https://www.cheatgrid.com/checklists/personal-finance-foundations/running-your-yearly-money-review): Once a year, at year end or after a big life change, to check every account, goal and policy in one sitting. *44 checks, 9 Must*
+- [Negotiating a job offer](https://www.cheatgrid.com/checklists/negotiation-and-influence/negotiating-a-job-offer) (from Negotiation & Influence)
+- [Asking for a raise or promotion](https://www.cheatgrid.com/checklists/negotiation-and-influence/asking-for-a-raise-or-promotion) (from Negotiation & Influence)
+- [Spending money to feel happier](https://www.cheatgrid.com/checklists/applied-positive-psychology/spending-money-to-feel-happier) (from Applied Positive Psychology & Wellbeing)
+- [Doing your weekly money check-in](https://www.cheatgrid.com/checklists/personal-finance-foundations/doing-your-weekly-money-check-in): Once a week, sitting down to match your budget app or sheet against your bank and card accounts and adjust before money drifts. *29 checks, 7 Must*
+- [Working out your financial independence number](https://www.cheatgrid.com/checklists/personal-finance-foundations/working-out-your-financial-independence-number): When you start aiming for financial independence or early retirement and want a target amount and a date to measure against. *35 checks, 7 Must*
+- [Rebalancing your portfolio](https://www.cheatgrid.com/checklists/personal-finance-foundations/rebalancing-your-portfolio): When your mix of stocks and bonds has drifted from your plan, or on the date you set for checking it. *29 checks, 9 Must*
+- [Using a health savings account well](https://www.cheatgrid.com/checklists/personal-finance-foundations/using-a-health-savings-account-well): When you open a health savings account, pay a medical bill, or decide whether to spend the balance or invest it. *36 checks, 9 Must*
+- [Picking workplace benefits at enrollment](https://www.cheatgrid.com/checklists/personal-finance-foundations/picking-workplace-benefits-at-enrollment): When open enrollment opens, or after marriage, a birth or a new job, and you must choose health, savings and insurance options. *44 checks, 9 Must*
+- [Checking and building your credit](https://www.cheatgrid.com/checklists/personal-finance-foundations/checking-and-building-your-credit): A few months before applying for a mortgage, car loan, lease or new card, when you pull your reports and score. *44 checks, 8 Must*
+- [Checking beneficiaries and estate papers](https://www.cheatgrid.com/checklists/personal-finance-foundations/checking-beneficiaries-and-estate-papers): When you open a new account, marry, divorce or have a child, or realise nobody knows what you have. *41 checks, 9 Must*
+- [Market falling and you want to sell](https://www.cheatgrid.com/checklists/personal-finance-foundations/market-falling-and-you-want-to-sell): When investments are down sharply, headlines are loud, and you are close to selling or stopping contributions. *36 checks, 8 Must*
+- [Money running out before payday](https://www.cheatgrid.com/checklists/personal-finance-foundations/money-running-out-before-payday): When the account is nearly empty days before the next paycheck, again, even though the budget said the month should work. *45 checks, 9 Must*
+- [Automating your savings and bills](https://www.cheatgrid.com/checklists/personal-finance-foundations/automating-your-savings-and-bills): When setting up automatic transfers, autopay and paycheck splits so money moves on its own after each payday. *43 checks, 9 Must*
+- [Unknown charge on your account](https://www.cheatgrid.com/checklists/personal-finance-foundations/unknown-charge-on-your-account): When a charge you do not recognise shows up on your card or bank statement, or a fraud alert arrives. *38 checks, 8 Must*
+- [Budgeting on an irregular income](https://www.cheatgrid.com/checklists/personal-finance-foundations/budgeting-on-an-irregular-income): When pay changes month to month from freelance, commission, tips, gig or seasonal work and a normal budget keeps breaking. *41 checks, 9 Must*
+- [Managing money with a partner](https://www.cheatgrid.com/checklists/personal-finance-foundations/managing-money-with-a-partner): When moving in together or getting married, or when money talks with your partner keep turning into arguments. *39 checks, 8 Must*
+- [Lowering your monthly bills](https://www.cheatgrid.com/checklists/personal-finance-foundations/lowering-your-monthly-bills): When you want to free up money each month by cutting subscriptions, renegotiating services and re-shopping insurance and phone plans. *45 checks, 9 Must*
+- [Deciding whether to accept an offer](https://www.cheatgrid.com/checklists/job-search-career-change/deciding-whether-to-accept-an-offer) (from Land Your Next Job)
 
 ### The Toddler Years (1 to 5)
 
@@ -1141,3 +2802,22 @@
 - [Choosing a daycare or preschool](https://www.cheatgrid.com/checklists/toddler-years/choosing-daycare-or-preschool): You need care to start in the coming months, you are touring places, or the current setting is not working and you are switching. *45 checks, 9 Must*
 - [Siblings fighting and rivalry](https://www.cheatgrid.com/checklists/toddler-years/siblings-fighting): Your children fight daily, an older child is rough with a younger one, or jealousy has flared since a new baby arrived. *43 checks, 8 Must*
 - [Worried about a missed milestone](https://www.cheatgrid.com/checklists/toddler-years/worried-about-a-missed-milestone): Your child is not talking, walking or playing like others their age, a carer raised a concern, or a checkup flagged something. *41 checks, 9 Must*
+- [Toddler not listening or cooperating](https://www.cheatgrid.com/checklists/toddler-years/toddler-not-listening): Every request turns into a no, you repeat yourself five times, or simple things like shoes and teeth take forever. *44 checks, 9 Must*
+- [Toddler hitting, biting or pushing](https://www.cheatgrid.com/checklists/toddler-years/toddler-hitting-biting-pushing): Your child hits, bites or pushes other children or you, daycare called about it, or it keeps happening on playdates. *43 checks, 9 Must*
+- [Child gives up when things get hard](https://www.cheatgrid.com/checklists/toddler-years/child-gives-up-when-it-is-hard): Your child melts down or quits the moment a puzzle, task or new skill gets tricky, or refuses to try new things. *43 checks, 9 Must*
+- [Minor injuries and scares at home](https://www.cheatgrid.com/checklists/toddler-years/minor-injuries-and-scares-at-home): Your child just fell, bumped their head, got burned or might have swallowed something, and you need to decide what to do next. *35 checks, 9 Must*
+- [Starting daycare or preschool](https://www.cheatgrid.com/checklists/toddler-years/starting-daycare-or-preschool): Your child starts care in the next few weeks, or the first weeks are hard: crying at drop-off, meltdowns after pickup. *45 checks, 9 Must*
+- [Losing your temper with your toddler](https://www.cheatgrid.com/checklists/toddler-years/losing-your-temper-with-your-toddler): After yelling at your toddler again and feeling awful, or when you notice you snap most days. *40 checks, 9 Must*
+- [Toddler sick with a fever or bug](https://www.cheatgrid.com/checklists/toddler-years/toddler-sick-with-a-fever-or-bug): Your toddler wakes hot, starts vomiting or has a bad cough, and you are deciding what to give and whether to call the doctor. *41 checks, 8 Must*
+- [Toddler fighting bedtime or waking at night](https://www.cheatgrid.com/checklists/toddler-years/toddler-fighting-bedtime-or-waking-at-night): Bedtime has turned into an hour of stalling, your toddler keeps getting out of bed, or wakes at night or too early. *43 checks, 8 Must*
+- [Preparing a toddler for a new sibling](https://www.cheatgrid.com/checklists/toddler-years/preparing-a-toddler-for-a-new-sibling): A new baby is on the way or just arrived, and you want your toddler to cope with sharing you. *43 checks, 6 Must*
+- [Child clingy, anxious or full of fears](https://www.cheatgrid.com/checklists/toddler-years/child-clingy-anxious-or-full-of-fears): Your child suddenly will not let you leave the room, is terrified of the dark or dogs, or worries a lot. *38 checks, 9 Must*
+- [Setting up a home for toddler independence](https://www.cheatgrid.com/checklists/toddler-years/setting-up-a-home-for-toddler-independence): You want your toddler to do more for themselves, or the playroom has turned into a mess nobody plays in. *45 checks, 9 Must*
+- [Getting a child ready for kindergarten](https://www.cheatgrid.com/checklists/toddler-years/getting-a-child-ready-for-kindergarten): Your child is four or five, school registration is coming up, and you are wondering if they are ready. *45 checks, 8 Must*
+- [Keeping a toddler safe around water](https://www.cheatgrid.com/checklists/toddler-years/keeping-a-toddler-safe-around-water): Summer is coming, you are visiting a pool or beach, or you are staying somewhere with a pond or pool. *29 checks, 8 Must*
+- [Parents disagreeing on how to discipline](https://www.cheatgrid.com/checklists/toddler-years/parents-disagreeing-on-how-to-discipline): You and your partner, ex or a grandparent keep clashing over how to handle the same behaviour, often in front of the child. *43 checks, 9 Must*
+- [Helping a toddler through a big change](https://www.cheatgrid.com/checklists/toddler-years/helping-a-toddler-through-a-big-change): A move, a separation, a parent going back to work or a new caregiver is coming and you want your toddler to cope. *45 checks, 9 Must*
+- [Leaving your toddler with a babysitter](https://www.cheatgrid.com/checklists/toddler-years/leaving-your-toddler-with-a-babysitter): Before a new sitter, a grandparent or a friend looks after your toddler for an evening, a day or a weekend. *42 checks, 9 Must*
+- [Installing and using a car seat](https://www.cheatgrid.com/checklists/new-parent-first-year/installing-and-using-a-car-seat) (from New Parent: Pregnancy to First Year)
+- [Weaning from breastfeeding or bottles](https://www.cheatgrid.com/checklists/new-parent-first-year/weaning-from-breastfeeding-or-bottles) (from New Parent: Pregnancy to First Year)
+- [Teething and caring for first teeth](https://www.cheatgrid.com/checklists/new-parent-first-year/teething-and-caring-for-first-teeth) (from New Parent: Pregnancy to First Year)

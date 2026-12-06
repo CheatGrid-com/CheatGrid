@@ -6,7 +6,8 @@ Short, friendly guides to each part of the platform: what it does, the idea behi
 
 ## The guides
 
-- 🗺️ **[Roadmaps](roadmaps.md):** ordered learning paths built from our cheat sheets and their flashcards, for a career, a skill, or a life goal
+- 🗺️ **[Roadmaps](roadmaps.md):** ordered learning paths for a career, a skill, or a life goal, where every step has its cheat sheet and flashcards
+- 🧭 **[Tutorials and the Tour](tutorials.md):** the short bubbles on each page, how to replay them or turn them off, and the Tour
 - 📕 **[Cookbooks](cookbooks.md):** short, ordered recipes for real problems, each step with a worked example
 - ✅ **[Checklists](checklists.md):** checklists for the work that actually happens, in the order you meet it, with Must checks first and stop signs
 - 💡 **[Life Skills](life-skills.md):** cheat sheets for everyday life, each with a to-do list of what to do

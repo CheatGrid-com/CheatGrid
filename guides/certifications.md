@@ -8,7 +8,7 @@ The difference is in what shapes them: a normal practice test is built from the 
 
 And it's built to help the material actually *stick*, not just be read once. The flashcards lean on concrete, worked examples that make tricky ideas click, and the explanations in practice tests bring in real-world context, so you're not just memorizing terms but understanding how they show up in practice.
 
-On the Certifications page, the green **Latest** stripe at the top of the page lists the newest certifications, newest first. When you're signed in, each one says whether you've opened its cheat sheet, practice test or flashcards yet. Each certification has its own **Sheet**, **Test** and **Flashcards** buttons right there, so you can jump straight to the one you want.
+On the Certifications page, the green **Latest** stripe at the top of the page lists the newest certifications, newest first. When you're signed in, an amber dot marks the ones where you haven't opened the cheat sheet, practice test or flashcards yet. Each certification has its own **Sheet**, **Test** and **Flashcards** buttons right there, so you can jump straight to the one you want.
 
 ## What each certification gives you
 
@@ -20,23 +20,27 @@ On the Certifications page, the green **Latest** stripe at the top of the page l
 
 Across all of these, concepts, questions, and cards **link out to their source**, so whenever you want to dig deeper or double-check something, you're one click away.
 
-Find them all on the **[Certifications page](https://www.cheatgrid.com/certifications)**, grouped by category, with a filter box to jump to a specific one fast. Every card links straight to that certification's cheat sheet, its practice test, its flashcard deck and its readiness page.
+Find them all on the **[Certifications page](https://www.cheatgrid.com/certifications)**, grouped by area. Every card links straight to that certification's cheat sheet, its practice test, its flashcard deck and its readiness page.
+
+- **Search:** type the name or the exam code, like Security+ or CISSP. The search box looks **inside every area**, down to each certification.
+- **Browse by area:** on a computer, point at an area in the left panel to list its exams, each with its cheat sheet, practice test and flashcards.
 
 ## Exam readiness: would you pass today? 🎯
 
 Each certification has a **Readiness** page (also linked from its practice tests and flashcards, and from your **[Dashboard](dashboard.md)**). It turns your own results into one number:
 
 - **Your score and a verdict:** *Likely to pass*, *Getting close*, *Not yet*, or *Not enough practice yet* when you haven't covered enough of the exam for us to judge.
-- **By exam domain:** how ready you are in each of the exam's official domains, how much of it you've covered, and how much each domain is worth on the real exam (where the exam publishes it).
+- **By exam domain:** how ready you are in each of the exam's official domains (from *Needs work* through *Nearly there* to *Strong*, or *Not started*), how much of it you've covered, and how much each domain is worth on the real exam. The score uses those official weights, with a link to the exam's own outline; for the few exams that don't publish weights, it goes by how much of the material each domain holds.
 - **What to study next:** the few things that would move your number most, each with a button: take or retake a practice test, practise a section's flashcards, or read that table.
-- **Your exam-week pack (PDF):** one download for the last days before the exam. It holds where you stand domain by domain, a short plan, the cheat-sheet tables of your weakest domains, the flashcards you keep forgetting and the practice questions you missed, with the answers and why. It's built from your results at that moment, so grab a fresh one after your next test. It counts as one of your daily PDF downloads.
+- **Your exam-week pack (PDF):** press **Download the pack** for one file for the last days before the exam. It holds where you stand domain by domain, a short plan, the cheat-sheet tables of your weakest domains, the flashcards you keep forgetting and the practice questions you missed, with the answers and why. It's built from your results at that moment, so grab a fresh one after your next test. It counts as one of your daily PDF downloads.
 
 How it's worked out, in short:
 
-- It looks at your **latest** practice-test result on each part of the exam and how well you **remember** its flashcards right now. Test results count more, and older results count for less.
+- It looks at your **latest** practice-test result on each part of the exam and how well you **remember** its flashcards right now. Test results count more, and older results count for less, so the number drops if you stop studying, because memory fades.
 - Anything you **haven't studied yet counts as not known**, so the number only goes up with what you've actually shown.
 - Time spent is shown next to the score but doesn't change it: hours are effort, not knowledge.
 - It's our estimate from your results on our material, not a guarantee. The real exam decides.
+- The page's **How this is worked out** shows exactly what counts toward your score.
 
 Like the rest of a certification, the readiness score is part of **Pro+** (or of a certification you've unlocked with a study streak).
 

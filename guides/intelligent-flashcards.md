@@ -17,13 +17,13 @@ Cards you find tricky keep showing up; cards you know drift further into the fut
 
 Open any deck and use the toggle at the top:
 
-- **Practice:** drill right now, ignoring due dates. This is where a deck opens. Pick your batch **by tables** (tick the sections you want to cover) or **by number of cards** (a set size, or the whole deck). Each table shows how far you've got: cards studied, cards due, and your estimated recall right now. **Select due** picks just the tables that need a refresh. Great before an interview or exam.
+- **Practice:** drill right now, ignoring due dates. This is where a deck opens. Pick your batch **by tables** (tick the sections you want to cover) or **by number of cards** (a set size, or the whole deck). Each table shows how far you've got: cards studied, cards due, and your estimated recall right now. **Select due** picks just the tables that need a refresh. Cards you miss come back in the same session until you get them. Great before an interview or exam.
 - **Review:** your daily "what should I study today." It shows the cards that are **due**, plus a few **new** ones (you choose how many new per day, so a big deck never floods you). Miss a card and it loops back later in the same session until you've got it.
-- **Browse:** read and search every card, grouped by section. No grading, just reading.
+- **Browse:** read and search every card with its answer showing, grouped by section. No grading, and it never touches your schedule.
 
 ## See the row a card came from
 
-Every card is written from a row of its **[cheat sheet](cheat-sheets.md)**. Once you flip a card (in Practice or Review), or on any card in Browse, a **Sheet row** button shows up. **Hover it** to preview that row (the concept, its description and its example), or **click it** to open the row in a popup with a link straight to it in the sheet. It only appears after you flip, so it never gives the answer away. The cheat sheet works the other way round too: rows with a card carry a small **F** button.
+Every card is written from a row of its **[cheat sheet](cheat-sheets.md)**, and it reads differently on purpose: the row's description becomes one plain answer to recall, and its example is a new, concrete case, often with real numbers. Once you flip a card (in Practice or Review), or on any card in Browse, a **Sheet row** button shows up. **Hover it** to preview that row (the concept, its description and its example), or **click it** to open the row in a popup with a link straight to it in the sheet. It only appears after you flip, so it never gives the answer away. The cheat sheet works the other way round too: rows with a card carry a small **F** button.
 
 ## Core cards first
 
@@ -32,13 +32,26 @@ Many decks tag a **core** subset: the foundational cards worth knowing first. Yo
 - In **Practice** and **Browse**, the **★ Core only** toggle narrows things to just the core cards, a great place to start a new topic.
 - In **Review**, you don't have to pick anything. New cards are introduced **core-first automatically**, so even a fresh session teaches you the essentials before the rest.
 
+## Explain with AI
+
+Stuck on a card? ✨ explains it: what the answer means, why it's true and how it looks in real use. It sits on every card in **Browse**, and at the top of a study session beside **End**, so you never leave the session. Each table (in the Practice setup and in Browse) has one too, for **the whole table**: what it covers, how its cards group, and its most important concepts. More in **[AI Explanations](ai-explanations.md)**.
+
 ## QA Flashcards
 
-Any **[practice test](practice-tests.md)** can also be studied as flashcards: the front is a question, the back is the answer with its explanation. You'll find **QA Flashcards** as a tab inside a Practice Tests topic. They're tracked separately from a topic's regular deck.
+Any **[practice test](practice-tests.md)** can also be studied as flashcards: the front is a question, the back is the answer with its explanation. You'll find **QA Flashcards** as a mode inside a Practice Tests topic. They're tracked separately from a topic's regular deck.
 
-## Finding the new decks
+## Finding a deck
 
-On the Flashcards page, the green **Latest** stripe at the top of the page lists the newest decks, newest first. When you're signed in, each one says whether you haven't opened it yet, have started it, or have studied every card in it. Click the stripe to fold it away.
+On the Flashcards page, the green **Latest** stripe at the top of the page lists the newest decks, newest first. When you're signed in, an amber dot marks the ones you haven't opened yet, and the rest say whether you've started them or studied every card. Click the stripe to fold it away.
+
+The search box there looks **inside every category**, at each deck name, so you can type a topic without knowing where it lives, or point at a category box to see its decks. On a category page, the search box narrows the decks there by name (it doesn't search the cards inside them).
+
+## Where you stand
+
+Signed in, the Flashcards page opens with what's **due today** across all your decks, and a button to review them. Start there each day.
+
+- On a category page, each deck you've studied shows how many cards are due (or caught up), a bar and a percent for how much of it you've studied at least once, and when you last studied it.
+- On a deck, the line under the title shows the same **due** count and how much you've **studied**. Both are saved between visits.
 
 ## Your progress is saved
 

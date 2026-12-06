@@ -7,7 +7,7 @@ Some pairs trip everyone up: `merge` and `rebase`, `LEFT JOIN` and `INNER JOIN`,
 On any cheat sheet, the **Compare two concepts with AI** bar sits just above the Quick Index. It has one card per concept:
 
 - **Type to find a concept.** Search this sheet by name, example or description, and typos are fine.
-- **Or look beyond this sheet.** Each card has its own **This sheet / All cheat sheets** switch. Choose All, and you can narrow that side by **category** and **subcategory**, so you can compare, say, a join in SQL with one in pandas.
+- **Or look beyond this sheet.** Each card has its own **This sheet / All cheat sheets** switch. Choose All and you get **Category**, **Subcategory** and **Cheat sheet** boxes, and you can type in each to find what you want. Pick a cheat sheet and the concept box lists all its concepts, so you can compare, say, a join in SQL with one in pandas. Don't know which sheet? Skip that box and type the concept: it searches the category or subcategory you picked, or every sheet.
 - **Or pick straight from the page.** Press **Compare rows** in the Quick Index bar to get a checkbox on every concept there, press ⇄ beside any table heading to pick rows in the tables, or press **Compare with another row** under a row's own explanation.
 
 Whichever way you pick, the choice shows up everywhere at once. Then press **Explain the difference**. Press **Esc** when you're done comparing.

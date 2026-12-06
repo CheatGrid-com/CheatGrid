@@ -12,17 +12,21 @@ On the [Cookbooks](https://www.cheatgrid.com/cookbooks) page every roadmap is a 
 
 The **side panel** works the same way, one level deeper: point at a roadmap to see its cookbooks, then **point at a cookbook** to see its recipes beside it, and click one to open it.
 
-On the Cookbooks page, the green **Latest** stripe at the top of the page lists the newest recipes, newest first. When you're signed in, each one says where you are with it: **Not started yet**, **Opened** once you've looked at it, and **Finished** when every step is ticked.
+The search box takes a word from the job you need done, like a tool or a topic, and looks **inside every cookbook**, down to each recipe.
+
+Signed in, the recipe you're working on waits near the top with how many of its steps you've done; press **Continue** to carry on. Your cookbook badges collect next to it.
+
+On the Cookbooks page, the green **Latest** stripe at the top of the page lists the newest recipes, newest first. When you're signed in, an amber dot marks the ones you haven't started yet, and the rest say **Opened** once you've looked at them or **Finished** when every step is ticked.
 
 Three ways in: the **Cookbooks** tab in the main nav, a **Cookbook** button on a roadmap step, and a cookbook banner on the matching cheat sheet. However you get there, you land on the same recipe.
 
 ## Working through one
 
-Each step has a numbered circle beside it. Tap it to tick that step off, and the page remembers where you are, so you can leave partway through and pick up right where you left off. Already worked through the whole thing away from the screen? There's a **Mark all steps done** button under the last step so you don't have to tick them one at a time.
+Each step has a numbered circle beside it. Tap it to tick that step off, and the page remembers where you are, so you can leave partway through and pick up right where you left off. The bar at the top counts **the steps you've ticked**. Already worked through the whole thing away from the screen? There's a **Mark all steps done** button under the last step so you don't have to tick them one at a time. A finished recipe shows the XP it earned you and what to try next.
 
 Every step also links back to the cheat-sheet row it came from, if you want the fuller explanation before moving on. The path along the top stays with you as you scroll, so you're always one tap from the cookbook, the category, or back out to everything.
 
-Longer recipes are split into parts, and at the end of each part you'll see what you'll have working by then, so you can tell how far in you need to go for the bit you actually came for.
+Longer recipes are split into parts, and each part ends with a goal: what you'll have working by then, so you can tell how far in you need to go for the bit you actually came for. Finish the part and its goal lights up, with **bonus XP**.
 
 ## How much you can try
 
@@ -30,11 +34,11 @@ Every roadmap gives you **one full recipe** to work through for free, no account
 
 ## What you get for finishing
 
-XP for every step and every recipe, a badge once you've worked through a whole cookbook, and a streak point for the day.
+Signed in: XP for every step, every part and every recipe, **badges** as your finished recipes add up and one for each whole cookbook, and a streak point for the day.
 
 ## Getting more detail
 
-Stuck on a step, or want the reasoning spelled out? Tap **Explain** on the step, or on the whole recipe, for a plain-language walkthrough.
+Stuck on a step, or want the reasoning spelled out? The **sparkle** on a step explains it with the rest of the recipe in mind, and **Explain this recipe** at the top of the page explains the whole recipe.
 
 ## How it ties to everything else
 

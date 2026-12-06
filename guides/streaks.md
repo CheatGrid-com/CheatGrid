@@ -12,7 +12,7 @@ You earn a **streak point on any day you study**, and there are several ways to 
 - spend **20+ active minutes reading cheat sheets**
 - spend **10+ active minutes exploring the [Concept Maps](concept-maps.md)**
 - earn **10 XP from checklists** (ten ticked checks, ten minutes on a checklist, finishing one, or any mix)
-- spend a few minutes reading **[Life Skills](life-skills.md)** pages
+- spend **3+ active minutes** reading **[Life Skills](life-skills.md)** pages
 
 Reading and exploring time is counted per day, so it doesn't carry over from yesterday, and it only counts while you're really on the page. Only the first point counts each day, so you can't farm it, and any kind of studying keeps it going. Do a little every day and your streak climbs.
 
@@ -20,7 +20,7 @@ Reading and exploring time is counted per day, so it doesn't carry over from yes
 
 Real life happens, so you don't lose everything the moment you miss a day. You start each streak with **3 lives**. Miss a day and you spend a life instead of breaking the streak. Only when you run out of lives *and* miss another day does the streak reset (your best is always remembered).
 
-**Hit a milestone, earn a bonus life.** Reach streak milestones (3, 7, 14, 30, 60, 100 days and well beyond) and you're awarded an extra life (up to a maximum of 10). The longer you keep going, the more cushion you build up, so a long streak gets harder to lose.
+**Hit a milestone, earn a bonus life.** Reach streak milestones (3, 7, 14, 30, 60, 100 days and well beyond) and you're awarded an extra life, every time. The longer you keep going, the more cushion you build up, so a long streak gets harder to lose.
 
 
 ## Evening reminder
@@ -45,14 +45,14 @@ Open **Streak 🔥** from your account menu for the full picture:
 
 Past a certain length your streak comes with a **share card** and a little page to link to. It states the number of days and nothing else: no name, no profile, nothing that identifies you.
 
-## A free topic, on us 🎁
+## A free cheat sheet, on us 🎁
 
-Keep a **7-day streak** and you can unlock **one paid topic of your choice**, free and permanently: the cheat sheet, its flashcard deck and its practice test.
+Keep a **7-day streak** and you can unlock **one paid cheat sheet of your choice**, free and permanently, together with its flashcard deck and its practice test.
 
 - Pick anything you like, including a certification.
 - It's yours to keep. It doesn't disappear if your streak later breaks.
 
-You'll see how many days are left on the Streak page, and the offer appears on any locked topic once you've earned it, so you can spend it on something you actually want.
+A banner on the Streak page shows where you stand and how many days are left, and the offer appears on any locked cheat sheet once you've earned it, so you can spend it on something you actually want.
 
 ## Tip
 
