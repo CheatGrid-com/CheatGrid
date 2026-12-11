@@ -2,7 +2,7 @@
 
 > Checklists for the work that actually happens: a real task in the order you meet it, Must checks first, with stop signs and "How to verify" under every check. Browse them all at **[cheatgrid.com/checklists](https://www.cheatgrid.com/checklists)**.
 
-**1,561 checklists** with **63,258 checks**, across **65 roadmaps** (1,054 more listings shared between roadmaps).
+**1,561 checklists** with **63,258 checks**, across **65 roadmaps** (1,276 more listings shared between roadmaps).
 
 <!-- AUTO-GENERATED: do not edit by hand. Regenerate with the scripts in Scripts/For_CheatGrid_Public/. -->
 
@@ -65,6 +65,12 @@
 - [Model inference too slow or costly](https://www.cheatgrid.com/checklists/generative-ai-for-developers/model-inference-too-slow-or-costly) (from Generative AI & LLM Engineering)
 - [Deploying an agent as a service](https://www.cheatgrid.com/checklists/ai-agents-builder/deploying-an-agent-as-a-service) (from Building AI Agents)
 - [Letting an agent run code it writes](https://www.cheatgrid.com/checklists/ai-agents-builder/letting-an-agent-run-code-it-writes) (from Building AI Agents)
+- [Adding a human approval step](https://www.cheatgrid.com/checklists/ai-agents-builder/adding-a-human-approval-step) (from Building AI Agents)
+- [Agent skipping or misusing its tools](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-skipping-or-misusing-its-tools) (from Building AI Agents)
+- [Agent running out of context window](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-running-out-of-context-window) (from Building AI Agents)
+- [Splitting a job across several agents](https://www.cheatgrid.com/checklists/ai-agents-builder/splitting-a-job-across-several-agents) (from Building AI Agents)
+- [Fine-tuned model worse than the base](https://www.cheatgrid.com/checklists/generative-ai-for-developers/fine-tuned-model-worse-than-the-base) (from Generative AI & LLM Engineering)
+- [Model quality dropping on long inputs](https://www.cheatgrid.com/checklists/generative-ai-for-developers/model-quality-dropping-on-long-inputs) (from Generative AI & LLM Engineering)
 
 ### Android Developer
 
@@ -179,6 +185,17 @@
 - [Tests pass locally but fail in CI](https://www.cheatgrid.com/checklists/qa-automation-engineer/tests-passing-locally-failing-in-ci) (from QA Automation Engineer)
 - [Managing app config across environments](https://www.cheatgrid.com/checklists/devops-engineer/managing-app-config-across-environments) (from DevOps Engineer)
 - [Running a load test before release](https://www.cheatgrid.com/checklists/qa-automation-engineer/running-a-load-test-before-release) (from QA Automation Engineer)
+- [Setting a CORS policy for an API](https://www.cheatgrid.com/checklists/web-security-essentials/setting-a-cors-policy-for-an-api) (from Web & Application Security)
+- [Serving private files to the right users](https://www.cheatgrid.com/checklists/web-security-essentials/serving-private-files-to-the-right-users) (from Web & Application Security)
+- [Building a password reset flow](https://www.cheatgrid.com/checklists/web-security-essentials/building-a-password-reset-flow) (from Web & Application Security)
+- [Generating unique IDs for records](https://www.cheatgrid.com/checklists/computer-science-fundamentals/generating-unique-ids-for-records) (from Computer Science Fundamentals)
+- [Events arriving twice or out of order](https://www.cheatgrid.com/checklists/system-design/events-arriving-twice-or-out-of-order) (from System Design)
+- [Purging old rows from a large table](https://www.cheatgrid.com/checklists/sql-and-databases/purging-old-rows-from-a-large-table) (from SQL & Relational Databases)
+- [Storing JSON in a relational table](https://www.cheatgrid.com/checklists/sql-and-databases/storing-json-in-a-relational-table) (from SQL & Relational Databases)
+- [Database CPU pegged at full load](https://www.cheatgrid.com/checklists/sql-and-databases/database-cpu-pegged-at-full-load) (from SQL & Relational Databases)
+- [Setting up schema migrations for a project](https://www.cheatgrid.com/checklists/sql-and-databases/setting-up-schema-migrations-for-a-project) (from SQL & Relational Databases)
+- [Issuing and rotating API keys](https://www.cheatgrid.com/checklists/api-design/issuing-and-rotating-api-keys) (from API Design)
+- [Making a container shut down cleanly](https://www.cheatgrid.com/checklists/docker-and-kubernetes/making-a-container-shut-down-cleanly) (from Containers: Docker to Kubernetes)
 
 ### BI Analyst
 
@@ -219,6 +236,11 @@
 - [Users exporting everything to spreadsheets](https://www.cheatgrid.com/checklists/excel-to-power-bi/users-exporting-everything-to-spreadsheets) (from Business Analytics: Excel to Power BI)
 - [Making a report page accessible](https://www.cheatgrid.com/checklists/excel-to-power-bi/making-a-report-page-accessible) (from Business Analytics: Excel to Power BI)
 - [Sharing data that holds personal details](https://www.cheatgrid.com/checklists/data-analyst/sharing-data-that-holds-personal-details) (from Data Analyst)
+- [Dashboard filters giving unexpected numbers](https://www.cheatgrid.com/checklists/data-analyst/dashboard-filters-giving-unexpected-numbers) (from Data Analyst)
+- [Your numbers disagree with another team's](https://www.cheatgrid.com/checklists/data-scientist/your-numbers-disagree-with-another-teams) (from Data Scientist)
+- [Setting up a recurring report](https://www.cheatgrid.com/checklists/data-analyst/setting-up-a-recurring-report) (from Data Analyst)
+- [Slicer not filtering a visual](https://www.cheatgrid.com/checklists/excel-to-power-bi/slicer-not-filtering-a-visual) (from Business Analytics: Excel to Power BI)
+- [Adding a fact table to a model](https://www.cheatgrid.com/checklists/excel-to-power-bi/adding-a-fact-table-to-a-model) (from Business Analytics: Excel to Power BI)
 
 ### Blockchain Developer
 
@@ -249,6 +271,7 @@
 - [Cleaning up a secret pushed to git](https://www.cheatgrid.com/checklists/devsecops/cleaning-up-a-secret-pushed-to-git) (from DevSecOps)
 - [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git) (from Full Stack Developer)
 - [Vetting a new open source dependency](https://www.cheatgrid.com/checklists/devsecops/vetting-a-new-open-source-dependency) (from DevSecOps)
+- [Responding to a compromised upstream package](https://www.cheatgrid.com/checklists/devsecops/responding-to-a-compromised-upstream-package) (from DevSecOps)
 
 ### Business Analyst Essentials
 
@@ -282,6 +305,10 @@
 - [Report numbers not matching the source](https://www.cheatgrid.com/checklists/business-intelligence-analyst/report-numbers-not-matching-the-source) (from BI Analyst)
 - [Presenting analysis findings to stakeholders](https://www.cheatgrid.com/checklists/data-analyst/presenting-analysis-findings-to-stakeholders) (from Data Analyst)
 - [Saying no to a request at work](https://www.cheatgrid.com/checklists/negotiation-and-influence/saying-no-to-a-request-at-work) (from Negotiation & Influence)
+- [Writing BDD scenarios for a story](https://www.cheatgrid.com/checklists/qa-automation-engineer/writing-bdd-scenarios-for-a-story) (from QA Automation Engineer)
+- [Getting buy-in without formal authority](https://www.cheatgrid.com/checklists/negotiation-and-influence/getting-buy-in-without-formal-authority) (from Negotiation & Influence)
+- [Tracking benefits after a project delivers](https://www.cheatgrid.com/checklists/project-management-fundamentals/tracking-benefits-after-a-project-delivers) (from Project Management Fundamentals)
+- [Getting to know an unfamiliar database](https://www.cheatgrid.com/checklists/data-analyst/getting-to-know-an-unfamiliar-database) (from Data Analyst)
 
 ### Cloud Engineer
 
@@ -334,6 +361,11 @@
 - [Serving content through a CDN](https://www.cheatgrid.com/checklists/system-design/serving-content-through-a-cdn) (from System Design)
 - [Taking over infrastructure you didn't build](https://www.cheatgrid.com/checklists/devops-engineer/taking-over-infrastructure-you-didnt-build) (from DevOps Engineer)
 - [SSH login refused or key rejected](https://www.cheatgrid.com/checklists/linux-command-line/ssh-login-refused-or-key-rejected) (from Linux & the Command Line)
+- [Setting naming and tagging rules](https://www.cheatgrid.com/checklists/terraform-and-iac/setting-naming-and-tagging-rules-across-stacks) (from Infrastructure as Code with Terraform)
+- [Subnet running out of IP addresses](https://www.cheatgrid.com/checklists/network-engineer/subnet-running-out-of-ip-addresses) (from Network Engineer)
+- [Running a service in several regions](https://www.cheatgrid.com/checklists/system-design/running-a-service-in-several-regions) (from System Design)
+- [Upgrading a database major version](https://www.cheatgrid.com/checklists/sql-and-databases/upgrading-a-database-major-version) (from SQL & Relational Databases)
+- [Standing up a new environment](https://www.cheatgrid.com/checklists/devops-engineer/standing-up-a-new-environment) (from DevOps Engineer)
 
 ### Cybersecurity Analyst
 
@@ -366,6 +398,7 @@
 - [Ransomware spreading on the network](https://www.cheatgrid.com/checklists/cybersecurity-analyst/ransomware-spreading-on-the-network): Files are being renamed or encrypted, ransom notes appear, or several hosts raise encryption alerts at once. *35 checks, 9 Must*
 - [Employee suspected of taking company data](https://www.cheatgrid.com/checklists/cybersecurity-analyst/employee-suspected-of-taking-company-data): A manager, HR or a data loss alert flags an employee, often a leaver, moving files somewhere they should not go. *45 checks, 9 Must*
 - [Handing over the on-call shift](https://www.cheatgrid.com/checklists/site-reliability-engineer/handing-over-the-on-call-shift) (from Site Reliability Engineer)
+- [Suspected compromised container in production](https://www.cheatgrid.com/checklists/devsecops/suspected-compromised-container-in-production) (from DevSecOps)
 
 ### Data Analyst
 
@@ -421,6 +454,16 @@
 - [Deciding what to do with outliers](https://www.cheatgrid.com/checklists/statistics-for-data/deciding-what-to-do-with-outliers) (from Statistics for Data Work)
 - [Comparing budget against actuals](https://www.cheatgrid.com/checklists/excel-to-power-bi/comparing-budget-against-actuals) (from Business Analytics: Excel to Power BI)
 - [Dashboard nobody uses or acts on](https://www.cheatgrid.com/checklists/business-intelligence-analyst/dashboard-nobody-uses-or-acts-on) (from BI Analyst)
+- [Overall result flipping within every group](https://www.cheatgrid.com/checklists/statistics-for-data/overall-result-flipping-within-every-group) (from Statistics for Data Work)
+- [Checking whether two measures are related](https://www.cheatgrid.com/checklists/statistics-for-data/checking-whether-two-measures-are-related) (from Statistics for Data Work)
+- [Explaining uncertainty to decision makers](https://www.cheatgrid.com/checklists/statistics-for-data/explaining-uncertainty-to-decision-makers) (from Statistics for Data Work)
+- [Measure showing wrong totals or subtotals](https://www.cheatgrid.com/checklists/business-intelligence-analyst/measure-showing-wrong-totals-or-subtotals) (from BI Analyst)
+- [Stakeholder pushing back on your findings](https://www.cheatgrid.com/checklists/data-scientist/stakeholder-pushing-back-on-your-findings) (from Data Scientist)
+- [Building an analysis dataset from raw tables](https://www.cheatgrid.com/checklists/data-scientist/building-an-analysis-dataset-from-raw-tables) (from Data Scientist)
+- [Building a pivot table report](https://www.cheatgrid.com/checklists/excel-to-power-bi/building-a-pivot-table-report) (from Business Analytics: Excel to Power BI)
+- [Dates and numbers importing incorrectly](https://www.cheatgrid.com/checklists/excel-to-power-bi/dates-and-numbers-importing-incorrectly) (from Business Analytics: Excel to Power BI)
+- [Loading a folder of monthly files](https://www.cheatgrid.com/checklists/excel-to-power-bi/loading-a-folder-of-monthly-files) (from Business Analytics: Excel to Power BI)
+- [Building a data model inside a workbook](https://www.cheatgrid.com/checklists/excel-to-power-bi/building-a-data-model-inside-a-workbook) (from Business Analytics: Excel to Power BI)
 
 ### Data Engineer
 
@@ -465,6 +508,8 @@
 - [Times and dates coming out wrong](https://www.cheatgrid.com/checklists/computer-science-fundamentals/times-and-dates-coming-out-wrong) (from Computer Science Fundamentals)
 - [Text showing garbled or broken characters](https://www.cheatgrid.com/checklists/computer-science-fundamentals/text-showing-garbled-characters) (from Computer Science Fundamentals)
 - [Choosing a data serialization format](https://www.cheatgrid.com/checklists/computer-science-fundamentals/choosing-a-serialization-format) (from Computer Science Fundamentals)
+- [Loading a large dataset into a table](https://www.cheatgrid.com/checklists/sql-and-databases/loading-a-large-dataset-into-a-table) (from SQL & Relational Databases)
+- [Setting up database roles and permissions](https://www.cheatgrid.com/checklists/sql-and-databases/setting-up-database-roles-and-permissions) (from SQL & Relational Databases)
 
 ### Data Scientist
 
@@ -531,6 +576,15 @@
 - [Analysing a conversion funnel](https://www.cheatgrid.com/checklists/data-analyst/analysing-a-conversion-funnel) (from Data Analyst)
 - [Writing a tracking plan for a feature](https://www.cheatgrid.com/checklists/product-manager/writing-a-tracking-plan-for-a-feature) (from Product Manager)
 - [Defining a shared business metric](https://www.cheatgrid.com/checklists/business-intelligence-analyst/defining-a-shared-business-metric) (from BI Analyst)
+- [Test result came back not significant](https://www.cheatgrid.com/checklists/statistics-for-data/test-result-came-back-not-significant) (from Statistics for Data Work)
+- [Checking if an effect differs by subgroup](https://www.cheatgrid.com/checklists/statistics-for-data/checking-if-an-effect-differs-by-group) (from Statistics for Data Work)
+- [Overall result flipping within every group](https://www.cheatgrid.com/checklists/statistics-for-data/overall-result-flipping-within-every-group) (from Statistics for Data Work)
+- [Checking whether two measures are related](https://www.cheatgrid.com/checklists/statistics-for-data/checking-whether-two-measures-are-related) (from Statistics for Data Work)
+- [Finding segments with cluster analysis](https://www.cheatgrid.com/checklists/statistics-for-data/finding-natural-groups-in-your-data) (from Statistics for Data Work)
+- [Digging into a model's mistakes](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/digging-into-a-models-mistakes) (from Machine Learning Foundations)
+- [Predicting a skewed numeric target](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/predicting-a-skewed-numeric-target) (from Machine Learning Foundations)
+- [Training labels noisy or wrong](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-labels-noisy-or-wrong) (from Machine Learning Engineer)
+- [Percentages or averages not adding up](https://www.cheatgrid.com/checklists/data-analyst/percentages-or-averages-not-adding-up) (from Data Analyst)
 
 ### Developer Relations (DevRel)
 
@@ -552,6 +606,9 @@
 - [Community engagement dropping off](https://www.cheatgrid.com/checklists/developer-relations/community-engagement-dropping-off): Fewer posts, fewer member answers, the same few voices; you need to know why before the space goes quiet. *42 checks, 8 Must*
 - [Editing your own draft](https://www.cheatgrid.com/checklists/technical-writer/editing-your-own-draft) (from Technical Writer)
 - [Writing release notes](https://www.cheatgrid.com/checklists/technical-writer/writing-release-notes) (from Technical Writer)
+- [Publishing client SDKs for an API](https://www.cheatgrid.com/checklists/api-design/publishing-client-sdks-for-an-api) (from API Design)
+- [Using a story to make a point](https://www.cheatgrid.com/checklists/effective-communication/using-a-story-to-make-a-point) (from Communicating with Impact)
+- [Same questions keep reaching support](https://www.cheatgrid.com/checklists/technical-writer/same-questions-keep-reaching-support) (from Technical Writer)
 
 ### DevOps Engineer
 
@@ -663,6 +720,20 @@
 - [Checking exposure to a newly disclosed vulnerability](https://www.cheatgrid.com/checklists/devsecops/checking-exposure-to-a-newly-disclosed-vulnerability) (from DevSecOps)
 - [Resource exposed to the public internet](https://www.cheatgrid.com/checklists/cloud-engineer/resource-exposed-to-the-public-internet) (from Cloud Engineer)
 - [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git) (from Full Stack Developer)
+- [Tracking DORA metrics for a team](https://www.cheatgrid.com/checklists/site-reliability-engineer/tracking-dora-metrics-for-a-team) (from Site Reliability Engineer)
+- [Rotating TLS certificates without an outage](https://www.cheatgrid.com/checklists/site-reliability-engineer/rotating-certificates-and-secrets) (from Site Reliability Engineer)
+- [Server not booting after a change](https://www.cheatgrid.com/checklists/linux-command-line/server-not-booting-after-a-change) (from Linux & the Command Line)
+- [Setting up backups for a server](https://www.cheatgrid.com/checklists/linux-command-line/setting-up-backups-for-a-server) (from Linux & the Command Line)
+- [Permission denied on a file or folder](https://www.cheatgrid.com/checklists/linux-command-line/permission-denied-on-a-file-or-folder) (from Linux & the Command Line)
+- [Container cannot reach another container](https://www.cheatgrid.com/checklists/docker-and-kubernetes/container-cannot-reach-another-container) (from Containers: Docker to Kubernetes)
+- [Permission denied inside a container](https://www.cheatgrid.com/checklists/docker-and-kubernetes/permission-denied-inside-a-container) (from Containers: Docker to Kubernetes)
+- [Making a container shut down cleanly](https://www.cheatgrid.com/checklists/docker-and-kubernetes/making-a-container-shut-down-cleanly) (from Containers: Docker to Kubernetes)
+- [Hardening a workload's security settings](https://www.cheatgrid.com/checklists/docker-and-kubernetes/hardening-a-workloads-security-settings) (from Containers: Docker to Kubernetes)
+- [Running scheduled jobs on the cluster](https://www.cheatgrid.com/checklists/docker-and-kubernetes/running-scheduled-jobs-on-the-cluster) (from Containers: Docker to Kubernetes)
+- [State lock stuck and blocking runs](https://www.cheatgrid.com/checklists/terraform-and-iac/state-lock-stuck-and-blocking-runs) (from Infrastructure as Code with Terraform)
+- [Plan failing before it shows changes](https://www.cheatgrid.com/checklists/terraform-and-iac/plan-failing-before-it-shows-changes) (from Infrastructure as Code with Terraform)
+- [Tearing down a stack or environment](https://www.cheatgrid.com/checklists/terraform-and-iac/tearing-down-a-stack-or-environment) (from Infrastructure as Code with Terraform)
+- [Hitting a cloud service quota or limit](https://www.cheatgrid.com/checklists/cloud-engineer/hitting-a-cloud-service-quota) (from Cloud Engineer)
 
 ### Engineering Manager
 
@@ -705,6 +776,10 @@
 - [Leading your team through a change](https://www.cheatgrid.com/checklists/first-time-manager/leading-your-team-through-a-change) (from First-Time Manager)
 - [Team bringing every decision to you](https://www.cheatgrid.com/checklists/first-time-manager/team-bringing-every-decision-to-you) (from First-Time Manager)
 - [Rolling out AI coding to a team](https://www.cheatgrid.com/checklists/ai-assisted-coding/rolling-out-ai-coding-to-a-team) (from AI-Assisted Coding)
+- [Tracking DORA metrics for a team](https://www.cheatgrid.com/checklists/site-reliability-engineer/tracking-dora-metrics-for-a-team) (from Site Reliability Engineer)
+- [Checking whether AI tools pay off](https://www.cheatgrid.com/checklists/ai-assisted-coding/checking-whether-ai-tools-pay-off) (from AI-Assisted Coding)
+- [Committed roadmap date about to slip](https://www.cheatgrid.com/checklists/product-manager/committed-roadmap-date-about-to-slip) (from Product Manager)
+- [Other team not prioritizing your request](https://www.cheatgrid.com/checklists/negotiation-and-influence/other-team-not-prioritizing-your-request) (from Negotiation & Influence)
 
 ### First-Time Manager
 
@@ -733,6 +808,8 @@
 - [Onboarding a new team member](https://www.cheatgrid.com/checklists/first-time-manager/onboarding-a-new-team-member): Someone has accepted an offer or moved onto your team and their first day is coming up. *44 checks, 9 Must*
 - [Conversation turning heated or hostile](https://www.cheatgrid.com/checklists/effective-communication/conversation-turning-heated-or-hostile) (from Communicating with Impact)
 - [Stakeholder demanding an unrealistic deadline](https://www.cheatgrid.com/checklists/engineering-manager/stakeholder-demanding-an-unrealistic-deadline) (from Engineering Manager)
+- [Engineer showing signs of burnout](https://www.cheatgrid.com/checklists/engineering-manager/engineer-showing-signs-of-burnout) (from Engineering Manager)
+- [Breaking bad news at work](https://www.cheatgrid.com/checklists/effective-communication/breaking-bad-news-at-work) (from Communicating with Impact)
 
 ### Forward Deployed Engineer
 
@@ -788,6 +865,13 @@
 - [Agent too slow to respond](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-too-slow-to-respond) (from Building AI Agents)
 - [Agent took a harmful action in production](https://www.cheatgrid.com/checklists/ai-agents-builder/agent-took-a-harmful-action-in-production) (from Building AI Agents)
 - [Works in staging, fails in production](https://www.cheatgrid.com/checklists/devops-engineer/works-in-staging-fails-in-production) (from DevOps Engineer)
+- [Reviewing LLM traces for failure patterns](https://www.cheatgrid.com/checklists/ai-engineer/reviewing-llm-traces-for-failure-patterns) (from AI Engineer (LLM Applications))
+- [Grading outputs with an LLM judge](https://www.cheatgrid.com/checklists/ai-engineer/grading-outputs-with-an-llm-judge) (from AI Engineer (LLM Applications))
+- [Running LLM evals on every change](https://www.cheatgrid.com/checklists/ai-engineer/running-llm-evals-on-every-change) (from AI Engineer (LLM Applications))
+- [Choosing a model for an LLM feature](https://www.cheatgrid.com/checklists/ai-engineer/choosing-a-model-for-an-llm-feature) (from AI Engineer (LLM Applications))
+- [Respecting document permissions in RAG](https://www.cheatgrid.com/checklists/ai-engineer/respecting-document-permissions-in-rag) (from AI Engineer (LLM Applications))
+- [Finding the real problem behind a request](https://www.cheatgrid.com/checklists/business-analysis/finding-the-real-problem-behind-a-request) (from Business Analyst Essentials)
+- [Granting least-privilege cloud access](https://www.cheatgrid.com/checklists/cloud-engineer/granting-least-privilege-cloud-access) (from Cloud Engineer)
 
 ### Frontend Developer
 
@@ -863,6 +947,10 @@
 - [Setting browser security headers](https://www.cheatgrid.com/checklists/web-security-essentials/setting-browser-security-headers) (from Web & Application Security)
 - [Writing stories for a component](https://www.cheatgrid.com/checklists/react-developer/writing-stories-for-a-component) (from React)
 - [Releasing a feature behind a flag](https://www.cheatgrid.com/checklists/full-stack-developer/releasing-a-feature-behind-a-flag) (from Full Stack Developer)
+- [Content Security Policy blocking your own scripts](https://www.cheatgrid.com/checklists/web-security-essentials/content-security-policy-blocking-your-scripts) (from Web & Application Security)
+- [OAuth sign-in failing at the callback](https://www.cheatgrid.com/checklists/web-security-essentials/oauth-sign-in-failing-at-the-callback) (from Web & Application Security)
+- [Migrating a legacy global store](https://www.cheatgrid.com/checklists/react-developer/migrating-a-legacy-global-store) (from React)
+- [Moving a client-only app onto a framework](https://www.cheatgrid.com/checklists/react-developer/moving-a-client-only-app-onto-a-framework) (from React)
 
 ### Full Stack Developer
 
@@ -982,6 +1070,18 @@
 - [Fixing a flaky automated test](https://www.cheatgrid.com/checklists/qa-automation-engineer/fixing-a-flaky-automated-test) (from QA Automation Engineer)
 - [Cleaning up a secret pushed to git](https://www.cheatgrid.com/checklists/devsecops/cleaning-up-a-secret-pushed-to-git) (from DevSecOps)
 - [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [Adding an endpoint to an existing API](https://www.cheatgrid.com/checklists/backend-developer/adding-an-endpoint-to-an-existing-api) (from Backend Developer)
+- [Testing code that talks to a database](https://www.cheatgrid.com/checklists/backend-developer/testing-code-that-talks-to-a-database) (from Backend Developer)
+- [Endpoint running too many database queries](https://www.cheatgrid.com/checklists/backend-developer/endpoint-running-too-many-database-queries) (from Backend Developer)
+- [Typing data that comes from an API](https://www.cheatgrid.com/checklists/frontend-developer/typing-data-that-comes-from-an-api) (from Frontend Developer)
+- [Adding file upload to a page](https://www.cheatgrid.com/checklists/frontend-developer/adding-file-upload-to-a-page) (from Frontend Developer)
+- [Serving private files to the right users](https://www.cheatgrid.com/checklists/web-security-essentials/serving-private-files-to-the-right-users) (from Web & Application Security)
+- [Setting browser security headers](https://www.cheatgrid.com/checklists/web-security-essentials/setting-browser-security-headers) (from Web & Application Security)
+- [OAuth sign-in failing at the callback](https://www.cheatgrid.com/checklists/web-security-essentials/oauth-sign-in-failing-at-the-callback) (from Web & Application Security)
+- [Setting up schema migrations for a project](https://www.cheatgrid.com/checklists/sql-and-databases/setting-up-schema-migrations-for-a-project) (from SQL & Relational Databases)
+- [Running database migrations during deploys](https://www.cheatgrid.com/checklists/devops-engineer/running-database-migrations-during-deploys) (from DevOps Engineer)
+- [Shipping an urgent fix to production](https://www.cheatgrid.com/checklists/devops-engineer/shipping-an-urgent-fix-to-production) (from DevOps Engineer)
+- [CI pipeline too slow](https://www.cheatgrid.com/checklists/devops-engineer/ci-pipeline-too-slow) (from DevOps Engineer)
 
 ### Game Developer
 
@@ -1016,6 +1116,7 @@
 - [App rejected in store review](https://www.cheatgrid.com/checklists/ios-developer/app-rejected-in-store-review) (from iOS Developer)
 - [App crashing or freezing in production](https://www.cheatgrid.com/checklists/android-developer/app-crashing-or-freezing-in-production) (from Android Developer)
 - [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git) (from Full Stack Developer)
+- [Program memory keeps growing](https://www.cheatgrid.com/checklists/computer-science-fundamentals/program-memory-keeps-growing) (from Computer Science Fundamentals)
 
 ### iOS Developer
 
@@ -1082,6 +1183,8 @@
 - [Resigning from your current job](https://www.cheatgrid.com/checklists/job-search-career-change/resigning-from-your-current-job): You have accepted an offer and need to tell your manager, serve your notice and leave on good terms. *44 checks, 8 Must*
 - [Asking for flexible or remote work](https://www.cheatgrid.com/checklists/negotiation-and-influence/asking-for-flexible-or-remote-work) (from Negotiation & Influence)
 - [Getting ready for a stressful event](https://www.cheatgrid.com/checklists/mindfulness-and-stress/getting-ready-for-a-stressful-event) (from Mindfulness & Stress Mastery)
+- [Making your work visible to leadership](https://www.cheatgrid.com/checklists/negotiation-and-influence/making-your-work-visible-to-leadership) (from Negotiation & Influence)
+- [Writing your performance self-review](https://www.cheatgrid.com/checklists/negotiation-and-influence/writing-your-performance-self-review) (from Negotiation & Influence)
 
 ### Machine Learning Engineer
 
@@ -1133,6 +1236,13 @@
 - [Modeling a rare outcome](https://www.cheatgrid.com/checklists/data-scientist/modeling-a-rare-outcome) (from Data Scientist)
 - [Getting labels for a supervised model](https://www.cheatgrid.com/checklists/data-scientist/getting-labels-for-a-supervised-model) (from Data Scientist)
 - [Building features for a model](https://www.cheatgrid.com/checklists/data-scientist/building-features-for-a-model) (from Data Scientist)
+- [Drift alert firing on a live model](https://www.cheatgrid.com/checklists/mlops-engineer/drift-alert-firing-on-a-live-model) (from MLOps Engineer)
+- [Online features missing or stale at serving](https://www.cheatgrid.com/checklists/mlops-engineer/online-features-missing-or-stale-at-serving) (from MLOps Engineer)
+- [Digging into a model's mistakes](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/digging-into-a-models-mistakes) (from Machine Learning Foundations)
+- [Encoding categorical features for a model](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/encoding-categorical-features) (from Machine Learning Foundations)
+- [Training a neural network from scratch](https://www.cheatgrid.com/checklists/machine-learning-fundamentals/training-a-neural-network-from-scratch) (from Machine Learning Foundations)
+- [Turning model scores into decisions](https://www.cheatgrid.com/checklists/data-scientist/turning-model-scores-into-decisions) (from Data Scientist)
+- [Reading out an A/B test result](https://www.cheatgrid.com/checklists/data-scientist/reading-out-an-ab-test-result) (from Data Scientist)
 
 ### MLOps Engineer
 
@@ -1175,6 +1285,8 @@
 - [Setting up data quality monitoring](https://www.cheatgrid.com/checklists/data-engineer/setting-up-data-quality-monitoring) (from Data Engineer)
 - [LLM server running out of GPU memory](https://www.cheatgrid.com/checklists/generative-ai-for-developers/llm-server-running-out-of-gpu-memory) (from Generative AI & LLM Engineering)
 - [Training too slow or out of memory](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-too-slow-or-out-of-memory) (from Machine Learning Engineer)
+- [Taking over a data scientist's notebook](https://www.cheatgrid.com/checklists/machine-learning-engineer/taking-over-a-model-from-a-data-scientist) (from Machine Learning Engineer)
+- [Planning GPU capacity for an LLM endpoint](https://www.cheatgrid.com/checklists/generative-ai-for-developers/planning-gpu-capacity-for-an-llm-endpoint) (from Generative AI & LLM Engineering)
 
 ### Network Engineer
 
@@ -1218,6 +1330,8 @@
 - [Setting up QoS for voice and video](https://www.cheatgrid.com/checklists/network-engineer/setting-up-qos-for-voice-and-video): Calls or video meetings are moving onto the network and have to stay clear when links get busy. *44 checks, 9 Must*
 - [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
 - [Certificate expired and broke the service](https://www.cheatgrid.com/checklists/site-reliability-engineer/certificate-expired-and-broke-the-service) (from Site Reliability Engineer)
+- [Reviewing firewall rules for risky access](https://www.cheatgrid.com/checklists/cybersecurity-analyst/reviewing-firewall-rules-for-risky-access) (from Cybersecurity Analyst)
+- [Connecting cloud networks across accounts](https://www.cheatgrid.com/checklists/cloud-engineer/connecting-cloud-networks-across-accounts) (from Cloud Engineer)
 
 ### Platform Engineer
 
@@ -1275,6 +1389,16 @@
 - [Enforcing image signatures at admission](https://www.cheatgrid.com/checklists/devsecops/enforcing-image-signatures-at-admission) (from DevSecOps)
 - [Rotating a secret without downtime](https://www.cheatgrid.com/checklists/devsecops/rotating-a-secret-without-downtime) (from DevSecOps)
 - [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [Tracking DORA metrics for a team](https://www.cheatgrid.com/checklists/site-reliability-engineer/tracking-dora-metrics-for-a-team) (from Site Reliability Engineer)
+- [Sharing pipeline steps across many repositories](https://www.cheatgrid.com/checklists/devops-engineer/sharing-pipeline-steps-across-repositories) (from DevOps Engineer)
+- [Promoting one build through each environment](https://www.cheatgrid.com/checklists/devops-engineer/promoting-one-build-through-environments) (from DevOps Engineer)
+- [Hardening a workload to pod security standards](https://www.cheatgrid.com/checklists/devsecops/hardening-a-workload-to-pod-security-standards) (from DevSecOps)
+- [Giving pipelines short-lived cloud credentials](https://www.cheatgrid.com/checklists/devsecops/giving-pipelines-short-lived-cloud-credentials) (from DevSecOps)
+- [Bringing in third-party images and charts](https://www.cheatgrid.com/checklists/devsecops/bringing-in-third-party-images-and-charts) (from DevSecOps)
+- [Rolling security gates out across many repos](https://www.cheatgrid.com/checklists/devsecops/rolling-security-gates-out-across-many-repos) (from DevSecOps)
+- [Changing a module other teams use](https://www.cheatgrid.com/checklists/terraform-and-iac/changing-a-module-other-teams-use) (from Infrastructure as Code with Terraform)
+- [Setting naming and tagging rules](https://www.cheatgrid.com/checklists/terraform-and-iac/setting-naming-and-tagging-rules-across-stacks) (from Infrastructure as Code with Terraform)
+- [Rotating TLS certificates without an outage](https://www.cheatgrid.com/checklists/site-reliability-engineer/rotating-certificates-and-secrets) (from Site Reliability Engineer)
 
 ### Product Designer
 
@@ -1309,6 +1433,12 @@
 - [Turning research into personas and journeys](https://www.cheatgrid.com/checklists/ux-designer/turning-research-into-personas-and-journeys) (from UX Designer)
 - [Giving feedback on someone's work](https://www.cheatgrid.com/checklists/effective-communication/giving-feedback-on-someones-work) (from Communicating with Impact)
 - [Running a sprint review](https://www.cheatgrid.com/checklists/agile-scrum-practitioner/running-a-sprint-review) (from Agile & Scrum in Practice)
+- [Wireframing a new feature](https://www.cheatgrid.com/checklists/ux-designer/wireframing-a-new-feature) (from UX Designer)
+- [Writing interface copy for a screen](https://www.cheatgrid.com/checklists/ux-designer/writing-interface-copy-for-a-screen) (from UX Designer)
+- [Turning test findings into design changes](https://www.cheatgrid.com/checklists/ux-designer/turning-test-findings-into-design-changes) (from UX Designer)
+- [Running a design sprint](https://www.cheatgrid.com/checklists/ux-designer/running-a-design-sprint) (from UX Designer)
+- [Users dropping off partway through a flow](https://www.cheatgrid.com/checklists/ux-designer/users-dropping-off-partway-through-a-flow) (from UX Designer)
+- [Running a heuristic evaluation](https://www.cheatgrid.com/checklists/ux-designer/running-a-heuristic-evaluation) (from UX Designer)
 
 ### Product Manager
 
@@ -1350,6 +1480,11 @@
 - [Writing release notes](https://www.cheatgrid.com/checklists/technical-writer/writing-release-notes) (from Technical Writer)
 - [Saying no to a request at work](https://www.cheatgrid.com/checklists/negotiation-and-influence/saying-no-to-a-request-at-work) (from Negotiation & Influence)
 - [Analysing survey responses](https://www.cheatgrid.com/checklists/data-analyst/analysing-survey-responses) (from Data Analyst)
+- [Running a design sprint](https://www.cheatgrid.com/checklists/ux-designer/running-a-design-sprint) (from UX Designer)
+- [Finding the real problem behind a request](https://www.cheatgrid.com/checklists/business-analysis/finding-the-real-problem-behind-a-request) (from Business Analyst Essentials)
+- [Getting buy-in without formal authority](https://www.cheatgrid.com/checklists/negotiation-and-influence/getting-buy-in-without-formal-authority) (from Negotiation & Influence)
+- [Users dropping off partway through a flow](https://www.cheatgrid.com/checklists/ux-designer/users-dropping-off-partway-through-a-flow) (from UX Designer)
+- [Analysing a conversion funnel](https://www.cheatgrid.com/checklists/data-analyst/analysing-a-conversion-funnel) (from Data Analyst)
 
 ### QA Automation Engineer
 
@@ -1443,6 +1578,10 @@
 - [Running a service in several regions](https://www.cheatgrid.com/checklists/system-design/running-a-service-in-several-regions) (from System Design)
 - [Setting up autoscaling for a workload](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-autoscaling-for-a-workload) (from Cloud Engineer)
 - [Failover losing writes or splitting brain](https://www.cheatgrid.com/checklists/system-design/failover-losing-writes-or-splitting-brain) (from System Design)
+- [Hitting a cloud service quota or limit](https://www.cheatgrid.com/checklists/cloud-engineer/hitting-a-cloud-service-quota) (from Cloud Engineer)
+- [Testing that backups really restore](https://www.cheatgrid.com/checklists/devops-engineer/testing-that-backups-really-restore) (from DevOps Engineer)
+- [Setting up health checks for a workload](https://www.cheatgrid.com/checklists/docker-and-kubernetes/setting-up-health-checks-for-a-workload) (from Containers: Docker to Kubernetes)
+- [Shifting traffic with DNS](https://www.cheatgrid.com/checklists/system-design/shifting-traffic-with-dns) (from System Design)
 
 ### Software Architect
 
@@ -1489,6 +1628,9 @@
 - [Getting buy-in without formal authority](https://www.cheatgrid.com/checklists/negotiation-and-influence/getting-buy-in-without-formal-authority) (from Negotiation & Influence)
 - [Designing an event-driven workflow](https://www.cheatgrid.com/checklists/system-design/designing-an-event-driven-workflow) (from System Design)
 - [Reviewing someone else's API design](https://www.cheatgrid.com/checklists/api-design/reviewing-someone-elses-api-design) (from API Design)
+- [Defending a design under pushback](https://www.cheatgrid.com/checklists/system-design/defending-a-design-under-pushback) (from System Design)
+- [Weighing what a design will cost](https://www.cheatgrid.com/checklists/system-design/weighing-what-a-design-will-cost) (from System Design)
+- [Changing a message format consumers rely on](https://www.cheatgrid.com/checklists/system-design/changing-a-message-format-consumers-rely-on) (from System Design)
 
 ### Technical Writer
 
@@ -1514,6 +1656,8 @@
 - [Documenting a system's architecture](https://www.cheatgrid.com/checklists/software-architect/documenting-a-systems-architecture) (from Software Architect)
 - [Reviewing someone else's API design](https://www.cheatgrid.com/checklists/api-design/reviewing-someone-elses-api-design) (from API Design)
 - [Drafting writing with AI](https://www.cheatgrid.com/checklists/prompt-engineering/drafting-writing-with-ai) (from Prompt Engineering & Everyday AI)
+- [Writing interface copy for a screen](https://www.cheatgrid.com/checklists/ux-designer/writing-interface-copy-for-a-screen) (from UX Designer)
+- [Explaining a complex topic to non-experts](https://www.cheatgrid.com/checklists/effective-communication/explaining-a-complex-topic-to-non-experts) (from Communicating with Impact)
 
 ### UX Designer
 
@@ -1543,6 +1687,13 @@
 - [Users dropping off partway through a flow](https://www.cheatgrid.com/checklists/ux-designer/users-dropping-off-partway-through-a-flow): Analytics, support or a stakeholder shows that many users start a flow such as signup or checkout but never finish it. *44 checks, 9 Must*
 - [Building a portfolio of your work](https://www.cheatgrid.com/checklists/job-search-career-change/building-a-portfolio-of-your-work) (from Land Your Next Job)
 - [Moving into a new field](https://www.cheatgrid.com/checklists/job-search-career-change/moving-into-a-new-field) (from Land Your Next Job)
+- [Writing a product design case study](https://www.cheatgrid.com/checklists/product-designer/writing-a-product-design-case-study) (from Product Designer)
+- [Preparing for a product design interview](https://www.cheatgrid.com/checklists/product-designer/preparing-for-a-product-design-interview) (from Product Designer)
+- [Redesigning a feature people already use](https://www.cheatgrid.com/checklists/product-designer/redesigning-a-feature-people-already-use) (from Product Designer)
+- [Designing a first-run onboarding flow](https://www.cheatgrid.com/checklists/product-designer/designing-a-first-run-onboarding-flow) (from Product Designer)
+- [Designing layouts for every screen size](https://www.cheatgrid.com/checklists/product-designer/designing-layouts-for-every-screen-size) (from Product Designer)
+- [Structuring a shared design file](https://www.cheatgrid.com/checklists/product-designer/structuring-a-shared-design-file) (from Product Designer)
+- [Designing a customer survey](https://www.cheatgrid.com/checklists/product-manager/designing-a-customer-survey) (from Product Manager)
 
 ## 🛠️ Skills
 
@@ -1571,6 +1722,12 @@
 - [Prioritizing technical debt work](https://www.cheatgrid.com/checklists/software-architect/prioritizing-technical-debt-work) (from Software Architect)
 - [Writing BDD scenarios for a story](https://www.cheatgrid.com/checklists/qa-automation-engineer/writing-bdd-scenarios-for-a-story) (from QA Automation Engineer)
 - [Saying no to a request at work](https://www.cheatgrid.com/checklists/negotiation-and-influence/saying-no-to-a-request-at-work) (from Negotiation & Influence)
+- [Writing user stories with acceptance criteria](https://www.cheatgrid.com/checklists/business-analysis/writing-user-stories-with-acceptance-criteria) (from Business Analyst Essentials)
+- [Reviewing a story for testability](https://www.cheatgrid.com/checklists/qa-automation-engineer/reviewing-a-story-for-testability) (from QA Automation Engineer)
+- [Fitting agile teams into a phased plan](https://www.cheatgrid.com/checklists/project-management-fundamentals/fitting-agile-teams-into-a-phased-plan) (from Project Management Fundamentals)
+- [Team shipping slower than it used to](https://www.cheatgrid.com/checklists/engineering-manager/team-shipping-slower-than-it-used-to) (from Engineering Manager)
+- [Team not raising problems early](https://www.cheatgrid.com/checklists/first-time-manager/team-not-raising-problems-early) (from First-Time Manager)
+- [Onboarding a new team member](https://www.cheatgrid.com/checklists/first-time-manager/onboarding-a-new-team-member) (from First-Time Manager)
 
 ### AI Governance & Ethics
 
@@ -1646,6 +1803,8 @@
 - [Undoing a mistake in git](https://www.cheatgrid.com/checklists/full-stack-developer/undoing-a-mistake-in-git) (from Full Stack Developer)
 - [Vetting a new open source dependency](https://www.cheatgrid.com/checklists/devsecops/vetting-a-new-open-source-dependency) (from DevSecOps)
 - [Cleaning up a secret pushed to git](https://www.cheatgrid.com/checklists/devsecops/cleaning-up-a-secret-pushed-to-git) (from DevSecOps)
+- [Setting up a code quality gate](https://www.cheatgrid.com/checklists/devops-engineer/setting-up-a-code-quality-gate) (from DevOps Engineer)
+- [Resolving merge conflicts across the stack](https://www.cheatgrid.com/checklists/full-stack-developer/resolving-merge-conflicts-across-the-stack) (from Full Stack Developer)
 
 ### API Design
 
@@ -1694,6 +1853,8 @@
 - [Requests failing with 502 or 504](https://www.cheatgrid.com/checklists/backend-developer/requests-failing-with-502-or-504) (from Backend Developer)
 - [Running a load test before release](https://www.cheatgrid.com/checklists/qa-automation-engineer/running-a-load-test-before-release) (from QA Automation Engineer)
 - [Keeping tenant data apart](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tenant-data-apart) (from Web & Application Security)
+- [Adding an endpoint to an existing API](https://www.cheatgrid.com/checklists/backend-developer/adding-an-endpoint-to-an-existing-api) (from Backend Developer)
+- [Announcing a deprecation to developers](https://www.cheatgrid.com/checklists/developer-relations/announcing-a-deprecation-to-developers) (from Developer Relations (DevRel))
 
 ### Building AI Agents
 
@@ -1741,6 +1902,10 @@
 - [Grading outputs with an LLM judge](https://www.cheatgrid.com/checklists/ai-engineer/grading-outputs-with-an-llm-judge) (from AI Engineer (LLM Applications))
 - [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
 - [Making write endpoints safe to retry](https://www.cheatgrid.com/checklists/api-design/making-write-endpoints-safe-to-retry) (from API Design)
+- [Running LLM evals on every change](https://www.cheatgrid.com/checklists/ai-engineer/running-llm-evals-on-every-change) (from AI Engineer (LLM Applications))
+- [Adding caching to LLM calls](https://www.cheatgrid.com/checklists/ai-engineer/adding-caching-to-llm-calls) (from AI Engineer (LLM Applications))
+- [Streaming LLM responses to the user](https://www.cheatgrid.com/checklists/ai-engineer/streaming-llm-responses-to-the-user) (from AI Engineer (LLM Applications))
+- [Choosing a model for an LLM feature](https://www.cheatgrid.com/checklists/ai-engineer/choosing-a-model-for-an-llm-feature) (from AI Engineer (LLM Applications))
 
 ### Business Analytics: Excel to Power BI
 
@@ -1798,6 +1963,9 @@
 - [Your numbers disagree with another team's](https://www.cheatgrid.com/checklists/data-scientist/your-numbers-disagree-with-another-teams) (from Data Scientist)
 - [Analysing a spreadsheet with AI](https://www.cheatgrid.com/checklists/prompt-engineering/analysing-a-spreadsheet-with-ai) (from Prompt Engineering & Everyday AI)
 - [Analysing survey responses](https://www.cheatgrid.com/checklists/data-analyst/analysing-survey-responses) (from Data Analyst)
+- [Model refresh taking too long](https://www.cheatgrid.com/checklists/business-intelligence-analyst/model-refresh-taking-too-long) (from BI Analyst)
+- [Modeling a many-to-many relationship](https://www.cheatgrid.com/checklists/business-intelligence-analyst/modeling-a-many-to-many-relationship) (from BI Analyst)
+- [Certifying a dataset as trusted](https://www.cheatgrid.com/checklists/business-intelligence-analyst/certifying-a-dataset-as-trusted) (from BI Analyst)
 
 ### Communicating with Impact
 
@@ -1824,6 +1992,7 @@
 - [Ongoing friction with a coworker](https://www.cheatgrid.com/checklists/effective-communication/ongoing-friction-with-a-coworker): Working with one colleague keeps feeling tense, with short replies, small clashes and avoidance, and though nothing has blown up it is wearing you down. *44 checks, 9 Must*
 - [Managing up to your own manager](https://www.cheatgrid.com/checklists/first-time-manager/managing-up-to-your-own-manager) (from First-Time Manager)
 - [Calming down fast when stress spikes](https://www.cheatgrid.com/checklists/mindfulness-and-stress/calming-down-fast-when-stress-spikes) (from Mindfulness & Stress Mastery)
+- [Rebuilding trust after letting someone down](https://www.cheatgrid.com/checklists/negotiation-and-influence/rebuilding-trust-after-letting-someone-down) (from Negotiation & Influence)
 
 ### Computer Science Fundamentals
 
@@ -1874,6 +2043,9 @@
 - [Query returning wrong or duplicate rows](https://www.cheatgrid.com/checklists/sql-and-databases/query-returning-wrong-or-duplicate-rows) (from SQL & Relational Databases)
 - [Designing a document schema](https://www.cheatgrid.com/checklists/mongodb-and-nosql/designing-a-document-schema) (from MongoDB & NoSQL Databases)
 - [Process stuck or won't die](https://www.cheatgrid.com/checklists/linux-command-line/process-stuck-or-wont-die) (from Linux & the Command Line)
+- [Events arriving twice or out of order](https://www.cheatgrid.com/checklists/system-design/events-arriving-twice-or-out-of-order) (from System Design)
+- [Choosing indexes for a table](https://www.cheatgrid.com/checklists/sql-and-databases/choosing-indexes-for-a-table) (from SQL & Relational Databases)
+- [Ordering tasks with dependencies](https://www.cheatgrid.com/checklists/dsa-coding-interview/ordering-tasks-with-dependencies) (from Data Structures, Algorithms & Interviews)
 
 ### Containers: Docker to Kubernetes
 
@@ -1919,6 +2091,8 @@
 - [Deployment rejected by an admission policy](https://www.cheatgrid.com/checklists/devsecops/deployment-rejected-by-an-admission-policy) (from DevSecOps)
 - [Setting up a managed Kubernetes cluster](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-a-managed-kubernetes-cluster) (from Cloud Engineer)
 - [Rotating a secret without downtime](https://www.cheatgrid.com/checklists/devsecops/rotating-a-secret-without-downtime) (from DevSecOps)
+- [Metrics missing or gaps in graphs](https://www.cheatgrid.com/checklists/site-reliability-engineer/metrics-missing-or-gaps-in-graphs) (from Site Reliability Engineer)
+- [Bringing in third-party images and charts](https://www.cheatgrid.com/checklists/devsecops/bringing-in-third-party-images-and-charts) (from DevSecOps)
 
 ### Data Structures, Algorithms & Interviews
 
@@ -1947,6 +2121,7 @@
 - [Ordering tasks with dependencies](https://www.cheatgrid.com/checklists/dsa-coding-interview/ordering-tasks-with-dependencies): When a problem lists prerequisites or build order rules and asks for a valid order, or whether one exists. *30 checks, 8 Must*
 - [Planning your coding interview practice](https://www.cheatgrid.com/checklists/dsa-coding-interview/planning-your-coding-interview-practice): When you start preparing for coding interviews, or a few weeks in when practice feels busy but new problems still do not come faster. *35 checks, 9 Must*
 - [Walking through a system design interview](https://www.cheatgrid.com/checklists/system-design/walking-through-a-system-design-interview) (from System Design)
+- [Negotiating a job offer](https://www.cheatgrid.com/checklists/negotiation-and-influence/negotiating-a-job-offer) (from Negotiation & Influence)
 
 ### DevSecOps
 
@@ -1991,6 +2166,7 @@
 - [Confirming a vulnerability is fixed](https://www.cheatgrid.com/checklists/cybersecurity-analyst/confirming-a-vulnerability-is-fixed) (from Cybersecurity Analyst)
 - [Restricting traffic between pods](https://www.cheatgrid.com/checklists/docker-and-kubernetes/restricting-traffic-between-pods) (from Containers: Docker to Kubernetes)
 - [Setting up a code quality gate](https://www.cheatgrid.com/checklists/devops-engineer/setting-up-a-code-quality-gate) (from DevOps Engineer)
+- [Threat modeling a new feature](https://www.cheatgrid.com/checklists/web-security-essentials/threat-modeling-a-new-feature) (from Web & Application Security)
 
 ### Generative AI & LLM Engineering
 
@@ -2034,6 +2210,12 @@
 - [Choosing and changing an embedding model](https://www.cheatgrid.com/checklists/ai-engineer/choosing-and-changing-an-embedding-model) (from AI Engineer (LLM Applications))
 - [Model good offline, bad in production](https://www.cheatgrid.com/checklists/mlops-engineer/model-good-offline-bad-in-production) (from MLOps Engineer)
 - [Running a production incident](https://www.cheatgrid.com/checklists/site-reliability-engineer/running-a-production-incident) (from Site Reliability Engineer)
+- [Choosing prompting, RAG or fine-tuning](https://www.cheatgrid.com/checklists/ai-engineer/choosing-prompting-rag-or-fine-tuning) (from AI Engineer (LLM Applications))
+- [Keeping a RAG index up to date](https://www.cheatgrid.com/checklists/ai-engineer/keeping-a-rag-index-up-to-date) (from AI Engineer (LLM Applications))
+- [Running LLM evals on every change](https://www.cheatgrid.com/checklists/ai-engineer/running-llm-evals-on-every-change) (from AI Engineer (LLM Applications))
+- [Training loss suddenly exploding or NaN](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-loss-suddenly-exploding-or-nan) (from Machine Learning Engineer)
+- [Scaling training across several GPUs](https://www.cheatgrid.com/checklists/machine-learning-engineer/scaling-training-across-several-gpus) (from Machine Learning Engineer)
+- [Checkpointing and resuming long training runs](https://www.cheatgrid.com/checklists/machine-learning-engineer/checkpointing-and-resuming-long-training-runs) (from Machine Learning Engineer)
 
 ### Infrastructure as Code with Terraform
 
@@ -2069,6 +2251,7 @@
 - [Securing a CI/CD pipeline](https://www.cheatgrid.com/checklists/devops-engineer/securing-a-ci-cd-pipeline) (from DevOps Engineer)
 - [Granting a vulnerability exception](https://www.cheatgrid.com/checklists/devsecops/granting-an-exception-to-a-security-gate) (from DevSecOps)
 - [Granting least-privilege cloud access](https://www.cheatgrid.com/checklists/cloud-engineer/granting-least-privilege-cloud-access) (from Cloud Engineer)
+- [Standing up a new environment](https://www.cheatgrid.com/checklists/devops-engineer/standing-up-a-new-environment) (from DevOps Engineer)
 
 ### Linux & the Command Line
 
@@ -2102,6 +2285,8 @@
 - [Shell setup on a new machine](https://www.cheatgrid.com/checklists/linux-command-line/setting-up-your-shell-on-a-new-machine): You get a new laptop, server or account and want your prompt, aliases, history and tools working the way you work. *45 checks, 9 Must*
 - [Setting up backups for a server](https://www.cheatgrid.com/checklists/linux-command-line/setting-up-backups-for-a-server): A server holds data or config you cannot afford to lose, and nothing copies it anywhere yet. *33 checks, 8 Must*
 - [Writing a script others will run](https://www.cheatgrid.com/checklists/devops-engineer/writing-a-script-others-will-run) (from DevOps Engineer)
+- [Testing that backups really restore](https://www.cheatgrid.com/checklists/devops-engineer/testing-that-backups-really-restore) (from DevOps Engineer)
+- [Rotating TLS certificates without an outage](https://www.cheatgrid.com/checklists/site-reliability-engineer/rotating-certificates-and-secrets) (from Site Reliability Engineer)
 
 ### Machine Learning Foundations
 
@@ -2141,6 +2326,9 @@
 - [Handling missing data in an analysis](https://www.cheatgrid.com/checklists/statistics-for-data/handling-missing-data-in-an-analysis) (from Statistics for Data Work)
 - [Deciding what to do with outliers](https://www.cheatgrid.com/checklists/statistics-for-data/deciding-what-to-do-with-outliers) (from Statistics for Data Work)
 - [Modeling a yes or no outcome](https://www.cheatgrid.com/checklists/statistics-for-data/modeling-a-yes-or-no-outcome) (from Statistics for Data Work)
+- [Finding segments with cluster analysis](https://www.cheatgrid.com/checklists/statistics-for-data/finding-natural-groups-in-your-data) (from Statistics for Data Work)
+- [Training loss suddenly exploding or NaN](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-loss-suddenly-exploding-or-nan) (from Machine Learning Engineer)
+- [Training labels noisy or wrong](https://www.cheatgrid.com/checklists/machine-learning-engineer/training-labels-noisy-or-wrong) (from Machine Learning Engineer)
 
 ### MongoDB & NoSQL Databases
 
@@ -2189,6 +2377,8 @@
 - [Scaling a database past one server](https://www.cheatgrid.com/checklists/system-design/scaling-a-database-past-one-server) (from System Design)
 - [Paginating and filtering a list endpoint](https://www.cheatgrid.com/checklists/api-design/paginating-and-filtering-a-list-endpoint) (from API Design)
 - [Generating unique IDs for records](https://www.cheatgrid.com/checklists/computer-science-fundamentals/generating-unique-ids-for-records) (from Computer Science Fundamentals)
+- [Testing that backups really restore](https://www.cheatgrid.com/checklists/devops-engineer/testing-that-backups-really-restore) (from DevOps Engineer)
+- [Counting things at high write volume](https://www.cheatgrid.com/checklists/system-design/counting-things-at-high-write-volume) (from System Design)
 
 ### Negotiation & Influence
 
@@ -2224,6 +2414,9 @@
 - [Managing up to your own manager](https://www.cheatgrid.com/checklists/first-time-manager/managing-up-to-your-own-manager) (from First-Time Manager)
 - [Answering the salary expectations question](https://www.cheatgrid.com/checklists/job-search-career-change/answering-the-salary-expectations-question) (from Land Your Next Job)
 - [Deciding whether to accept an offer](https://www.cheatgrid.com/checklists/job-search-career-change/deciding-whether-to-accept-an-offer) (from Land Your Next Job)
+- [Disagreeing with someone more senior](https://www.cheatgrid.com/checklists/effective-communication/disagreeing-with-someone-more-senior) (from Communicating with Impact)
+- [Ongoing friction with a coworker](https://www.cheatgrid.com/checklists/effective-communication/ongoing-friction-with-a-coworker) (from Communicating with Impact)
+- [Briefing senior leaders for a decision](https://www.cheatgrid.com/checklists/effective-communication/briefing-senior-leaders-for-a-decision) (from Communicating with Impact)
 
 ### Personal Productivity & Deep Work
 
@@ -2260,6 +2453,7 @@
 - [Setting up a daily routine](https://www.cheatgrid.com/checklists/habits-and-focus/setting-up-a-daily-routine) (from Build Better Habits & Focus)
 - [Asking for flexible or remote work](https://www.cheatgrid.com/checklists/negotiation-and-influence/asking-for-flexible-or-remote-work) (from Negotiation & Influence)
 - [Getting into flow more often](https://www.cheatgrid.com/checklists/applied-positive-psychology/getting-into-flow-more-often) (from Applied Positive Psychology & Wellbeing)
+- [Negotiating your workload with your manager](https://www.cheatgrid.com/checklists/negotiation-and-influence/negotiating-your-workload-with-your-manager) (from Negotiation & Influence)
 
 ### Project Management Fundamentals
 
@@ -2300,6 +2494,8 @@
 - [Planning user acceptance testing](https://www.cheatgrid.com/checklists/business-analysis/planning-user-acceptance-testing) (from Business Analyst Essentials)
 - [Planning adoption of a business change](https://www.cheatgrid.com/checklists/business-analysis/planning-adoption-of-a-business-change) (from Business Analyst Essentials)
 - [Facilitating a group meeting](https://www.cheatgrid.com/checklists/effective-communication/facilitating-a-group-meeting) (from Communicating with Impact)
+- [Getting buy-in without formal authority](https://www.cheatgrid.com/checklists/negotiation-and-influence/getting-buy-in-without-formal-authority) (from Negotiation & Influence)
+- [Decision stalled, nobody saying yes or no](https://www.cheatgrid.com/checklists/negotiation-and-influence/decision-stalled-nobody-saying-yes-or-no) (from Negotiation & Influence)
 
 ### Prompt Engineering & Everyday AI
 
@@ -2391,6 +2587,15 @@
 - [Releasing a feature behind a flag](https://www.cheatgrid.com/checklists/full-stack-developer/releasing-a-feature-behind-a-flag) (from Full Stack Developer)
 - [Keeping tokens safe in a browser app](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tokens-safe-in-a-browser-app) (from Web & Application Security)
 - [Automating an end-to-end user flow](https://www.cheatgrid.com/checklists/qa-automation-engineer/automating-an-end-to-end-user-flow) (from QA Automation Engineer)
+- [JavaScript bundle growing too large](https://www.cheatgrid.com/checklists/frontend-developer/javascript-bundle-growing-too-large) (from Frontend Developer)
+- [Adding types to an untyped codebase](https://www.cheatgrid.com/checklists/frontend-developer/adding-types-to-an-untyped-codebase) (from Frontend Developer)
+- [Saving data in the browser](https://www.cheatgrid.com/checklists/frontend-developer/saving-data-in-the-browser) (from Frontend Developer)
+- [Button or link doing nothing](https://www.cheatgrid.com/checklists/frontend-developer/button-or-link-doing-nothing) (from Frontend Developer)
+- [Adding images to a page](https://www.cheatgrid.com/checklists/frontend-developer/adding-images-to-a-page) (from Frontend Developer)
+- [Moving pages to new URLs](https://www.cheatgrid.com/checklists/frontend-developer/moving-pages-to-new-urls) (from Frontend Developer)
+- [Adding file upload to a page](https://www.cheatgrid.com/checklists/frontend-developer/adding-file-upload-to-a-page) (from Frontend Developer)
+- [Content Security Policy blocking your own scripts](https://www.cheatgrid.com/checklists/web-security-essentials/content-security-policy-blocking-your-scripts) (from Web & Application Security)
+- [Pointing a custom domain at an app](https://www.cheatgrid.com/checklists/full-stack-developer/pointing-a-custom-domain-at-an-app) (from Full Stack Developer)
 
 ### SQL & Relational Databases
 
@@ -2432,6 +2637,7 @@
 - [Times and dates coming out wrong](https://www.cheatgrid.com/checklists/computer-science-fundamentals/times-and-dates-coming-out-wrong) (from Computer Science Fundamentals)
 - [Keeping tenant data apart](https://www.cheatgrid.com/checklists/web-security-essentials/keeping-tenant-data-apart) (from Web & Application Security)
 - [Getting to know an unfamiliar database](https://www.cheatgrid.com/checklists/data-analyst/getting-to-know-an-unfamiliar-database) (from Data Analyst)
+- [Testing that backups really restore](https://www.cheatgrid.com/checklists/devops-engineer/testing-that-backups-really-restore) (from DevOps Engineer)
 
 ### Statistics for Data Work
 
@@ -2472,6 +2678,8 @@
 - [Scoping an analysis request](https://www.cheatgrid.com/checklists/data-scientist/scoping-an-analysis-request) (from Data Scientist)
 - [Making an analysis reproducible](https://www.cheatgrid.com/checklists/data-scientist/making-an-analysis-reproducible) (from Data Scientist)
 - [Cleaning a raw data export](https://www.cheatgrid.com/checklists/data-analyst/cleaning-a-raw-data-export) (from Data Analyst)
+- [Experiment data that looks broken](https://www.cheatgrid.com/checklists/data-scientist/experiment-data-that-looks-broken) (from Data Scientist)
+- [Stakeholder pushing back on your findings](https://www.cheatgrid.com/checklists/data-scientist/stakeholder-pushing-back-on-your-findings) (from Data Scientist)
 
 ### System Design
 
@@ -2528,6 +2736,8 @@
 - [Running out of database connections](https://www.cheatgrid.com/checklists/sql-and-databases/running-out-of-database-connections) (from SQL & Relational Databases)
 - [Setting up autoscaling for a workload](https://www.cheatgrid.com/checklists/cloud-engineer/setting-up-autoscaling-for-a-workload) (from Cloud Engineer)
 - [Designing event topics for a stream](https://www.cheatgrid.com/checklists/data-engineer/designing-event-topics-for-a-stream) (from Data Engineer)
+- [Choosing an API style for a service](https://www.cheatgrid.com/checklists/api-design/choosing-an-api-style-for-a-service) (from API Design)
+- [Service falling over again while recovering](https://www.cheatgrid.com/checklists/site-reliability-engineer/service-falling-over-again-while-recovering) (from Site Reliability Engineer)
 
 ### Web & Application Security
 
@@ -2585,6 +2795,9 @@
 - [Users getting logged out unexpectedly](https://www.cheatgrid.com/checklists/full-stack-developer/users-getting-logged-out-unexpectedly) (from Full Stack Developer)
 - [Rotating a secret without downtime](https://www.cheatgrid.com/checklists/devsecops/rotating-a-secret-without-downtime) (from DevSecOps)
 - [Certificate expired and broke the service](https://www.cheatgrid.com/checklists/site-reliability-engineer/certificate-expired-and-broke-the-service) (from Site Reliability Engineer)
+- [Rolling out static analysis on existing code](https://www.cheatgrid.com/checklists/devsecops/rolling-out-static-analysis-on-existing-code) (from DevSecOps)
+- [Granting a vulnerability exception](https://www.cheatgrid.com/checklists/devsecops/granting-an-exception-to-a-security-gate) (from DevSecOps)
+- [Responding to a compromised upstream package](https://www.cheatgrid.com/checklists/devsecops/responding-to-a-compromised-upstream-package) (from DevSecOps)
 
 ## 🌱 Life
 
@@ -2618,6 +2831,8 @@
 - [Stressed all the time, can't switch off](https://www.cheatgrid.com/checklists/mindfulness-and-stress/stressed-all-the-time-cant-switch-off) (from Mindfulness & Stress Mastery)
 - [Getting through an overwhelming emotional moment](https://www.cheatgrid.com/checklists/mindfulness-and-stress/getting-through-an-overwhelming-emotional-moment) (from Mindfulness & Stress Mastery)
 - [Starting a new habit](https://www.cheatgrid.com/checklists/habits-and-focus/starting-a-new-habit) (from Build Better Habits & Focus)
+- [Heading toward burnout](https://www.cheatgrid.com/checklists/mindfulness-and-stress/heading-toward-burnout) (from Mindfulness & Stress Mastery)
+- [Losing steam on a habit](https://www.cheatgrid.com/checklists/habits-and-focus/losing-steam-on-a-habit) (from Build Better Habits & Focus)
 
 ### Build Better Habits & Focus
 
@@ -2651,6 +2866,7 @@
 - [Hitting snooze every morning](https://www.cheatgrid.com/checklists/habits-and-focus/hitting-snooze-every-morning): The alarm went off again and again, the morning starts rushed, and the routine you planned the night before never happens. *32 checks, 8 Must*
 - [Losing hope on a long goal](https://www.cheatgrid.com/checklists/applied-positive-psychology/losing-hope-on-a-long-goal) (from Applied Positive Psychology & Wellbeing)
 - [Sleeping badly and waking up tired](https://www.cheatgrid.com/checklists/fitness-and-longevity/sleeping-badly-and-waking-up-tired) (from Everyday Fitness & Longevity)
+- [Working in timed focus sessions](https://www.cheatgrid.com/checklists/personal-productivity/working-in-timed-focus-sessions) (from Personal Productivity & Deep Work)
 
 ### Caring for Aging Parents
 
@@ -2696,6 +2912,9 @@
 - [Progress stalled despite steady training](https://www.cheatgrid.com/checklists/fitness-and-longevity/progress-stalled-despite-steady-training): When your lifts, pace or body shape have stopped improving for several weeks even though you keep showing up. *34 checks, 8 Must*
 - [Habits slipping after a life change](https://www.cheatgrid.com/checklists/habits-and-focus/habits-slipping-after-a-life-change) (from Build Better Habits & Focus)
 - [Setting up accountability for a habit](https://www.cheatgrid.com/checklists/habits-and-focus/setting-up-accountability-for-a-habit) (from Build Better Habits & Focus)
+- [Using NSDR or yoga nidra to recharge](https://www.cheatgrid.com/checklists/mindfulness-and-stress/using-nsdr-or-yoga-nidra-to-recharge) (from Mindfulness & Stress Mastery)
+- [Starting a breathwork practice](https://www.cheatgrid.com/checklists/mindfulness-and-stress/starting-a-breathwork-practice) (from Mindfulness & Stress Mastery)
+- [Losing steam on a habit](https://www.cheatgrid.com/checklists/habits-and-focus/losing-steam-on-a-habit) (from Build Better Habits & Focus)
 
 ### Mindfulness & Stress Mastery
 
@@ -2760,6 +2979,7 @@
 - [Baby rash or skin problem](https://www.cheatgrid.com/checklists/new-parent-first-year/baby-rash-or-skin-problem): A spot, rash, dry patch or crust shows up and you want to know if it's harmless or needs a doctor. *41 checks, 9 Must*
 - [Teething and caring for first teeth](https://www.cheatgrid.com/checklists/new-parent-first-year/teething-and-caring-for-first-teeth): Drooling, chewing and fussing start, or the first tooth appears, and you need to soothe it and start brushing. *34 checks, 6 Must*
 - [Asking for flexible or remote work](https://www.cheatgrid.com/checklists/negotiation-and-influence/asking-for-flexible-or-remote-work) (from Negotiation & Influence)
+- [Leaving your toddler with a babysitter](https://www.cheatgrid.com/checklists/toddler-years/leaving-your-toddler-with-a-babysitter) (from The Toddler Years (1 to 5))
 
 ### Personal Finance Foundations
 
@@ -2821,3 +3041,5 @@
 - [Installing and using a car seat](https://www.cheatgrid.com/checklists/new-parent-first-year/installing-and-using-a-car-seat) (from New Parent: Pregnancy to First Year)
 - [Weaning from breastfeeding or bottles](https://www.cheatgrid.com/checklists/new-parent-first-year/weaning-from-breastfeeding-or-bottles) (from New Parent: Pregnancy to First Year)
 - [Teething and caring for first teeth](https://www.cheatgrid.com/checklists/new-parent-first-year/teething-and-caring-for-first-teeth) (from New Parent: Pregnancy to First Year)
+- [Preparing for a well-baby checkup](https://www.cheatgrid.com/checklists/new-parent-first-year/preparing-for-a-well-baby-checkup) (from New Parent: Pregnancy to First Year)
+- [Baby rash or skin problem](https://www.cheatgrid.com/checklists/new-parent-first-year/baby-rash-or-skin-problem) (from New Parent: Pregnancy to First Year)

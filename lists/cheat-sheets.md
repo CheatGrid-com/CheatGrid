@@ -1473,6 +1473,8 @@
 
 ### [Networking](https://www.cheatgrid.com/networking)
 
+- [Cloudflare Tunnel Cheat Sheet](https://www.cheatgrid.com/networking/1904-cloudflare-tunnel-cheat-sheet)
+- [FRRouting FRR Cheat Sheet](https://www.cheatgrid.com/networking/1903-frrouting-frr-cheat-sheet)
 - [CoreDNS Cheat Sheet](https://www.cheatgrid.com/networking/1902-coredns-cheat-sheet)
 - [BIND 9 DNS Server Cheat Sheet](https://www.cheatgrid.com/networking/1901-bind-9-dns-server-cheat-sheet)
 - [NetBird Cheat Sheet](https://www.cheatgrid.com/networking/1900-netbird-cheat-sheet)
@@ -1583,6 +1585,10 @@
 
 ### [Operating Systems and CLI](https://www.cheatgrid.com/operating-systems-and-cli)
 
+- [VMware vSphere and ESX Cheat Sheet](https://www.cheatgrid.com/operating-systems-and-cli/1908-vmware-vsphere-and-esx-cheat-sheet)
+- [Proxmox VE Cheat Sheet](https://www.cheatgrid.com/operating-systems-and-cli/1907-proxmox-ve-cheat-sheet)
+- [Active Directory Domain Services Cheat Sheet](https://www.cheatgrid.com/operating-systems-and-cli/1906-active-directory-domain-services-cheat-sheet)
+- [Homebrew Package Manager Cheat Sheet](https://www.cheatgrid.com/operating-systems-and-cli/1905-homebrew-package-manager-cheat-sheet)
 - [Computer Architecture Fundamentals Cheat Sheet](https://www.cheatgrid.com/operating-systems-and-cli/1412-computer-architecture-fundamentals-cheat-sheet)
 - [ripgrep Code Search Cheat Sheet](https://www.cheatgrid.com/operating-systems-and-cli/1242-ripgrep-code-search-cheat-sheet)
 - [iptables Legacy Linux Firewall Reference Cheat Sheet](https://www.cheatgrid.com/operating-systems-and-cli/1193-iptables-legacy-linux-firewall-reference-cheat-sheet)
