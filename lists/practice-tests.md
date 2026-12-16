@@ -66,6 +66,10 @@
 
 ## 💼 Professional Skills
 
+### Business and Economics
+
+- [Personal Finance and Investing Fundamentals](https://www.cheatgrid.com/practice-tests/business-and-economics/0716-personal-finance-and-investing-fundamentals-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/business-and-economics/0716-personal-finance-and-investing-fundamentals-cheat-sheet) · [flashcards](https://www.cheatgrid.com/flashcards/business-and-economics/0716-personal-finance-and-investing-fundamentals-cheat-sheet)
+
 ### Essential Software
 
 - [Microsoft PowerPoint](https://www.cheatgrid.com/practice-tests/essential-software/0517-microsoft-powerpoint-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/essential-software/0517-microsoft-powerpoint-cheat-sheet) · [flashcards](https://www.cheatgrid.com/flashcards/essential-software/0517-microsoft-powerpoint-cheat-sheet)
@@ -168,7 +172,6 @@
 
 - [Claude AI Everyday User Guide](https://www.cheatgrid.com/practice-tests/other/1195-claude-ai-everyday-user-guide-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/other/1195-claude-ai-everyday-user-guide-cheat-sheet) · [flashcards](https://www.cheatgrid.com/flashcards/other/1195-claude-ai-everyday-user-guide-cheat-sheet)
 - [ChatGPT Power User Guide for Everyday Tasks](https://www.cheatgrid.com/practice-tests/other/1194-chatgpt-power-user-guide-for-everyday-tasks-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/other/1194-chatgpt-power-user-guide-for-everyday-tasks-cheat-sheet) · [flashcards](https://www.cheatgrid.com/flashcards/other/1194-chatgpt-power-user-guide-for-everyday-tasks-cheat-sheet)
-- [Personal Finance and Investing Fundamentals](https://www.cheatgrid.com/practice-tests/other/0716-personal-finance-and-investing-fundamentals-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/other/0716-personal-finance-and-investing-fundamentals-cheat-sheet) · [flashcards](https://www.cheatgrid.com/flashcards/other/0716-personal-finance-and-investing-fundamentals-cheat-sheet)
 
 ### Parenting
 

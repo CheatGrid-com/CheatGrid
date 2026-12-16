@@ -14,20 +14,20 @@
 
 #### AI and Machine Learning
 
-- **AI Ethics & Responsible AI Cheat Sheet** · [PDF, 17 pages](../pdf/artificial-intelligence/cheatgrid-ai-ethics-responsible-ai-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/ai-and-machine-learning/0168-ai-ethics-and-responsible-ai-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/ai-ethics-responsible-ai-cheat-sheet)
+- **AI Ethics & Responsible AI Cheat Sheet** · [PDF, 19 pages](../pdf/artificial-intelligence/cheatgrid-ai-ethics-responsible-ai-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/ai-and-machine-learning/0168-ai-ethics-and-responsible-ai-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/ai-ethics-responsible-ai-cheat-sheet)
 
 #### Generative AI
 
-- **AI Agents Cheat Sheet** · [PDF, 22 pages](../pdf/artificial-intelligence/cheatgrid-ai-agents-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/generative-ai/0192-ai-agents-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/ai-agents-cheat-sheet)
-- **Large Language Models (LLMs) Cheat Sheet** · [PDF, 23 pages](../pdf/artificial-intelligence/cheatgrid-large-language-models-llms-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/generative-ai/0210-large-language-models-llms-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/large-language-models-llms-cheat-sheet)
-- **Prompt Engineering Cheat Sheet** · [PDF, 15 pages](../pdf/artificial-intelligence/cheatgrid-prompt-engineering-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/generative-ai/0084-prompt-engineering-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/prompt-engineering-cheat-sheet)
-- **RAG (Retrieval Augmented Generation) Cheat Sheet** · [PDF, 18 pages](../pdf/artificial-intelligence/cheatgrid-rag-retrieval-augmented-generation-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/generative-ai/0156-rag-retrieval-augmented-generation-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/rag-retrieval-augmented-generation-cheat-sheet)
+- **AI Agents Cheat Sheet** · [PDF, 24 pages](../pdf/artificial-intelligence/cheatgrid-ai-agents-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/generative-ai/0192-ai-agents-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/ai-agents-cheat-sheet)
+- **Large Language Models (LLMs) Cheat Sheet** · [PDF, 28 pages](../pdf/artificial-intelligence/cheatgrid-large-language-models-llms-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/generative-ai/0210-large-language-models-llms-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/large-language-models-llms-cheat-sheet)
+- **Prompt Engineering Cheat Sheet** · [PDF, 16 pages](../pdf/artificial-intelligence/cheatgrid-prompt-engineering-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/generative-ai/0084-prompt-engineering-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/prompt-engineering-cheat-sheet)
+- **RAG (Retrieval Augmented Generation) Cheat Sheet** · [PDF, 19 pages](../pdf/artificial-intelligence/cheatgrid-rag-retrieval-augmented-generation-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/generative-ai/0156-rag-retrieval-augmented-generation-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/rag-retrieval-augmented-generation-cheat-sheet)
 
 ### ☁️ Cloud and Infrastructure
 
 #### Cloud Computing
 
-- **Cloud Computing Basics Cheat Sheet** · [PDF, 15 pages](../pdf/cloud-and-infrastructure/cheatgrid-cloud-computing-basics-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/cloud-computing/0017-cloud-computing-basics-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/cloud-computing-basics-cheat-sheet)
+- **Cloud Computing Basics Cheat Sheet** · [PDF, 17 pages](../pdf/cloud-and-infrastructure/cheatgrid-cloud-computing-basics-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/cloud-computing/0017-cloud-computing-basics-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/cloud-computing-basics-cheat-sheet)
 
 #### Containers Orchestration
 
@@ -35,31 +35,35 @@
 
 #### DevOps
 
-- **DORA Metrics Cheat Sheet** · [PDF, 15 pages](../pdf/cloud-and-infrastructure/cheatgrid-dora-metrics-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/devops/0562-dora-metrics-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/dora-metrics-cheat-sheet)
+- **DORA Metrics Cheat Sheet** · [PDF, 18 pages](../pdf/cloud-and-infrastructure/cheatgrid-dora-metrics-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/devops/0562-dora-metrics-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/dora-metrics-cheat-sheet)
 
 ### 💾 Data and Databases
 
 #### Business Intelligence
 
-- **Data Storytelling Cheat Sheet** · [PDF, 16 pages](../pdf/data-and-databases/cheatgrid-data-storytelling-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/business-intelligence/0457-data-storytelling-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/data-storytelling-cheat-sheet)
+- **Data Storytelling Cheat Sheet** · [PDF, 17 pages](../pdf/data-and-databases/cheatgrid-data-storytelling-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/business-intelligence/0457-data-storytelling-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/data-storytelling-cheat-sheet)
 
 #### Data Engineering
 
-- **DataOps Cheat Sheet** · [PDF, 19 pages](../pdf/data-and-databases/cheatgrid-dataops-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/data-engineering/0703-dataops-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/dataops-cheat-sheet)
+- **DataOps Cheat Sheet** · [PDF, 17 pages](../pdf/data-and-databases/cheatgrid-dataops-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/data-engineering/0703-dataops-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/dataops-cheat-sheet)
 
 #### Data Science
 
-- **Polars Cheat Sheet** · [PDF, 20 pages](../pdf/data-and-databases/cheatgrid-polars-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/data-science/0597-polars-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/polars-cheat-sheet)
+- **Polars Cheat Sheet** · [PDF, 23 pages](../pdf/data-and-databases/cheatgrid-polars-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/data-science/0597-polars-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/polars-cheat-sheet)
 
 #### Databases
 
-- **SQL Cheat Sheet** · [PDF, 28 pages](../pdf/data-and-databases/cheatgrid-sql-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/databases/0293-sql-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/sql-cheat-sheet)
+- **SQL Cheat Sheet** · [PDF, 29 pages](../pdf/data-and-databases/cheatgrid-sql-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/databases/0293-sql-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/sql-cheat-sheet)
 
 ### 💼 Professional Skills
 
+#### Business and Economics
+
+- **Personal Finance and Investing Fundamentals Cheat Sheet** · [PDF, 21 pages](../pdf/professional-skills/cheatgrid-personal-finance-and-investing-fundamentals-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/business-and-economics/0716-personal-finance-and-investing-fundamentals-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/personal-finance-and-investing-fundamentals-cheat-sheet)
+
 #### Essential Software
 
-- **Note-Taking Systems Cheat Sheet** · [PDF, 12 pages](../pdf/professional-skills/cheatgrid-note-taking-systems-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/essential-software/0240-note-taking-systems-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/note-taking-systems-cheat-sheet)
+- **Note-Taking Systems Cheat Sheet** · [PDF, 11 pages](../pdf/professional-skills/cheatgrid-note-taking-systems-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/essential-software/0240-note-taking-systems-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/note-taking-systems-cheat-sheet)
 
 #### Project Management
 
@@ -67,13 +71,13 @@
 
 #### Soft Skills
 
-- **Communication Skills Cheat Sheet** · [PDF, 20 pages](../pdf/professional-skills/cheatgrid-communication-skills-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/soft-skills/0263-communication-skills-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/communication-skills-cheat-sheet)
+- **Communication Skills Cheat Sheet** · [PDF, 23 pages](../pdf/professional-skills/cheatgrid-communication-skills-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/soft-skills/0263-communication-skills-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/communication-skills-cheat-sheet)
 
 ### 🎯 Programming and Development
 
 #### Backend Development
 
-- **FastAPI Cheat Sheet** · [PDF, 21 pages](../pdf/programming-and-development/cheatgrid-fastapi-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/backend-development/0037-fastapi-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/fastapi-cheat-sheet)
+- **FastAPI Cheat Sheet** · [PDF, 23 pages](../pdf/programming-and-development/cheatgrid-fastapi-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/backend-development/0037-fastapi-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/fastapi-cheat-sheet)
 
 #### Developer Tools
 
@@ -81,20 +85,20 @@
 
 #### Mobile Development
 
-- **Mobile App Design Cheat Sheet** · [PDF, 18 pages](../pdf/programming-and-development/cheatgrid-mobile-app-design-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/mobile-development/0314-mobile-app-design-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/mobile-app-design-cheat-sheet)
+- **Mobile App Design Cheat Sheet** · [PDF, 24 pages](../pdf/programming-and-development/cheatgrid-mobile-app-design-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/mobile-development/0314-mobile-app-design-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/mobile-app-design-cheat-sheet)
 
 #### Programming Languages
 
-- **Python Cheat Sheet** · [PDF, 31 pages](../pdf/programming-and-development/cheatgrid-python-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/programming-languages/0004-python-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/python-cheat-sheet)
-- **TypeScript Cheat Sheet** · [PDF, 19 pages](../pdf/programming-and-development/cheatgrid-typescript-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/programming-languages/0076-typescript-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/typescript-cheat-sheet)
+- **Python Cheat Sheet** · [PDF, 36 pages](../pdf/programming-and-development/cheatgrid-python-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/programming-languages/0004-python-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/python-cheat-sheet)
+- **TypeScript Cheat Sheet** · [PDF, 21 pages](../pdf/programming-and-development/cheatgrid-typescript-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/programming-languages/0076-typescript-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/typescript-cheat-sheet)
 
 #### Software Engineering
 
-- **Vibe Coding Cheat Sheet** · [PDF, 23 pages](../pdf/programming-and-development/cheatgrid-vibe-coding-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/software-engineering/0082-vibe-coding-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/vibe-coding-cheat-sheet)
+- **Vibe Coding Cheat Sheet** · [PDF, 28 pages](../pdf/programming-and-development/cheatgrid-vibe-coding-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/software-engineering/0082-vibe-coding-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/vibe-coding-cheat-sheet)
 
 #### Web Development
 
-- **React Frontend Framework Cheat Sheet** · [PDF, 26 pages](../pdf/programming-and-development/cheatgrid-react-frontend-framework-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/web-development/0022-react-frontend-framework-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/react-frontend-framework-cheat-sheet)
+- **React Frontend Framework Cheat Sheet** · [PDF, 27 pages](../pdf/programming-and-development/cheatgrid-react-frontend-framework-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/web-development/0022-react-frontend-framework-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/react-frontend-framework-cheat-sheet)
 
 ### 🔒 Security and Networking
 
@@ -104,7 +108,7 @@
 
 #### Networking
 
-- **DNS Cheat Sheet** · [PDF, 17 pages](../pdf/security-and-networking/cheatgrid-dns-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/networking/0362-dns-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/dns-cheat-sheet)
+- **DNS Cheat Sheet** · [PDF, 18 pages](../pdf/security-and-networking/cheatgrid-dns-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/networking/0362-dns-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/dns-cheat-sheet)
 
 ### 📚 Specialized Topics
 
@@ -114,19 +118,15 @@
 
 #### Operating Systems and CLI
 
-- **Command Line Fundamentals Cheat Sheet** · [PDF, 17 pages](../pdf/specialized-topics/cheatgrid-command-line-fundamentals-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/operating-systems-and-cli/0346-command-line-fundamentals-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/command-line-fundamentals-cheat-sheet)
-
-#### Other
-
-- **Personal Finance and Investing Fundamentals Cheat Sheet** · [PDF, 18 pages](../pdf/specialized-topics/cheatgrid-personal-finance-and-investing-fundamentals-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/other/0716-personal-finance-and-investing-fundamentals-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/personal-finance-and-investing-fundamentals-cheat-sheet)
+- **Command Line Fundamentals Cheat Sheet** · [PDF, 19 pages](../pdf/specialized-topics/cheatgrid-command-line-fundamentals-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/operating-systems-and-cli/0346-command-line-fundamentals-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/command-line-fundamentals-cheat-sheet)
 
 #### Parenting
 
-- **Baby Sleep Training Methods Compared Cheat Sheet** · [PDF, 14 pages](../pdf/specialized-topics/cheatgrid-baby-sleep-training-methods-compared-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/parenting/1236-baby-sleep-training-methods-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/baby-sleep-training-methods-compared-cheat-sheet)
+- **Baby Sleep Training Methods Compared Cheat Sheet** · [PDF, 13 pages](../pdf/specialized-topics/cheatgrid-baby-sleep-training-methods-compared-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/parenting/1236-baby-sleep-training-methods-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/baby-sleep-training-methods-compared-cheat-sheet)
 
 #### Personal Development
 
-- **Mindfulness for Daily Life Cheat Sheet** · [PDF, 9 pages](../pdf/specialized-topics/cheatgrid-mindfulness-for-daily-life-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/personal-development/0630-mindfulness-for-daily-life-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/mindfulness-for-daily-life-cheat-sheet)
+- **Mindfulness for Daily Life Cheat Sheet** · [PDF, 10 pages](../pdf/specialized-topics/cheatgrid-mindfulness-for-daily-life-cheat-sheet.pdf) · [read online](https://www.cheatgrid.com/personal-development/0630-mindfulness-for-daily-life-cheat-sheet) · [PDF page](https://www.cheatgrid.com/free-pdfs/mindfulness-for-daily-life-cheat-sheet)
 
 ## 💡 Life Skills
 
