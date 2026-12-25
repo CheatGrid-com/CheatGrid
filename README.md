@@ -139,6 +139,8 @@ A lot is free to try (free cheat sheets, plus previews of flashcards and practic
 
 **Prices fit where you live.** In many countries the pricing page shows plans in your own currency, tax included, at a price set for what things cost there, so a plan costs less where incomes are lower. Everywhere else, checkout shows the US price converted to your currency.
 
+**Going from Pro to Pro+ costs only the difference.** You see the amount before you confirm, your plan changes at once, and the normal Pro+ price starts with your next renewal.
+
 See current plans at **[cheatgrid.com/subscription](https://www.cheatgrid.com/subscription)**.
 
 ---
@@ -147,6 +149,7 @@ See current plans at **[cheatgrid.com/subscription](https://www.cheatgrid.com/su
 
 Newest first:
 
+- ⬆️ Upgrade from Pro to Pro+ in one step: you pay only the difference for the days left until your next renewal, and the page shows today's and the next payment before you confirm
 - 📈 A fuller [Dashboard](guides/dashboard.md): **Subjects with more to give** now lists every subject you've started, with a filter and Read, Cards and Test dots that open the missing part, and a new account's empty charts show an example while the tutorial explains them
 - 🔥 Longer [streaks](guides/streaks.md) keep paying: every milestone you reach adds a life, with no ceiling
 - ✅ A checklist page opens with its **related checklists** as a small map, followed by the cheat sheets, cookbooks and recipes behind its checks
