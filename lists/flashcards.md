@@ -10,6 +10,26 @@
 
 ### AI and Machine Learning
 
+- [AI in Healthcare](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1944-ai-in-healthcare-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1944-ai-in-healthcare-cheat-sheet)
+- [Spiking Neural Networks and Neuromorphic Computing](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1943-spiking-neural-networks-and-neuromorphic-computing-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1943-spiking-neural-networks-and-neuromorphic-computing-cheat-sheet)
+- [Digital Image Processing](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1942-digital-image-processing-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1942-digital-image-processing-cheat-sheet)
+- [Constraint Satisfaction and Constraint Programming](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1941-constraint-satisfaction-and-constraint-programming-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1941-constraint-satisfaction-and-constraint-programming-cheat-sheet)
+- [Statistical Learning Theory](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1940-statistical-learning-theory-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1940-statistical-learning-theory-cheat-sheet)
+- [Multi-Agent Systems](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1939-multi-agent-systems-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1939-multi-agent-systems-cheat-sheet)
+- [Active Learning in Machine Learning](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1938-active-learning-in-machine-learning-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1938-active-learning-in-machine-learning-cheat-sheet)
+- [Automated Planning](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1937-automated-planning-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1937-automated-planning-cheat-sheet)
+- [Fuzzy Logic and Fuzzy Systems](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1936-fuzzy-logic-and-fuzzy-systems-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1936-fuzzy-logic-and-fuzzy-systems-cheat-sheet)
+- [Evolutionary Algorithms and Swarm Intelligence](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1935-evolutionary-algorithms-and-swarm-intelligence-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1935-evolutionary-algorithms-and-swarm-intelligence-cheat-sheet)
+- [Neuro-Symbolic AI](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1934-neuro-symbolic-ai-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1934-neuro-symbolic-ai-cheat-sheet)
+- [Physics-Informed Machine Learning](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1933-physics-informed-machine-learning-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1933-physics-informed-machine-learning-cheat-sheet)
+- [Autonomous Driving Systems](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1932-autonomous-driving-systems-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1932-autonomous-driving-systems-cheat-sheet)
+- [Support Vector Machines and Kernel Methods](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1931-support-vector-machines-and-kernel-methods-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1931-support-vector-machines-and-kernel-methods-cheat-sheet)
+- [Neural Rendering and 3D Reconstruction](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1930-neural-rendering-and-3d-reconstruction-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1930-neural-rendering-and-3d-reconstruction-cheat-sheet)
+- [Probabilistic Graphical Models](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1929-probabilistic-graphical-models-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1929-probabilistic-graphical-models-cheat-sheet)
+- [Search Algorithms in AI](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1928-search-algorithms-in-ai-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1928-search-algorithms-in-ai-cheat-sheet)
+- [Adversarial Machine Learning](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1927-adversarial-machine-learning-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1927-adversarial-machine-learning-cheat-sheet)
+- [Dimensionality Reduction](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1926-dimensionality-reduction-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1926-dimensionality-reduction-cheat-sheet)
+- [Robotics Fundamentals](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1925-robotics-fundamentals-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1925-robotics-fundamentals-cheat-sheet)
 - [US Sector-Specific AI Regulation - Healthcare, Finance, and Employment](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1479-us-sector-specific-ai-regulation-healthcare-finance-and-employment-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1479-us-sector-specific-ai-regulation-healthcare-finance-and-employment-cheat-sheet)
 - [International AI Governance - UK, China, Canada, and Global Frameworks](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1442-international-ai-governance-uk-china-canada-and-global-frameworks-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1442-international-ai-governance-uk-china-canada-and-global-frameworks-cheat-sheet)
 - [Data Privacy Law and AI - GDPR, CCPA, and Automated Decision-Making](https://www.cheatgrid.com/flashcards/ai-and-machine-learning/1415-data-privacy-law-and-ai-gdpr-ccpa-and-automated-decision-making-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/ai-and-machine-learning/1415-data-privacy-law-and-ai-gdpr-ccpa-and-automated-decision-making-cheat-sheet)
@@ -100,6 +120,17 @@
 
 ### Generative AI
 
+- [Normalizing Flows and Flow Matching](https://www.cheatgrid.com/flashcards/generative-ai/1955-normalizing-flows-and-flow-matching-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1955-normalizing-flows-and-flow-matching-cheat-sheet)
+- [State Space Models and Efficient Sequence Architectures](https://www.cheatgrid.com/flashcards/generative-ai/1954-state-space-models-and-efficient-sequence-architectures-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1954-state-space-models-and-efficient-sequence-architectures-cheat-sheet)
+- [RLHF and Reward Modeling](https://www.cheatgrid.com/flashcards/generative-ai/1953-rlhf-and-reward-modeling-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1953-rlhf-and-reward-modeling-cheat-sheet)
+- [Human-AI Interaction Design](https://www.cheatgrid.com/flashcards/generative-ai/1952-human-ai-interaction-design-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1952-human-ai-interaction-design-cheat-sheet)
+- [Voice AI Agents](https://www.cheatgrid.com/flashcards/generative-ai/1951-voice-ai-agents-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1951-voice-ai-agents-cheat-sheet)
+- [Generative AI and Copyright](https://www.cheatgrid.com/flashcards/generative-ai/1950-generative-ai-and-copyright-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1950-generative-ai-and-copyright-cheat-sheet)
+- [Agent Interoperability Protocols](https://www.cheatgrid.com/flashcards/generative-ai/1949-agent-interoperability-protocols-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1949-agent-interoperability-protocols-cheat-sheet)
+- [Generative Engine Optimization](https://www.cheatgrid.com/flashcards/generative-ai/1948-generative-engine-optimization-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1948-generative-engine-optimization-cheat-sheet)
+- [Deepfakes and AI Content Provenance](https://www.cheatgrid.com/flashcards/generative-ai/1947-deepfakes-and-ai-content-provenance-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1947-deepfakes-and-ai-content-provenance-cheat-sheet)
+- [Conversational AI and Chatbot Design](https://www.cheatgrid.com/flashcards/generative-ai/1946-conversational-ai-and-chatbot-design-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1946-conversational-ai-and-chatbot-design-cheat-sheet)
+- [Mechanistic Interpretability](https://www.cheatgrid.com/flashcards/generative-ai/1945-mechanistic-interpretability-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1945-mechanistic-interpretability-cheat-sheet)
 - [Fact-Checking AI Answers](https://www.cheatgrid.com/flashcards/generative-ai/1501-fact-checking-ai-answers-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1501-fact-checking-ai-answers-cheat-sheet)
 - [AI Red Teaming Methodology and Tooling](https://www.cheatgrid.com/flashcards/generative-ai/1401-ai-red-teaming-methodology-and-tooling-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1401-ai-red-teaming-methodology-and-tooling-cheat-sheet)
 - [AI Agent Security and Red Teaming](https://www.cheatgrid.com/flashcards/generative-ai/1399-ai-agent-security-and-red-teaming-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/generative-ai/1399-ai-agent-security-and-red-teaming-cheat-sheet)
@@ -202,6 +233,19 @@
 
 ### Cloud Computing
 
+- [Cloud Operating Model and Center of Excellence](https://www.cheatgrid.com/flashcards/cloud-computing/1968-cloud-operating-model-and-center-of-excellence-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1968-cloud-operating-model-and-center-of-excellence-cheat-sheet)
+- [Virtual Desktop Infrastructure](https://www.cheatgrid.com/flashcards/cloud-computing/1967-virtual-desktop-infrastructure-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1967-virtual-desktop-infrastructure-cheat-sheet)
+- [Hyperconverged and Software-Defined Infrastructure](https://www.cheatgrid.com/flashcards/cloud-computing/1966-hyperconverged-and-software-defined-infrastructure-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1966-hyperconverged-and-software-defined-infrastructure-cheat-sheet)
+- [Sovereign Cloud and Data Sovereignty](https://www.cheatgrid.com/flashcards/cloud-computing/1965-sovereign-cloud-and-data-sovereignty-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1965-sovereign-cloud-and-data-sovereignty-cheat-sheet)
+- [Backup and Recovery Strategies](https://www.cheatgrid.com/flashcards/cloud-computing/1964-backup-and-recovery-strategies-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1964-backup-and-recovery-strategies-cheat-sheet)
+- [Cloud Landing Zones and Account Structure](https://www.cheatgrid.com/flashcards/cloud-computing/1963-cloud-landing-zones-and-account-structure-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1963-cloud-landing-zones-and-account-structure-cheat-sheet)
+- [Cloud Encryption and Key Management](https://www.cheatgrid.com/flashcards/cloud-computing/1962-cloud-encryption-and-key-management-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1962-cloud-encryption-and-key-management-cheat-sheet)
+- [Confidential Computing](https://www.cheatgrid.com/flashcards/cloud-computing/1961-confidential-computing-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1961-confidential-computing-cheat-sheet)
+- [Storage Systems Fundamentals](https://www.cheatgrid.com/flashcards/cloud-computing/1960-storage-systems-fundamentals-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1960-storage-systems-fundamentals-cheat-sheet)
+- [High-Performance Computing](https://www.cheatgrid.com/flashcards/cloud-computing/1959-high-performance-computing-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1959-high-performance-computing-cheat-sheet)
+- [Data Center Infrastructure](https://www.cheatgrid.com/flashcards/cloud-computing/1958-data-center-infrastructure-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1958-data-center-infrastructure-cheat-sheet)
+- [Cloud Design Patterns](https://www.cheatgrid.com/flashcards/cloud-computing/1957-cloud-design-patterns-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1957-cloud-design-patterns-cheat-sheet)
+- [Virtualization Fundamentals](https://www.cheatgrid.com/flashcards/cloud-computing/1956-virtualization-fundamentals-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1956-virtualization-fundamentals-cheat-sheet)
 - [IBM Cloud and watsonx](https://www.cheatgrid.com/flashcards/cloud-computing/1277-ibm-cloud-and-watsonx-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1277-ibm-cloud-and-watsonx-cheat-sheet)
 - [DigitalOcean Cloud Platform](https://www.cheatgrid.com/flashcards/cloud-computing/1276-digitalocean-cloud-platform-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1276-digitalocean-cloud-platform-cheat-sheet)
 - [Oracle Cloud Infrastructure (OCI)](https://www.cheatgrid.com/flashcards/cloud-computing/1274-oracle-cloud-infrastructure-oci-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/cloud-computing/1274-oracle-cloud-infrastructure-oci-cheat-sheet)
@@ -262,6 +306,11 @@
 
 ### Containers Orchestration
 
+- [Multi-Cluster and Fleet Management](https://www.cheatgrid.com/flashcards/containers-orchestration/1973-multi-cluster-and-fleet-management-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/containers-orchestration/1973-multi-cluster-and-fleet-management-cheat-sheet)
+- [Container Runtimes and Open Standards](https://www.cheatgrid.com/flashcards/containers-orchestration/1972-container-runtimes-and-open-standards-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/containers-orchestration/1972-container-runtimes-and-open-standards-cheat-sheet)
+- [Linux Container Internals](https://www.cheatgrid.com/flashcards/containers-orchestration/1971-linux-container-internals-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/containers-orchestration/1971-linux-container-internals-cheat-sheet)
+- [Workload Isolation and Sandboxing](https://www.cheatgrid.com/flashcards/containers-orchestration/1970-workload-isolation-and-sandboxing-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/containers-orchestration/1970-workload-isolation-and-sandboxing-cheat-sheet)
+- [Service Mesh Architecture](https://www.cheatgrid.com/flashcards/containers-orchestration/1969-service-mesh-architecture-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/containers-orchestration/1969-service-mesh-architecture-cheat-sheet)
 - [Pod Security Standards and Kubernetes Security Hardening](https://www.cheatgrid.com/flashcards/containers-orchestration/1297-pod-security-standards-and-kubernetes-security-hardening-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/containers-orchestration/1297-pod-security-standards-and-kubernetes-security-hardening-cheat-sheet)
 - [KubeVirt Virtual Machines on Kubernetes](https://www.cheatgrid.com/flashcards/containers-orchestration/1296-kubevirt-virtual-machines-on-kubernetes-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/containers-orchestration/1296-kubevirt-virtual-machines-on-kubernetes-cheat-sheet)
 - [Cluster API (CAPI)](https://www.cheatgrid.com/flashcards/containers-orchestration/1295-cluster-api-capi-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/containers-orchestration/1295-cluster-api-capi-cheat-sheet)
@@ -303,6 +352,10 @@
 
 ### DevOps
 
+- [Production Readiness Reviews](https://www.cheatgrid.com/flashcards/devops/1977-production-readiness-reviews-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/devops/1977-production-readiness-reviews-cheat-sheet)
+- [Policy as Code](https://www.cheatgrid.com/flashcards/devops/1976-policy-as-code-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/devops/1976-policy-as-code-cheat-sheet)
+- [CI CD Pipeline Security](https://www.cheatgrid.com/flashcards/devops/1975-ci-cd-pipeline-security-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/devops/1975-ci-cd-pipeline-security-cheat-sheet)
+- [Team Topologies](https://www.cheatgrid.com/flashcards/devops/1974-team-topologies-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/devops/1974-team-topologies-cheat-sheet)
 - [Terraform Multi-Environment Patterns and Terragrunt](https://www.cheatgrid.com/flashcards/devops/1473-terraform-multi-environment-patterns-and-terragrunt-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/devops/1473-terraform-multi-environment-patterns-and-terragrunt-cheat-sheet)
 - [Terraform Module Design and Registry Patterns](https://www.cheatgrid.com/flashcards/devops/1472-terraform-module-design-and-registry-patterns-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/devops/1472-terraform-module-design-and-registry-patterns-cheat-sheet)
 - [Terraform Testing - Unit, Integration, and Contract Tests](https://www.cheatgrid.com/flashcards/devops/1471-terraform-testing-unit-integration-and-contract-tests-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/devops/1471-terraform-testing-unit-integration-and-contract-tests-cheat-sheet)
@@ -363,6 +416,11 @@
 
 ### Business Intelligence
 
+- [Marketing Mix Modeling](https://www.cheatgrid.com/flashcards/business-intelligence/1982-marketing-mix-modeling-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/business-intelligence/1982-marketing-mix-modeling-cheat-sheet)
+- [Process Mining](https://www.cheatgrid.com/flashcards/business-intelligence/1981-process-mining-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/business-intelligence/1981-process-mining-cheat-sheet)
+- [Financial Modeling](https://www.cheatgrid.com/flashcards/business-intelligence/1980-financial-modeling-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/business-intelligence/1980-financial-modeling-cheat-sheet)
+- [Web Analytics](https://www.cheatgrid.com/flashcards/business-intelligence/1979-web-analytics-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/business-intelligence/1979-web-analytics-cheat-sheet)
+- [SaaS Metrics and Unit Economics](https://www.cheatgrid.com/flashcards/business-intelligence/1978-saas-metrics-and-unit-economics-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/business-intelligence/1978-saas-metrics-and-unit-economics-cheat-sheet)
 - [Data Cleaning and Validation for Analysts](https://www.cheatgrid.com/flashcards/business-intelligence/1414-data-cleaning-and-validation-for-analysts-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/business-intelligence/1414-data-cleaning-and-validation-for-analysts-cheat-sheet)
 - [Pyramid Analytics Decision Intelligence Platform](https://www.cheatgrid.com/flashcards/business-intelligence/1338-pyramid-analytics-decision-intelligence-platform-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/business-intelligence/1338-pyramid-analytics-decision-intelligence-platform-cheat-sheet)
 - [Mode Analytics](https://www.cheatgrid.com/flashcards/business-intelligence/1336-mode-analytics-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/business-intelligence/1336-mode-analytics-cheat-sheet)
@@ -1288,6 +1346,17 @@
 
 ### Operating Systems and CLI
 
+- [Windows Registry](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1924-windows-registry-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1924-windows-registry-cheat-sheet)
+- [Alpine Linux](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1923-alpine-linux-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1923-alpine-linux-cheat-sheet)
+- [Kali Linux](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1922-kali-linux-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1922-kali-linux-cheat-sheet)
+- [Sysinternals Suite](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1921-sysinternals-suite-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1921-sysinternals-suite-cheat-sheet)
+- [Chocolatey Package Manager](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1920-chocolatey-package-manager-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1920-chocolatey-package-manager-cheat-sheet)
+- [WinGet Windows Package Manager](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1919-winget-windows-package-manager-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1919-winget-windows-package-manager-cheat-sheet)
+- [KVM and QEMU with libvirt](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1918-kvm-and-qemu-with-libvirt-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1918-kvm-and-qemu-with-libvirt-cheat-sheet)
+- [Microsoft PowerToys](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1917-microsoft-powertoys-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1917-microsoft-powertoys-cheat-sheet)
+- [Fish Shell](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1916-fish-shell-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1916-fish-shell-cheat-sheet)
+- [Ghostty Terminal Emulator](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1915-ghostty-terminal-emulator-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1915-ghostty-terminal-emulator-cheat-sheet)
+- [ZFS OpenZFS Filesystem](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1914-zfs-openzfs-filesystem-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1914-zfs-openzfs-filesystem-cheat-sheet)
 - [NixOS and Nix](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1913-nixos-and-nix-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1913-nixos-and-nix-cheat-sheet)
 - [Group Policy](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1912-group-policy-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1912-group-policy-cheat-sheet)
 - [Hyper-V](https://www.cheatgrid.com/flashcards/operating-systems-and-cli/1911-hyper-v-cheat-sheet) · [cheat sheet](https://www.cheatgrid.com/operating-systems-and-cli/1911-hyper-v-cheat-sheet)
